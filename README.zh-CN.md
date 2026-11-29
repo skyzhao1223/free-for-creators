@@ -12,16 +12,16 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-223-blue" alt="223 resources">
+  <img src="https://img.shields.io/badge/resources-226-blue" alt="226 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *链接最近校验于 2026-11-23：178 正常 · 42 需人工确认 · 0 死链。*
 
-> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、223 个资源。
+> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、226 个资源。
 
-**一眼看数据**：164 条 💚 可直接用于货币化内容 · 139 条 ➖ 无需署名 · 178 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：166 条 💚 可直接用于货币化内容 · 141 条 ➖ 无需署名 · 179 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -48,9 +48,9 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 
 ## 目录
 
-- [音乐](#音乐) — 22 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
+- [音乐](#音乐) — 24 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
 - [音效](#音效) — 16 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
-- [视频素材](#视频素材) — 17 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
+- [视频素材](#视频素材) — 18 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
 - [图片素材](#图片素材) — 33 个资源 · 免费摄影图片，从现代图库到博物馆级公有领域档案。
 - [字体](#字体) — 21 个资源 · 可免费商用的字体，含中日韩字体家族。
 - [图形与图标](#图形与图标) — 50 个资源 · 用于封面、网站、幻灯片与品牌的插画、图标、矢量图与剪贴画。
@@ -92,6 +92,8 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Soundimage.org](https://soundimage.org/) | Eric Matyas 提供的免费音乐与贴图素材；使用时需署名。 _署名页要求在使用作品的说明中署名；曲目可免费用于商业项目。_ | Custom free license (attribution required) | ✅ 需署名 | 💚 可商用 | — |
 | [Ende (formerly Filmmusic.io)](https://ende.app/en) | Sascha Ende 的免版税制作音乐，CC BY 4.0 授权，含商业使用。 _由 filmmusic.io 改名而来。CC BY 4.0、允许商用；下载会弹出「License ticket」步骤，是否需要账号未验证。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Tunetank](https://tunetank.com/) | 面向视频创作者的免版税音乐与音效；免费档可用于商业项目。 _许可页允许免费商用；请逐曲确认条款，并注意频道可能需加入白名单以避免版权投诉。_ | Tunetank license (free tier) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
+| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），多数带循环标记，采用永久免版税授权。 _无需署名，可用于商业游戏、视频、直播与应用；不得将文件作为素材转售或注册 Content ID。因 itch.io 无法访问，许可证在其维护者公开仓库核验。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
+| [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | 可用于成品项目的免版税音乐；免费曲目可通过免费账号下载。 _仅限免费曲目，需免费账号下载，成片中须署名，曲目页面可能有附加条件。允许商业化及客户项目使用；不得转售原始文件或用于 AI 训练。付费曲目不在范围内。_ | No Kings Music Terms of Service (Free Tracks) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 
 ## 音效
 
@@ -139,6 +141,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [ESA Multimedia](https://www.esa.int/ESA_Multimedia/Videos) | 欧洲航天局的地球与太空视频、图片。 _教育、编辑与信息类用途免费（须署名，如「Video: ESA」或「©ESA」）；娱乐、广告、周边商品等商业使用需 ESA 书面单独授权。_ | ESA terms; some items CC BY-SA 3.0 IGO | ✅ 需署名 | ⚠️ 有条件 | — |
 | [DVIDS](https://www.dvidshub.net/) | 美军全球防务行动的公有领域视频与图片。 _含可识别人物时，不得暗示其为你背书。_ | Public Domain (US Government works) | — | 💚 可商用 | — |
 | [Beachfront B-Roll](https://www.beachfrontbroll.com/) | 电影人 Dustin Beckstrand 的免费高清/4K B-roll 片段。 _欢迎署名但不强制；不得作为图库转售。_ | Free (custom) | — | 💚 可商用 | — |
+| [CreatorStock](https://creatorstock.io/) <sup>[@AmxnCode](https://github.com/AmxnCode)</sup> | 创作者实拍的竖屏视频与图片素材；其中的免费内容可商用且无需署名。 _仅适用于 Free Content：可商用且无需署名；可识别人物、商标和第三方作品不在授权内，禁止汇编成竞争服务。匿名下载 API 返回未授权，需注册免费账号。_ | License for Free Content (CreatorStock Terms & Conditions) | — | 💚 可商用 | 🔑 需注册 |
 
 ## 图片素材
 
@@ -381,10 +384,12 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 感谢提供资源、提交 PR 的人：
 
 - [@muzicaed](https://github.com/muzicaed)
+- [@onefreeman1337](https://github.com/onefreeman1337)
+- [@thejamboco](https://github.com/thejamboco)
 - [@flreey](https://github.com/flreey)
 - [@vfseanm](https://github.com/vfseanm)
 - [@jaydenhertz](https://github.com/jaydenhertz)
-- [@onefreeman1337](https://github.com/onefreeman1337)
+- [@AmxnCode](https://github.com/AmxnCode)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 

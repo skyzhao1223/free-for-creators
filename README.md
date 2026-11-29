@@ -12,16 +12,16 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-223-blue" alt="223 resources">
+  <img src="https://img.shields.io/badge/resources-226-blue" alt="226 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *Links last verified 2026-11-23: 178 ok · 42 need a browser · 0 broken.*
 
-> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 223 resources in 11 categories.
+> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 226 resources in 11 categories.
 
-**At a glance:** 164 entries are 💚 safe for monetized content · 139 need ➖ no attribution · 178 need 🔓 no account · 36 are entirely CC0 / public domain · 14 more mix in CC0 items (filter per asset).
+**At a glance:** 166 entries are 💚 safe for monetized content · 141 need ➖ no attribution · 179 need 🔓 no account · 36 are entirely CC0 / public domain · 14 more mix in CC0 items (filter per asset).
 
 Every entry answers three questions that decide whether a free asset is actually usable:
 
@@ -48,9 +48,9 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 
 ## Table of Contents
 
-- [Music](#music) — 22 resources · Royalty-free and copyright-safe music for videos, streams, podcasts and games.
+- [Music](#music) — 24 resources · Royalty-free and copyright-safe music for videos, streams, podcasts and games.
 - [Sound Effects](#sound-effects) — 16 resources · Free SFX libraries, packs and ambience for video, games, podcasts and streams.
-- [Stock Footage](#stock-footage) — 17 resources · Free video clips and B-roll, including 4K, archival and public domain footage.
+- [Stock Footage](#stock-footage) — 18 resources · Free video clips and B-roll, including 4K, archival and public domain footage.
 - [Stock Photos](#stock-photos) — 33 resources · Free photography, from modern stock to museum-grade public domain archives.
 - [Fonts](#fonts) — 21 resources · Typefaces free for commercial use, including CJK families.
 - [Graphics & Icons](#graphics--icons) — 50 resources · Illustrations, icons, vectors and clipart for thumbnails, sites, slides and branding.
@@ -92,6 +92,8 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Soundimage.org](https://soundimage.org/) | Free music tracks and texture images by Eric Matyas; credit required. _Attribution page requires crediting the author in the game/video/podcast description; tracks are free for commercial projects._ | Custom free license (attribution required) | ✅ Required | 💚 Allowed | — |
 | [Ende (formerly Filmmusic.io)](https://ende.app/en) | Royalty-free production music by Sascha Ende under CC BY 4.0, commercial use included. _Renamed from filmmusic.io. CC BY 4.0 with commercial use allowed; download opens a 'License ticket' step, account requirement unverified._ | CC BY 4.0 | ✅ Required | 💚 Allowed | — |
 | [Tunetank](https://tunetank.com/) | Royalty-free music and sound effects for video creators; free tier for commercial projects. _License page allows free commercial use; check each track's terms and be aware channels may need whitelisting to avoid copyright claims._ | Tunetank license (free tier) | ❓ Varies | 💚 Allowed | 🔑 Yes |
+| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 game music tracks (Ogg plus editable MIDI), mostly loop-ready, under a perpetual royalty-free licence. _No credit needed; commercial games, film, streams and apps allowed. Do not resell the files as assets or register them with Content ID. Licence read in maintainer's public repo (itch.io unreachable)._ | OVERTURE sampler licence (custom royalty-free) | — | 💚 Allowed | — |
+| [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | Royalty-free tracks for finished projects; a free-track selection can be downloaded with a free account. _Free tracks only; a free account is needed to download. Credit in the finished project; track pages may add conditions. Monetised and client work allowed; no raw-file resale or AI training._ | No Kings Music Terms of Service (Free Tracks) | ✅ Required | ⚠️ Conditional | 🔑 Yes |
 
 ## Sound Effects
 
@@ -139,6 +141,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [ESA Multimedia](https://www.esa.int/ESA_Multimedia/Videos) | European Space Agency videos and images of Earth and space. _Free for educational, editorial and informational use with a credit; entertainment, advertising and merchandise need ESA's written authorisation._ | ESA terms; some items CC BY-SA 3.0 IGO | ✅ Required | ⚠️ Conditional | — |
 | [DVIDS](https://www.dvidshub.net/) | US military public-domain video and imagery from defense operations worldwide. _Identifiable people may not be shown endorsing anything._ | Public Domain (US Government works) | — | 💚 Allowed | — |
 | [Beachfront B-Roll](https://www.beachfrontbroll.com/) | Free HD and 4K B-roll clips from filmmaker Dustin Beckstrand. _Credit appreciated but not required; no reselling as stock._ | Free (custom) | — | 💚 Allowed | — |
+| [CreatorStock](https://creatorstock.io/) <sup>[@AmxnCode](https://github.com/AmxnCode)</sup> | Creator-shot vertical stock footage and images; a free slice is usable commercially without credit. _Free Content only: commercial use without credit; recognisable people, logos and third-party artworks are not covered; compiling a competing service is barred. A free account is needed to download._ | License for Free Content (CreatorStock Terms & Conditions) | — | 💚 Allowed | 🔑 Yes |
 
 ## Stock Photos
 
@@ -381,10 +384,12 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 Thanks to everyone whose suggestion or pull request landed here:
 
 - [@muzicaed](https://github.com/muzicaed)
+- [@onefreeman1337](https://github.com/onefreeman1337)
+- [@thejamboco](https://github.com/thejamboco)
 - [@flreey](https://github.com/flreey)
 - [@vfseanm](https://github.com/vfseanm)
 - [@jaydenhertz](https://github.com/jaydenhertz)
-- [@onefreeman1337](https://github.com/onefreeman1337)
+- [@AmxnCode](https://github.com/AmxnCode)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 

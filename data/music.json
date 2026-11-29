@@ -286,6 +286,38 @@
       "signup": "required",
       "notes": "License page allows free commercial use; check each track's terms and be aware channels may need whitelisting to avoid copyright claims.",
       "notes_zh": "许可页允许免费商用；请逐曲确认条款，并注意频道可能需加入白名单以避免版权投诉。"
+    },
+    {
+      "name": "OVERTURE: A Free Game Music Sampler",
+      "url": "https://csaf.itch.io/free-game-music-sampler",
+      "description": "68 game music tracks (Ogg plus editable MIDI), mostly loop-ready, under a perpetual royalty-free licence.",
+      "description_zh": "68 首游戏音乐（Ogg 与可编辑 MIDI），多数带循环标记，采用永久免版税授权。",
+      "license": "OVERTURE sampler licence (custom royalty-free)",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "No credit needed; commercial games, film, streams and apps allowed. Do not resell the files as assets or register them with Content ID. Licence read in maintainer's public repo (itch.io unreachable).",
+      "notes_zh": "无需署名，可用于商业游戏、视频、直播与应用；不得将文件作为素材转售或注册 Content ID。因 itch.io 无法访问，许可证在其维护者公开仓库核验。",
+      "submitted_by": "onefreeman1337",
+      "license_checked": "2026-11-29",
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/overture-free-game-music-sampler/LICENSE.txt"
+    },
+    {
+      "name": "No Kings Music",
+      "url": "https://nokingsmusic.com/",
+      "description": "Royalty-free tracks for finished projects; a free-track selection can be downloaded with a free account.",
+      "description_zh": "可用于成品项目的免版税音乐；免费曲目可通过免费账号下载。",
+      "license": "No Kings Music Terms of Service (Free Tracks)",
+      "license_family": "site-free",
+      "attribution": "required",
+      "monetization": "conditional",
+      "signup": "required",
+      "notes": "Free tracks only; a free account is needed to download. Credit in the finished project; track pages may add conditions. Monetised and client work allowed; no raw-file resale or AI training.",
+      "notes_zh": "仅限免费曲目，需免费账号下载，成片中须署名，曲目页面可能有附加条件。允许商业化及客户项目使用；不得转售原始文件或用于 AI 训练。付费曲目不在范围内。",
+      "submitted_by": "thejamboco",
+      "license_checked": "2026-11-29",
+      "license_source": "https://nokingsmusic.com/terms-of-service/"
     }
   ]
 }
