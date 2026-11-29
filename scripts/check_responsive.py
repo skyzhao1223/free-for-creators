@@ -111,7 +111,7 @@ def probe_cases(frames):
     return cases
 
 
-PROBE_HTML = """<!doctype html>
+PROBE_HTML = r"""<!doctype html>
 <html><head><meta charset="utf-8"><title>probe</title></head>
 <body>
 <pre id="ffc-probe">PENDING</pre>
