@@ -1,5 +1,5 @@
 {
-  "fingerprint": "ca87b1a0aa0e1befe021988487665017d1cd5b8bcb610e8ac94d70f0f6075e4f",
+  "fingerprint": "a508cc899a6e65c2264045965fd53fedc4706af8a77933a88316006ca8a0f541",
   "images": {
     "assets/banner.png": "d14d4181f2a1f59f091e962c5b8db19d6c0b885ddd8be720738da458726f85af",
     "assets/banner.webp": "8532e7f1298cdb641c787945f2fc4123fd6a401a45e9130695395fdb48e8713d",
@@ -8,7 +8,7 @@
   "inputs": {
     ".github/workflows/pages.yml": "110a2cf00313e81fb8b55253f6d4b6f62be4963f76b4803746e73518560a7ca5",
     "assets/social-preview.html": "3c673807b7e0a559438045b29ee8de36aa9b1d26e03f512da11de543edb4da17",
-    "scripts/check_banner.py": "a4ee5d76ed349c977fb41898796bbdda0d33bd812c3416ff4a066deef778a860",
+    "scripts/check_banner.py": "6669e1245ab6d489798217b4fa1b783a36e608c841bb506acbe21b7bdb48f35c",
     "scripts/render_banner.py": "d5f9ddbe444e4c77607f85a1b9e9b5d1fb4fc990a24bac09594ab9dc67f84235"
   },
   "render_config_version": "chrome-2x-1280x640-v1-pillow-lanczos-webp-q90-sharp-yuv-linux-fonts",
