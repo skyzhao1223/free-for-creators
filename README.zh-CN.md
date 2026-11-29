@@ -92,7 +92,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Soundimage.org](https://soundimage.org/) | Eric Matyas 提供的免费音乐与贴图素材；使用时需署名。 _署名页要求在使用作品的说明中署名；曲目可免费用于商业项目。_ | Custom free license (attribution required) | ✅ 需署名 | 💚 可商用 | — |
 | [Ende (formerly Filmmusic.io)](https://ende.app/en) | Sascha Ende 的免版税制作音乐，CC BY 4.0 授权，含商业使用。 _由 filmmusic.io 改名而来。CC BY 4.0、允许商用；下载会弹出「License ticket」步骤，是否需要账号未验证。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Tunetank](https://tunetank.com/) | 面向视频创作者的免版税音乐与音效；免费档可用于商业项目。 _许可页允许免费商用；请逐曲确认条款，并注意频道可能需加入白名单以避免版权投诉。_ | Tunetank license (free tier) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
-| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），其中 67 首带循环标记，采用永久免版税授权。 _无需署名，商业游戏、视频、直播和应用都能用；素材不得转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
+| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），其中 67 首带循环标记，采用永久免版税授权。 _无需署名，商业游戏、视频、直播和应用都能用；不得把文件当音乐素材转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
 | [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | 免版税音乐，适合成品项目；免费曲目注册后即可下载。 _只有免费曲目可用：注册后下载，在成片里署名；曲目页可能另有条件。可商用、可做客户项目，但不得转售原始文件或用于 AI 训练。_ | No Kings Music Terms of Service (Free Tracks) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 
 ## 音效
@@ -242,7 +242,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Iconoir](https://iconoir.com/) | 1,600+ 开源图标。 | MIT | — | 💚 可商用 | — |
 | [Remix Icon](https://remixicon.com/) | 中性风格的开源系统图标库。 | Apache 2.0 | — | 💚 可商用 | — |
 | [Material Symbols](https://fonts.google.com/icons) | Google 可变图标家族（Material Icons 的继任者）。 | Apache 2.0 | — | 💚 可商用 | — |
-| [Magnific (formerly Freepik)](https://www.magnific.com/) | 免费矢量图、PSD 与图片目录；免费方案需要署名。 _2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页另称免费版仅限个人使用，商用前请核对条款。_ | Magnific License (free tier) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
+| [Magnific (formerly Freepik)](https://www.magnific.com/) | 免费矢量图、PSD 与图片目录；免费方案需要署名。 _2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。_ | Magnific License (free tier) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 | [Vecteezy](https://www.vecteezy.com/free-vector) | 免费矢量图与照片，免费档需署名。 | Vecteezy Free License | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 | [3dicons](https://3dicons.co/) | 开源 3D 图标库，含 5,000+ 渲染图标。 | CC0 | — | 💚 可商用 | — |
 | [Openclipart](https://openclipart.org/) | 老牌社区剪贴画库，全部 CC0。 | CC0 | — | 💚 可商用 | — |

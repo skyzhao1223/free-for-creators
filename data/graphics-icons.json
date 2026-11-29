@@ -318,7 +318,7 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Renamed from Freepik (2026). Free tier needs a visible 'Designed by Freepik' credit link, 10 stock downloads/day; the pricing page also calls the free plan personal-use-only.",
-      "notes_zh": "2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页另称免费版仅限个人使用，商用前请核对条款。"
+      "notes_zh": "2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。"
     },
     {
       "name": "Vecteezy",

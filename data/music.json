@@ -297,8 +297,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "notes": "No credit needed; fine for commercial games, video, streams and apps. Don't resell the files or register them with Content ID. Licence checked in the maintainer's public repo (itch.io unreachable).",
-      "notes_zh": "无需署名，商业游戏、视频、直播和应用都能用；素材不得转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。",
+      "notes": "No credit needed; fine for commercial games, video, streams and apps. Don't resell the files as assets or register them with Content ID. Licence: maintainer's public repo (itch.io unreachable).",
+      "notes_zh": "无需署名，商业游戏、视频、直播和应用都能用；不得把文件当音乐素材转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。",
       "submitted_by": "onefreeman1337",
       "license_checked": "2026-11-29",
       "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/overture-free-game-music-sampler/LICENSE.txt"
