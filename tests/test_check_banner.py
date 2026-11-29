@@ -5,7 +5,6 @@ flex row with a fixed max-width, so adding a category moves geometry and nothing
 rule below is one way that can go wrong without a single pixel changing colour.
 License: CC0.
 """
-import os
 import shutil
 import sys
 import tempfile

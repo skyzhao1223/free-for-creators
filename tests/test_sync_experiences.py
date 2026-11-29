@@ -16,7 +16,6 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import build_readme  # noqa: E402
 import sync_experiences as sync  # noqa: E402
 
 TODAY = date(2026, 6, 1)

@@ -4,7 +4,6 @@ The check's value is entirely in which (page, width, view) cases it drives: a br
 nobody probes is a page nobody opened, which is the bug class the whole file exists for.
 These tests pin the case list rather than the browser work. License: CC0.
 """
-import os
 import sys
 import unittest
 from pathlib import Path

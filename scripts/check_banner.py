@@ -70,7 +70,7 @@ PROBE = """
   }
   function publish() {
     try {
-      document.title = "" + 'BANNER_PROBE ' + JSON.stringify(measure());
+      document.title = 'BANNER_PROBE ' + JSON.stringify(measure());
     } catch (e) {
       document.title = 'BANNER_PROBE_ERROR ' + e;
     }
@@ -79,7 +79,6 @@ PROBE = """
 })();
 </script>
 </body>"""
-PROBE = PROBE.replace('"" + ', "")
 
 
 def category_count(data_dir=DATA_DIR):

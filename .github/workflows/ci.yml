@@ -122,8 +122,8 @@ jobs:
         id: chrome
         run: |
           set -euo pipefail
-          # Same probe as banner.yml: ubuntu-latest ships Google Chrome preinstalled, and
-          # this repo adds no third-party setup action where it can avoid one.
+          # ubuntu-latest ships Google Chrome preinstalled, and this repo adds no
+          # third-party setup action where it can avoid one.
           found=""
           for c in google-chrome google-chrome-stable chromium-browser chromium chrome; do
             if command -v "$c" >/dev/null 2>&1; then found="$(command -v "$c")"; break; fi

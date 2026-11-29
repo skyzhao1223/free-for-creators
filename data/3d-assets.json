@@ -284,14 +284,14 @@
     {
       "name": "NebulaKit Deep Field 11",
       "url": "https://nebulakit.itch.io/nebula-skyboxes-vol1",
-      "description": "Free HDR sky environment for Godot 4.5+: 2048x1024 half-float EXR, WorldEnvironment scene and import docs (one-sky demo).",
-      "description_zh": "Godot 4.5+ 免费 HDR 天空环境（单天空 Demo）：2048×1024 半浮点 EXR、WorldEnvironment 场景与导入文档。",
+      "description": "A free HDR sky for Godot 4.5+: one 2048x1024 half-float EXR with a WorldEnvironment scene and import notes.",
+      "description_zh": "Godot 4.5+ 的免费 HDR 天空：一张 2048×1024 半浮点 EXR，附 WorldEnvironment 场景和导入说明。",
       "license": "Custom royalty-free (image) / MIT (resource files)",
       "attribution": "varies",
       "monetization": "allowed",
       "signup": "not-required",
-      "notes": "Free one-sky demo from a paid pack; finished projects may use it commercially. No resale/redistribution as stock or asset pack, and no AI training. Not CC0.",
-      "notes_zh": "付费包的免费单天空 Demo，成品项目可商用；不得作为素材包/素材站内容再分发或转售，不得用于 AI 训练；不是 CC0。",
+      "notes": "It's a free one-sky demo from a paid pack, usable in commercial projects. Don't resell or redistribute it as stock or in asset packs, and no AI training. It's free but not CC0.",
+      "notes_zh": "这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。",
       "license_family": "mixed",
       "submitted_by": "omrishragaxyz"
     },

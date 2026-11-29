@@ -4,7 +4,6 @@ The store is small but its rules are the whole moderation policy: a note only re
 site if it anchors to a real entry, carries a public GitHub thread, and reads like a story
 rather than a slogan. Each rule below is one of those promises. Stdlib only. License: CC0.
 """
-import json
 import sys
 import unittest
 from datetime import date

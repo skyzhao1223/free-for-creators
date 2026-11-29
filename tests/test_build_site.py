@@ -7,7 +7,6 @@ entries never appear because the file itself was the only thing the diff saw. St
 License: CC0.
 """
 import json
-import os
 import sys
 import unittest
 import xml.etree.ElementTree as ET

@@ -210,8 +210,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "required",
-      "notes": "Vendor opens commercial use to all individuals and merchants; the full agreement was unreachable, so verify before redistributing.",
-      "notes_zh": "官网声明向所有个人和商家开放商用；完整协议本次未能抓取，再分发前请自行核对。"
+      "notes": "The vendor says individuals and businesses can use it commercially; the full licence page was unreachable, so check before redistributing.",
+      "notes_zh": "官网称个人和商家都可商用；完整协议页面无法访问，再分发前请确认。"
     },
     {
       "name": "MiSans",

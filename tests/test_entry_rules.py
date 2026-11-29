@@ -38,7 +38,7 @@ class LengthAndCharsTests(unittest.TestCase):
     def test_rejects_pipe_which_breaks_the_markdown_table(self):
         errors, warnings = [], []
         check_entry.check_length_and_chars(entry(description="Free | paid assets"), "w", errors, warnings)
-        self.assertTrue(any("'|'" in e or "|" in e for e in errors), errors)
+        self.assertTrue(any("|" in e for e in errors), errors)
 
     def test_rejects_over_long_description(self):
         errors, warnings = [], []

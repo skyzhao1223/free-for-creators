@@ -79,7 +79,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Uppbeat](https://uppbeat.io/) | 面向创作者的现代免版税音乐，含每月免费额度。 _免费账户每月下载有上限，且必须粘贴署名链接。_ | Uppbeat Free License | ✅ 需署名 | 💚 可商用 | 🔑 需注册 |
 | [Scott Buckley](https://www.scottbuckley.com.au/library/) | 以 CC-BY 发布的电影级管弦与氛围音乐库。 _需在视频简介中署名 Scott Buckley；漏署名可能收到 YouTube 版权申诉。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Audionautix](https://audionautix.com/) | Jason Shaw 的免费摇滚、原声与电子音乐。 _允许商用，但必须署名 Jason Shaw（audionautix.com）。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
-| [Mikael Hellman](https://mikaelhellman.com/) <sup>[@muzicaed](https://github.com/muzicaed)</sup> | 单人作曲家的电影感与管弦乐器乐曲库，以 CC BY 协议免费提供。 _每首曲目都经人工核对 YouTube Content ID，页面标明核对日期；一旦发现已被登记即下架，而非仅作标注。部分曲目由 AI 辅助制作，页面均有注明。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
+| [Mikael Hellman](https://mikaelhellman.com/) <sup>[@muzicaed](https://github.com/muzicaed)</sup> | 单人作曲家的电影感与管弦乐器乐曲库，以 CC BY 协议免费提供。 _每首曲目都人工核对过 YouTube Content ID，页面会标核对日期；已登记的曲目直接下架，不只是加标记。部分曲目用了 AI 辅助，各页面都有说明。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [FreePD](https://freepd.com/) | 覆盖多种流派的公有领域音乐，零限制。 | Public Domain | — | 💚 可商用 | — |
 | [Musopen](https://musopen.org/) | 公有领域古典音乐录音、乐谱与教材。 _多数录音为公有领域；请逐项核对许可。_ | Public Domain / various | — | 💚 可商用 | — |
 | [ccMixter](https://ccmixter.org/) | 社区混音站点，曲目采用 Creative Commons 许可。 | Various CC licenses | ❓ 逐项而定 | ❓ 逐项而定 | — |
@@ -92,8 +92,8 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Soundimage.org](https://soundimage.org/) | Eric Matyas 提供的免费音乐与贴图素材；使用时需署名。 _署名页要求在使用作品的说明中署名；曲目可免费用于商业项目。_ | Custom free license (attribution required) | ✅ 需署名 | 💚 可商用 | — |
 | [Ende (formerly Filmmusic.io)](https://ende.app/en) | Sascha Ende 的免版税制作音乐，CC BY 4.0 授权，含商业使用。 _由 filmmusic.io 改名而来。CC BY 4.0、允许商用；下载会弹出「License ticket」步骤，是否需要账号未验证。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Tunetank](https://tunetank.com/) | 面向视频创作者的免版税音乐与音效；免费档可用于商业项目。 _许可页允许免费商用；请逐曲确认条款，并注意频道可能需加入白名单以避免版权投诉。_ | Tunetank license (free tier) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
-| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），多数带循环标记，采用永久免版税授权。 _无需署名，可用于商业游戏、视频、直播与应用；不得将文件作为素材转售或注册 Content ID。因 itch.io 无法访问，许可证在其维护者公开仓库核验。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
-| [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | 可用于成品项目的免版税音乐；免费曲目可通过免费账号下载。 _仅限免费曲目，需免费账号下载，成片中须署名，曲目页面可能有附加条件。允许商业化及客户项目使用；不得转售原始文件或用于 AI 训练。付费曲目不在范围内。_ | No Kings Music Terms of Service (Free Tracks) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
+| [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），其中 67 首带循环标记，采用永久免版税授权。 _无需署名，商业游戏、视频、直播和应用都能用；素材不得转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
+| [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | 免版税音乐，适合成品项目；免费曲目注册后即可下载。 _只有免费曲目可用：注册后下载，在成片里署名；曲目页可能另有条件。可商用、可做客户项目，但不得转售原始文件或用于 AI 训练。_ | No Kings Music Terms of Service (Free Tracks) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 
 ## 音效
 
@@ -115,7 +115,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [SFXMint](https://sfxmint.com/) <sup>[@flreey](https://github.com/flreey)</sup> | 免费 CC0 游戏与 UI 音效库，提供 WAV/MP3 下载；素材由 AI 生成或程序合成。 _站内音效素材均为 CC0；独立的 AI 生成功能另行计费——发布前请先试听确认。_ | CC0 | — | 💚 可商用 | — |
 | [Soundza](https://soundza.com/) <sup>[@vfseanm](https://github.com/vfseanm)</sup> | 免费音效、音乐循环与环境音库（WAV/MP3）；免署名、可商用。 _前 3 个下载免注册，之后需免费账号；不得把音效作为独立文件再分发、转售，或用于训练 AI 模型。_ | Soundza Standard License | — | 💚 可商用 | 🔑 需注册 |
 | [99Sounds](https://99sounds.org/) | 免费免版税音效包与插件；个人与商业项目可用，无需署名。 _许可页允许不限量商用且免署名；但不得单独转售或再分发这些音频文件，也不得用其素材制作白噪音或助眠类 App。_ | 99Sounds license (royalty-free) | — | 💚 可商用 | — |
-| [DailySounds](https://dailysounds.org/) <sup>[@jaydenhertz](https://github.com/jaydenhertz)</sup> | 免费音效库，涵盖 UI、打击、爆炸、科幻、脚步、氛围与梗类片段；可在线试听并下载 MP3/WAV/OGG，可商用、免署名。 _站点称无需注册，但本次未能从干净环境确认下载流程，故记为未知（unknown）。部分音效标题涉及影视、品牌或名人，许可称其为粉丝/梗类创作，商用是否合适需自行判断。禁止转售、再分发原始文件及注册 Content ID。_ | DailySounds Sound License | — | 💚 可商用 | ❓ |
+| [DailySounds](https://dailysounds.org/) <sup>[@jaydenhertz](https://github.com/jaydenhertz)</sup> | 免费音效库，涵盖 UI、打击、爆炸、科幻、脚步、氛围与梗类片段；可在线试听并下载 MP3/WAV/OGG，可商用、免署名。 _注册要求未能确认：未在干净浏览器里验证下载流程。片名、品牌或名人相关的音效属于粉丝/梗类内容，商用前请看清。禁止转售、再分发及注册 Content ID。_ | DailySounds Sound License | — | 💚 可商用 | ❓ |
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 个温馨音效（WAV 与 OGG），适用于种田、烹饪与宠物游戏，含 5 个循环音；免费样包，可用于商业项目。 _可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。_ | Hearthlight sampler licence (custom royalty-free) | — | 💚 可商用 | — |
 
 ## 视频素材
@@ -141,7 +141,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [ESA Multimedia](https://www.esa.int/ESA_Multimedia/Videos) | 欧洲航天局的地球与太空视频、图片。 _教育、编辑与信息类用途免费（须署名，如「Video: ESA」或「©ESA」）；娱乐、广告、周边商品等商业使用需 ESA 书面单独授权。_ | ESA terms; some items CC BY-SA 3.0 IGO | ✅ 需署名 | ⚠️ 有条件 | — |
 | [DVIDS](https://www.dvidshub.net/) | 美军全球防务行动的公有领域视频与图片。 _含可识别人物时，不得暗示其为你背书。_ | Public Domain (US Government works) | — | 💚 可商用 | — |
 | [Beachfront B-Roll](https://www.beachfrontbroll.com/) | 电影人 Dustin Beckstrand 的免费高清/4K B-roll 片段。 _欢迎署名但不强制；不得作为图库转售。_ | Free (custom) | — | 💚 可商用 | — |
-| [CreatorStock](https://creatorstock.io/) <sup>[@AmxnCode](https://github.com/AmxnCode)</sup> | 创作者实拍的竖屏视频与图片素材；其中的免费内容可商用且无需署名。 _仅适用于 Free Content：可商用且无需署名；可识别人物、商标和第三方作品不在授权内，禁止汇编成竞争服务。匿名下载 API 返回未授权，需注册免费账号。_ | License for Free Content (CreatorStock Terms & Conditions) | — | 💚 可商用 | 🔑 需注册 |
+| [CreatorStock](https://creatorstock.io/) <sup>[@AmxnCode](https://github.com/AmxnCode)</sup> | 创作者拍摄的竖屏视频与图片；免费内容可商用，无需署名。 _免费内容可商用、无需署名；含可识别人物、商标或第三方作品的内容不在授权内，也不能汇编成同类素材服务。下载需注册免费账号。_ | License for Free Content (CreatorStock Terms & Conditions) | — | 💚 可商用 | 🔑 需注册 |
 
 ## 图片素材
 
@@ -206,7 +206,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Sarasa Gothic (更纱黑体)](https://github.com/be5invis/Sarasa-Gothic) | 将思源黑体与 Iosevka 合并，使中日韩文字在代码与终端中等宽对齐。 | SIL Open Font License 1.1 | — | 💚 可商用 | — |
 | [Smiley Sans (得意黑)](https://atelier-anchor.com/typefaces/smiley-sans) | atelier Anchor 开源的中文窄斜标题黑体，适用于大标题与海报。 | SIL Open Font License 1.1 | — | 💚 可商用 | — |
 | [LXGW WenKai (霞鹜文楷)](https://github.com/lxgw/LxgwWenKai) | 基于 Klee One 的开源中文楷体家族，适合阅读、字幕与引文排版。 | SIL Open Font License 1.1 | — | 💚 可商用 | — |
-| [Alibaba PuHuiTi (阿里巴巴普惠体)](https://www.alibabafonts.com/) | 阿里巴巴开放商业授权给个人与商家的中文字体家族。 _官网声明向所有个人和商家开放商用；完整协议本次未能抓取，再分发前请自行核对。_ | Alibaba PuHuiTi License (free commercial use) | — | 💚 可商用 | 🔑 需注册 |
+| [Alibaba PuHuiTi (阿里巴巴普惠体)](https://www.alibabafonts.com/) | 阿里巴巴开放商业授权给个人与商家的中文字体家族。 _官网称个人和商家都可商用；完整协议页面无法访问，再分发前请确认。_ | Alibaba PuHuiTi License (free commercial use) | — | 💚 可商用 | 🔑 需注册 |
 | [MiSans](https://hyperos.mi.com/font/) | 小米 MiSans 字体家族，覆盖中文、拉丁等多语言；官方声明全球免费商用。 _官方页面标注全球免费商用，无需署名。_ | MiSans Font License (free commercial use) | — | 💚 可商用 | — |
 | [Fontsource](https://fontsource.org/) | 以 npm 包或 CDN 文件自托管开源字体，覆盖 2000+ 字体家族。 _字体许可随各家族（多为 OFL）；平台本身为 MIT，文件自托管。_ | OFL / Apache / MIT (per family); tooling under MIT | ❓ 逐项而定 | 💚 可商用 | — |
 | [Pretendard](https://github.com/orioncactus/pretendard) | 基于 Inter 与思源黑体的韩文新无衬线字体家族，九个字重并提供可变字体。 | SIL Open Font License 1.1 | — | 💚 可商用 | — |
@@ -242,7 +242,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Iconoir](https://iconoir.com/) | 1,600+ 开源图标。 | MIT | — | 💚 可商用 | — |
 | [Remix Icon](https://remixicon.com/) | 中性风格的开源系统图标库。 | Apache 2.0 | — | 💚 可商用 | — |
 | [Material Symbols](https://fonts.google.com/icons) | Google 可变图标家族（Material Icons 的继任者）。 | Apache 2.0 | — | 💚 可商用 | — |
-| [Magnific (formerly Freepik)](https://www.magnific.com/) | 免费矢量图、PSD 与图片目录；免费方案需要署名。 _2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页另称免费版仅限个人使用（与条款口径不一致，商用前请自行核对）。_ | Magnific License (free tier) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
+| [Magnific (formerly Freepik)](https://www.magnific.com/) | 免费矢量图、PSD 与图片目录；免费方案需要署名。 _2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页另称免费版仅限个人使用，商用前请核对条款。_ | Magnific License (free tier) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 | [Vecteezy](https://www.vecteezy.com/free-vector) | 免费矢量图与照片，免费档需署名。 | Vecteezy Free License | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 | [3dicons](https://3dicons.co/) | 开源 3D 图标库，含 5,000+ 渲染图标。 | CC0 | — | 💚 可商用 | — |
 | [Openclipart](https://openclipart.org/) | 老牌社区剪贴画库，全部 CC0。 | CC0 | — | 💚 可商用 | — |
@@ -266,7 +266,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Radix Icons](https://www.radix-ui.com/icons) | 统一的 15x15 图标集，提供 React 组件与 SVG。 | MIT | — | 💚 可商用 | — |
 | [System UIcons](https://systemuicons.com/) | 面向系统与产品的图标集，提供 SVG 与 Webfont。 _站点未指名许可证，而是声明自己的条款：「随意使用，无需署名」。_ | Free use, no attribution (the site's own terms) | — | 💚 可商用 | — |
 | [UXWing](https://uxwing.com/) | 提供多种风格 SVG/PNG 下载的图标库，内置 SVG 编辑器。 _不允许转售图标；品牌 logo 与图标名称适用许可中的单独条款。_ | Site licence (commercial use, no attribution) | — | 💚 可商用 | — |
-| [Oreo Doodle Icons](https://doodle.oreoui.com/) <sup>[@nicoletangnan](https://github.com/nicoletangnan)</sup> | 手绘 SVG 图标，会自己画出来并持续轻微抖动，提供 SVG 文件与 React 组件。 _免费图标在 GitHub 与 npm（@oreo-design/doodle-icons）上以 MIT 发布；另售的 Pro 付费图标不在此条目范围内。_ | MIT | — | 💚 可商用 | — |
+| [Oreo Doodle Icons](https://doodle.oreoui.com/) <sup>[@nicoletangnan](https://github.com/nicoletangnan)</sup> | 手绘 SVG 图标，会自己画出来并持续轻微抖动，提供 SVG 文件与 React 组件。 _免费图标在 GitHub 与 npm（@oreo-design/doodle-icons）上以 MIT 发布；另售的 Pro 图标不在这个条目里。_ | MIT | — | 💚 可商用 | — |
 
 ## 配色与渐变
 
@@ -346,7 +346,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Open HDRI](https://openhdri.org/) | 实景拍摄的 HDRI，以 CC0 发布，提供未裁切的线性高分辨率文件。 _官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。_ | CC0 | — | 💚 可商用 | — |
 | [No Emotion HDRs](https://noemotionhdrs.net/) | 用于打光与天空替换的免费 HDRI 天空，实地拍摄而非生成。 _CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。_ | CC BY-ND 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Share Textures](https://www.sharetextures.com/) | 采用自定义 CC0 类许可的 PBR 材质与 3D 模型，最高 4K 分辨率。 _自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。_ | Custom CC0-based license | — | 💚 可商用 | — |
-| [NebulaKit Deep Field 11](https://nebulakit.itch.io/nebula-skyboxes-vol1) <sup>[@omrishragaxyz](https://github.com/omrishragaxyz)</sup> | Godot 4.5+ 免费 HDR 天空环境（单天空 Demo）：2048×1024 半浮点 EXR、WorldEnvironment 场景与导入文档。 _付费包的免费单天空 Demo，成品项目可商用；不得作为素材包/素材站内容再分发或转售，不得用于 AI 训练；不是 CC0。_ | Custom royalty-free (image) / MIT (resource files) | ❓ 逐项而定 | 💚 可商用 | — |
+| [NebulaKit Deep Field 11](https://nebulakit.itch.io/nebula-skyboxes-vol1) <sup>[@omrishragaxyz](https://github.com/omrishragaxyz)</sup> | Godot 4.5+ 的免费 HDR 天空：一张 2048×1024 半浮点 EXR，附 WorldEnvironment 场景和导入说明。 _这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。_ | Custom royalty-free (image) / MIT (resource files) | ❓ 逐项而定 | 💚 可商用 | — |
 | [cgbookcase](https://www.cgbookcase.com/) | CC0 授权的 PBR 贴图、HDRI 与 3D 资源，适用于游戏引擎与渲染。 _首页声明 CC0，贴图可免费商用。_ | CC0 1.0 | — | 💚 可商用 | — |
 | [Sketchfab](https://sketchfab.com/) | 3D 模型平台，可按许可筛选，CC0 与 CC BY 模型可免费下载。 _下载需注册免费账号；使用前务必查看模型页的许可标签。_ | Mixed (CC0 / CC BY per model) | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender 资产库插件，免费提供大量模型、材质与 HDRI。 _需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。_ | Mixed (CC0 and royalty-free, per asset) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
