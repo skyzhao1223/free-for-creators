@@ -117,7 +117,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [99Sounds](https://99sounds.org/) | 免费免版税音效包与插件；个人与商业项目可用，无需署名。 _许可页允许不限量商用且免署名；但不得单独转售或再分发这些音频文件，也不得用其素材制作白噪音或助眠类 App。_ | 99Sounds license (royalty-free) | — | 💚 可商用 | — |
 | [DailySounds](https://dailysounds.org/) <sup>[@jaydenhertz](https://github.com/jaydenhertz)</sup> | 免费音效库，涵盖 UI、打击、爆炸、科幻、脚步、氛围与梗类片段；可在线试听并下载 MP3/WAV/OGG，可商用、免署名。 _注册要求未能确认：未在干净浏览器里验证下载流程。片名、品牌或名人相关的音效属于粉丝/梗类内容，商用前请看清。禁止转售、再分发及注册 Content ID。_ | DailySounds Sound License | — | 💚 可商用 | ❓ |
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 个温馨音效（WAV 与 OGG），适用于种田、烹饪与宠物游戏，含 5 个循环音；免费样包，可用于商业项目。 _可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。_ | Hearthlight sampler licence (custom royalty-free) | — | 💚 可商用 | — |
-| [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。 _可商用且免署名；音效不得作为音效转售、注册 Content ID 或铸成 NFT。itch.io 在此无法访问，许可在其维护者公开仓库核验。_ | Reelhouse 00 custom royalty-free licence | — | 💚 可商用 | — |
+| [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。 _itch.io 页面声明免费、可商用且免署名，购买页提供免账号下载入口；音效不得作为音效转售、注册 Content ID 或铸成 NFT，完整条款见 LICENSE.txt。_ | Reelhouse 00 custom royalty-free licence | — | 💚 可商用 | — |
 
 ## 视频素材
 
