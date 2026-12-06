@@ -12,16 +12,16 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-226-blue" alt="226 resources">
+  <img src="https://img.shields.io/badge/resources-228-blue" alt="228 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *链接最近校验于 2026-11-30：188 正常 · 37 需人工确认 · 0 死链。*
 
-> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、226 个资源。
+> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、228 个资源。
 
-**一眼看数据**：166 条 💚 可直接用于货币化内容 · 141 条 ➖ 无需署名 · 179 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：168 条 💚 可直接用于货币化内容 · 143 条 ➖ 无需署名 · 181 条 🔓 无需注册 · 37 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -49,7 +49,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 ## 目录
 
 - [音乐](#音乐) — 24 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
-- [音效](#音效) — 16 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
+- [音效](#音效) — 17 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
 - [视频素材](#视频素材) — 18 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
 - [图片素材](#图片素材) — 33 个资源 · 免费摄影图片，从现代图库到博物馆级公有领域档案。
 - [字体](#字体) — 21 个资源 · 可免费商用的字体，含中日韩字体家族。
@@ -57,7 +57,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [配色与渐变](#配色与渐变) — 6 个资源 · 可复制到设计中的配色与渐变，每项都注明许可证。
 - [视频制作](#视频制作) — 10 个资源 · LUT、调色资产、转场与剪辑软件模板。
 - [样机与设计模板](#样机与设计模板) — 12 个资源 · PSD/设备样机、封面图与社交媒体模板。
-- [3D 与游戏素材](#3d-与游戏素材) — 27 个资源 · 模型、HDRI、PBR 材质、角色与游戏即用素材包。
+- [3D 与游戏素材](#3d-与游戏素材) — 28 个资源 · 模型、HDRI、PBR 材质、角色与游戏即用素材包。
 - [聚合搜索](#聚合搜索) — 9 个资源 · 跨开放许可图片、音频与媒体的聚合搜索。
 - [创作者使用经历](#创作者使用经历)
 - [相关清单](#相关清单)
@@ -117,6 +117,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [99Sounds](https://99sounds.org/) | 免费免版税音效包与插件；个人与商业项目可用，无需署名。 _许可页允许不限量商用且免署名；但不得单独转售或再分发这些音频文件，也不得用其素材制作白噪音或助眠类 App。_ | 99Sounds license (royalty-free) | — | 💚 可商用 | — |
 | [DailySounds](https://dailysounds.org/) <sup>[@jaydenhertz](https://github.com/jaydenhertz)</sup> | 免费音效库，涵盖 UI、打击、爆炸、科幻、脚步、氛围与梗类片段；可在线试听并下载 MP3/WAV/OGG，可商用、免署名。 _注册要求未能确认：未在干净浏览器里验证下载流程。片名、品牌或名人相关的音效属于粉丝/梗类内容，商用前请看清。禁止转售、再分发及注册 Content ID。_ | DailySounds Sound License | — | 💚 可商用 | ❓ |
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 个温馨音效（WAV 与 OGG），适用于种田、烹饪与宠物游戏，含 5 个循环音；免费样包，可用于商业项目。 _可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。_ | Hearthlight sampler licence (custom royalty-free) | — | 💚 可商用 | — |
+| [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。 _可商用且免署名；音效不得作为音效转售、注册 Content ID 或铸成 NFT。itch.io 在此无法访问，许可在其维护者公开仓库核验。_ | Reelhouse 00 custom royalty-free licence | — | 💚 可商用 | — |
 
 ## 视频素材
 
@@ -350,6 +351,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [cgbookcase](https://www.cgbookcase.com/) | CC0 授权的 PBR 贴图、HDRI 与 3D 资源，适用于游戏引擎与渲染。 _首页声明 CC0，贴图可免费商用。_ | CC0 1.0 | — | 💚 可商用 | — |
 | [Sketchfab](https://sketchfab.com/) | 3D 模型平台，可按许可筛选，CC0 与 CC BY 模型可免费下载。 _下载需注册免费账号；使用前务必查看模型页的许可标签。_ | Mixed (CC0 / CC BY per model) | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender 资产库插件，免费提供大量模型、材质与 HDRI。 _需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。_ | Mixed (CC0 and royalty-free, per asset) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models) <sup>[@carrabre](https://github.com/carrabre)</sup> | Mint 免费模型库的 CC0 3D 模型，提供 GLB 下载且无需注册账号。 _CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。_ | CC0 1.0 Universal | — | 💚 可商用 | — |
 
 ## 聚合搜索
 
@@ -392,6 +394,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [@AmxnCode](https://github.com/AmxnCode)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
+- [@carrabre](https://github.com/carrabre)
 
 投稿者的名字会出现在对应条目旁；合并过 PR 的人会自动记录在 [`contributors.json`](contributors.json) 里，并署在它新增的条目旁；纠正与死链修复则以对应 issue / PR 为凭。想加入这份名单，请看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

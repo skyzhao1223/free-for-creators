@@ -333,6 +333,22 @@
       "signup": "required",
       "notes": "Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models.",
       "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。"
+    },
+    {
+      "name": "Mint Free 3D Models",
+      "url": "https://mint.gg/free-3d-models",
+      "description": "Downloadable CC0 3D models in GLB format from Mint's free collection; no account needed.",
+      "description_zh": "Mint 免费模型库的 CC0 3D 模型，提供 GLB 下载且无需注册账号。",
+      "license": "CC0 1.0 Universal",
+      "license_family": "cc0",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "CC0 covers this collection's models, not private user creations or Mint's paid generation service; Kenney CC0 Car Kit vehicles are included.",
+      "notes_zh": "CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。",
+      "submitted_by": "carrabre",
+      "license_checked": "2026-12-06",
+      "license_source": "https://mint.gg/free-3d-models/catalog.json"
     }
   ]
 }

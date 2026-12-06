@@ -222,6 +222,22 @@
       "submitted_by": "onefreeman1337",
       "license_checked": "2026-11-24",
       "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/hearthlight-00-free-sampler/LICENSE.txt"
+    },
+    {
+      "name": "Reelhouse 00: Free Casino Sound Effects Sampler",
+      "url": "https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler",
+      "description": "46 casino SFX (WAV/OGG, 6 loops) for slots, roulette, dice and chips; free for commercial use without credit.",
+      "description_zh": "46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。",
+      "license": "Reelhouse 00 custom royalty-free licence",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Commercial use needs no credit; sounds may not be resold as sounds, Content-ID claimed or NFT-minted. itch.io unreachable here; licence verified in the maintainer's public repo.",
+      "notes_zh": "可商用且免署名；音效不得作为音效转售、注册 Content ID 或铸成 NFT。itch.io 在此无法访问，许可在其维护者公开仓库核验。",
+      "submitted_by": "onefreeman1337",
+      "license_checked": "2026-12-06",
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/reelhouse-00-free-casino-sound-effects-sampler/LICENSE.txt"
     }
   ]
 }
