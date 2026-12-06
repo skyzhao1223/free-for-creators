@@ -1,0 +1,65 @@
+name: Translation board
+
+# The directory is authored in English and translated into more languages as people
+# volunteer them. This job turns "which entries still need a translation" into a tracking
+# issue a contributor can claim from, instead of a list the maintainer has to hand-roll.
+# It is a report, not a gate: a language only becomes enforced once it reaches full
+# coverage (see scripts/check_entry.py --strict-zh for the enforced pioneer).
+on:
+  schedule:
+    - cron: "0 6 * * 1" # 06:00 UTC every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Compute the translation backlog
+        id: board
+        env:
+          REPORT: ${{ runner.temp }}/translation.md
+        run: |
+          set -euo pipefail
+          python3 scripts/translation_status.py --lang zh-TW --limit 60 | tee "$REPORT"
+      - name: Open or update the tracking issue
+        uses: actions/github-script@v9
+        env:
+          REPORT: ${{ runner.temp }}/translation.md
+        with:
+          script: |
+            const fs = require("fs");
+            const p = process.env.REPORT;
+            const report = (p && fs.existsSync(p)) ? fs.readFileSync(p, "utf8") : "_Report unavailable — see workflow logs._";
+            const { owner, repo } = context.repo;
+            const title = "🌐 Translation backlog: zh-TW";
+            const body = report +
+              "\n---\n" +
+              "Claim a few entries and send a small PR that adds `description_zh_tw` (and " +
+              "`notes_zh_tw` when the entry has English `notes`) to the same `data/*.json` " +
+              "entry. One fact per field; keep the licence limits precise.\n\n" +
+              "- Native wording beats machine translation. Machine translation is fine as a " +
+              "draft, but `notes`/`license` caveats carry legal meaning — have a human check " +
+              "those before opening the PR.\n" +
+              "- Credit is automatic: merging a PR adds you to `contributors.json`.\n" +
+              "- This issue is regenerated weekly; it closes itself when the language reaches " +
+              "full coverage (the workflow updates it, so please do not edit the numbers by hand).";
+            const { data: open } = await github.rest.issues.listForRepo({
+              owner, repo, state: "open", per_page: 100,
+            });
+            const existing = open.find((i) => i.title === title);
+            if (existing) {
+              await github.rest.issues.update({ owner, repo, issue_number: existing.number, body });
+            } else {
+              await github.rest.issues.create({
+                owner, repo, title, body, labels: ["help wanted", "good first issue"],
+              });
+            }

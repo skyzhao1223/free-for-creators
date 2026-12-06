@@ -267,6 +267,17 @@ To correct a credit by hand, edit `contributors.json` (or the entry's `submitted
   Because of the empty-listing trap, **prefer a section root over a filtered/tag URL**: tag listings empty out as sites change and nothing in CI will notice. If you cannot confirm a free-section URL, keep the homepage and say in `notes` how to reach the free assets. Never paper over it with `skip_linkcheck` — that field is for login walls only. Motion Array is the standing example: it has **no** combined free-browse URL any more (`/browse/free/` is its own 404, `/free/` 301s to the homepage), only bot-walled per-category pages such as `/after-effects-templates/free/`, so its entry stays on the homepage.
 - Prefer the resource's own domain over aggregators, except for aggregator-type entries (search engines).
 
+## Contributing a translation
+
+The directory is authored in English, and `_zh` is the first translated column. More languages come the same way — as `description_<suffix>` / `notes_<suffix>` fields on the same entry, never a second copy of the list. The weekly [translation board](../../issues?q=is%3Aissue%20%22Translation%20backlog%22) (driven by [`scripts/translation_status.py`](scripts/translation_status.py) and [`.github/workflows/translation.yml`](.github/workflows/translation.yml)) lists the entries that still need one, so you can claim a handful and send a small PR:
+
+1. Pick a few entries from the board issue.
+2. Add `description_<suffix>` (and `notes_<suffix>` when the entry has English `notes`) to the same entry in `data/*.json`. Field suffixes are `_zh` (existing), `_zh_tw`, `_ja`, `_ko` — the tag lowercased with `-` folded to `_`.
+3. Keep one fact per field and the licence limits precise. Native wording beats machine translation; machine translation is acceptable as a draft, but `notes`/`license` caveats carry legal meaning and must be checked by a human before the PR opens.
+4. Credit is automatic — merging a PR adds you to `contributors.json`.
+
+A language is only *enforced* once it reaches full coverage; until then the board is a report, not a gate, so a half-translated language cannot block anyone.
+
 ## Website
 
 The interactive directory at https://skyzhao1223.github.io/free-for-creators/ is a dependency-free single-page app ([`site/index.html`](site/index.html)) that fetches the very same `data/*.json` at runtime — no second source of truth. Two scripts produce everything the deployed site needs:

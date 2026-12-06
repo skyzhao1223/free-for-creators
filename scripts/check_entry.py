@@ -92,7 +92,8 @@ VAGUE_SIZE_ZH = re.compile(r"(超大|超多|超全|超丰富|极多|极其丰富
 # Fields whose wording is ours. `license` is excluded on purpose: it often quotes the
 # source's own name for its terms ("Flaticon Free License", "Pixabay Content License"), and
 # rewriting a quoted name to satisfy a style rule would make it stop matching the source.
-TEXT_FIELDS = ("description", "description_zh", "notes", "notes_zh", "name")
+TEXT_FIELDS = ("description", "description_zh", "notes", "notes_zh",
+               "description_zh_tw", "notes_zh_tw", "name")
 
 
 def check_length_and_chars(entry, where, errors, warnings):

@@ -55,6 +55,11 @@
           "maxLength": 160,
           "description": "Chinese description. Optional, and deliberately not in the required list above: an entry without one renders in English on the Chinese page, and check_entry.py prints a warning rather than failing the build. Native wording still beats machine translation, so contributors are encouraged to supply it."
         },
+        "description_zh_tw": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Traditional Chinese description (zh-TW). Optional translation contributed via the translation board; absent until a contributor fills it in."
+        },
         "license": {
           "type": "string",
           "description": "License name as the source states it, e.g. 'CC0', 'Pixabay Content License', 'Various (per item)'. Free text — for filtering use license_family."
@@ -88,6 +93,11 @@
           "type": "string",
           "maxLength": 200,
           "description": "Chinese caveats. Optional — the zh README falls back to English."
+        },
+        "notes_zh_tw": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Traditional Chinese caveats (zh-TW). Optional translation contributed via the translation board."
         },
         "submitted_by": {
           "type": "string",
