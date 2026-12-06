@@ -29,8 +29,38 @@ translation — never soften or drop it.
 
 ## ja
 
-_(add the Japanese term pairs here when `ja` is adopted.)_
+| English | ja |
+| --- | --- |
+| description | 説明 |
+| notes | 備考 |
+| license | ライセンス |
+| attribution / credit | クレジット表記 / 帰属表示 |
+| monetization / commercial use | 商用利用 |
+| signup / account | 登録 / アカウント |
+| royalty-free | ロイヤリティフリー |
+| public domain | パブリックドメイン |
+| allowed | 許可 |
+| conditional | 条件付き |
+| varies | 項目による |
+| not-allowed | 不可 |
+| required | 必須 |
+| not-required | 不要 |
 
 ## ko
 
-_(add the Korean term pairs here when `ko` is adopted.)_
+| English | ko |
+| --- | --- |
+| description | 설명 |
+| notes | 비고 |
+| license | 라이선스 |
+| attribution / credit | 저작자 표시 / 크레딧 |
+| monetization / commercial use | 상업적 이용 |
+| signup / account | 가입 / 계정 |
+| royalty-free | 로열티 프리 |
+| public domain | 퍼블릭 도메인 |
+| allowed | 허용 |
+| conditional | 조건부 |
+| varies | 항목별 상이 |
+| not-allowed | 불가 |
+| required | 필수 |
+| not-required | 불필요 |

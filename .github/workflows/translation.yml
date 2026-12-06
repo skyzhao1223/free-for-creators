@@ -47,7 +47,7 @@ jobs:
             let glossary = "";
             if (fs.existsSync("TRANSLATION_GLOSSARY.md")) {
               const doc = fs.readFileSync("TRANSLATION_GLOSSARY.md", "utf8");
-              const re = new RegExp("## " + lang + "\\b([\\s\\S]*?)(?=\\n## |\\Z)");
+              const re = new RegExp("## " + lang + "\\b([\\s\\S]*?)(?=\\n## |$)");
               const m = doc.match(re);
               if (m) glossary = "\n## " + lang + " glossary\n\n" + m[1].trim();
             }
