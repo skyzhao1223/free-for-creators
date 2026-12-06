@@ -276,7 +276,7 @@ The directory is authored in English, and `_zh` is the first translated column. 
 3. Keep one fact per field and the licence limits precise. Native wording beats machine translation; machine translation is acceptable as a draft, but `notes`/`license` caveats carry legal meaning and must be checked by a human before the PR opens.
 4. Credit is automatic — merging a PR adds you to `contributors.json`.
 
-Keep the wording consistent with the glossary the board issue carries. For zh-TW the fixed pairs are: description→描述, notes→備註, license→授權條款, attribution/credit→署名, monetization/commercial use→商用, signup/account→註冊/帳號, royalty-free→免版稅, public domain→公有領域, allowed→允許, conditional→有條件, varies→視情況, not-allowed→不允許, required→需要, not-required→不需要. A restriction named in the English `notes` (no resale, Content ID, AI training) must survive the translation — do not soften it.
+Keep the wording consistent with [`TRANSLATION_GLOSSARY.md`](TRANSLATION_GLOSSARY.md) — one section per language, and the board issue embeds that language's section. A restriction named in the English `notes` (no resale, Content ID, AI training) must survive the translation — do not soften it.
 
 A language is only *enforced* once it reaches full coverage; until then the board is a report, not a gate, so a half-translated language cannot block anyone.
 
