@@ -60,6 +60,16 @@
           "maxLength": 160,
           "description": "Traditional Chinese description (zh-TW). Optional translation contributed via the translation board; absent until a contributor fills it in."
         },
+        "description_ja": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Japanese description. Optional translation contributed via the translation board; absent until a contributor fills it in."
+        },
+        "description_ko": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "Korean description. Optional translation contributed via the translation board; absent until a contributor fills it in."
+        },
         "license": {
           "type": "string",
           "description": "License name as the source states it, e.g. 'CC0', 'Pixabay Content License', 'Various (per item)'. Free text — for filtering use license_family."
@@ -98,6 +108,16 @@
           "type": "string",
           "maxLength": 200,
           "description": "Traditional Chinese caveats (zh-TW). Optional translation contributed via the translation board."
+        },
+        "notes_ja": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Japanese caveats. Optional translation contributed via the translation board."
+        },
+        "notes_ko": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Korean caveats. Optional translation contributed via the translation board."
         },
         "submitted_by": {
           "type": "string",

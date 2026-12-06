@@ -1,10 +1,10 @@
 name: Translation board
 
 # The directory is authored in English and translated into more languages as people
-# volunteer them. This job turns "which entries still need a translation" into a tracking
-# issue a contributor can claim from, instead of a list the maintainer has to hand-roll.
-# It is a report, not a gate: a language only becomes enforced once it reaches full
-# coverage (see scripts/check_entry.py --strict-zh for the enforced pioneer).
+# volunteer them. This job turns "which entries still need a translation" into one tracking
+# issue per language a contributor can claim from, instead of a list the maintainer has to
+# hand-roll. It is a report, not a gate: a language only becomes enforced once it reaches
+# full coverage (see scripts/check_entry.py --strict-zh for the enforced pioneer).
 on:
   schedule:
     - cron: "0 6 * * 1" # 06:00 UTC every Monday
@@ -18,32 +18,40 @@ jobs:
   board:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    strategy:
+      matrix:
+        lang: ["zh-TW", "ja", "ko"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Compute the translation backlog
-        id: board
         env:
           REPORT: ${{ runner.temp }}/translation.md
+          LANG: ${{ matrix.lang }}
         run: |
           set -euo pipefail
-          python3 scripts/translation_status.py --lang zh-TW --limit 60 | tee "$REPORT"
+          python3 scripts/translation_status.py --lang "$LANG" --limit 60 | tee "$REPORT"
       - name: Open or update the tracking issue
         uses: actions/github-script@v9
         env:
           REPORT: ${{ runner.temp }}/translation.md
+          LANG: ${{ matrix.lang }}
         with:
           script: |
             const fs = require("fs");
             const p = process.env.REPORT;
             const report = (p && fs.existsSync(p)) ? fs.readFileSync(p, "utf8") : "_Report unavailable — see workflow logs._";
             const { owner, repo } = context.repo;
-            const lang = "zh-TW";
+            const lang = process.env.LANG;
             const title = "🌐 Translation backlog: " + lang;
+            // Field suffix matches scripts/translation_status.py: "_" + tag, hyphens folded.
+            const suffix = "_" + lang.toLowerCase().replace(/-/g, "_");
+            const dField = "description" + suffix;
+            const nField = "notes" + suffix;
             // The glossary lives in TRANSLATION_GLOSSARY.md (single source of truth); pull
-            // just this language's section so a future ja/ko board never leaks zh-TW terms.
+            // just this language's section so a ja board never leaks zh-TW terms.
             let glossary = "";
             if (fs.existsSync("TRANSLATION_GLOSSARY.md")) {
               const doc = fs.readFileSync("TRANSLATION_GLOSSARY.md", "utf8");
@@ -53,8 +61,8 @@ jobs:
             }
             const body = report +
               "\n---\n" +
-              "Claim a few entries and send a small PR that adds `description_zh_tw` (and " +
-              "`notes_zh_tw` when the entry has English `notes`) to the same `data/*.json` " +
+              "Claim a few entries and send a small PR that adds `" + dField + "` (and " +
+              "`" + nField + "` when the entry has English `notes`) to the same `data/*.json` " +
               "entry. One fact per field; keep the licence limits precise.\n\n" +
               "- Native wording beats machine translation. Machine translation is fine as a " +
               "draft, but `notes`/`license` caveats carry legal meaning — have a human check " +

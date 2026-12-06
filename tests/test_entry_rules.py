@@ -142,6 +142,13 @@ class CoherenceTests(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertTrue(any("notes_zh" in w for w in warnings), warnings)
 
+    def test_translation_fields_are_optional_not_required(self):
+        for f in ("description_zh_tw", "notes_zh_tw",
+                  "description_ja", "notes_ja",
+                  "description_ko", "notes_ko"):
+            self.assertIn(f, check_entry.OPTIONAL_ENTRY_FIELDS)
+            self.assertNotIn(f, check_entry.REQUIRED_ENTRY_FIELDS)
+
     def test_strict_zh_turns_translation_gaps_into_errors(self):
         e = entry(notes="Credit required.")
         del e["description_zh"]
