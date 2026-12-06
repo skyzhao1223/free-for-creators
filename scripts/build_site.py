@@ -5,7 +5,8 @@ Outputs — ALL generated at deploy time and gitignored, like site/data/:
 
     site/data/*.json   per-category copies + manifest.json + all.json (one merged file)
     site/all.html      a fully static, crawlable mirror of every entry — no JavaScript
-    site/sitemap.xml   both URLs, with <lastmod> from the last commit that touched data/
+    site/all.zh-CN.html  the same mirror rendered from the *_zh fields in data/*.json
+    site/sitemap.xml   all page URLs, with <lastmod> from the last commit that touched data/
     site/social-preview.png   byte-copy of assets/social-preview.png — og:image must be
                        served from the Pages domain; some crawlers (Twitter/X) fetch
                        raw.githubusercontent.com unreliably
@@ -63,6 +64,7 @@ from experiences import DISCUSSIONS, ISSUE_FORM, load_notes  # noqa: E402
 from check_pr import categories_at, describe_changes  # noqa: E402
 
 ALL_HTML = SITE_DIR / "all.html"
+ALL_HTML_ZH = SITE_DIR / "all.zh-CN.html"
 SITEMAP = SITE_DIR / "sitemap.xml"
 CHANGELOG = SITE_DIR / "changelog.html"
 FEED = SITE_DIR / "feed.xml"
@@ -100,6 +102,45 @@ LABELS = {
     "notes_source": "source thread",
     "notes_share": "Share your experience",
     "notes_discuss": "talk it through in Discussions",
+    "alt_label": "简体中文版（无 JS）",
+    "alt_href": "all.zh-CN.html",
+    "last_change": "last data change: ",
+    "meta_desc": ("All %d license-verified free resources for creators in one static, crawlable "
+                  "table: license, attribution, monetization and sign-up per entry."),
+    "og_alt": ("Free for Creators — license-verified free assets for video creators, streamers, "
+               "podcasters, game devs and designers"),
+    "skip": "Skip to the table",
+}
+
+# The static mirror was English-only for a long time even though every category and
+# entry already carries Chinese fields. Same furniture, rendered from the same data.
+LABELS_ZH = {
+    "title": "全部资源 — Free for Creators",
+    "h1": "所有资源，一张静态表",
+    "intro": ("交互式目录需要 JavaScript；本页不需要：同样由同一份 data/*.json 生成的 "
+              "%d 条资源。"),
+    "interactive": "打开交互式目录（搜索 + 筛选）",
+    "repo": "GitHub 上的 data/*.json",
+    "zh_readme": "简体中文 README",
+    "th": ["资源", "简介", "许可", "署名", "商用", "注册"],
+    "toc": "分类",
+    "license_note": ("许可会变，本清单由志愿者维护，不构成法律建议——发布前请到源站核对现行许可，"
+                     "尤其是商用或客户项目。"),
+    "generated": "由 data/*.json 生成——请勿手工编辑。",
+    "notes_h2": "创作者使用经历",
+    "notes_lede": ("来自真正用过这些站的人：做了什么、许可在实操里靠不靠得住、有什么希望早点知道。"
+                   "每条都附上它来自的公开讨论。"),
+    "notes_empty": ("还没有人分享——第一条可以是你。一条经历只要几句话：用了哪个站、做了什么、"
+                    "许可在实操里什么情况、你会提醒下一个创作者什么。"),
+    "notes_source": "原始讨论",
+    "notes_share": "分享你的使用经历",
+    "notes_discuss": "去 Discussions 聊聊",
+    "alt_label": "English version (no JS)",
+    "alt_href": "all.html",
+    "last_change": "数据最后变更：",
+    "meta_desc": "由同一份数据生成的 %d 条免费资源静态表，逐条列出许可、署名、商用与注册要求。",
+    "og_alt": "Free for Creators — 经过许可核验的创作者免费素材清单",
+    "skip": "跳到表格",
 }
 
 CSS = """
@@ -276,13 +317,14 @@ def jsonld(categories, total, lastmod):
     }
 
 
-def render_notes_section(categories, notes):
+def render_notes_section(categories, notes, lang="en"):
     """The field-notes block for all.html — prose, so it sits outside the tables.
 
     Rendered even when the store is empty: the empty state is the invitation, and a
     crawler that reaches this page should find the same call to contribute that a
     reader does.
     """
+    labels = LABELS_ZH if lang == "zh" else LABELS
     index = {}
     for c in categories:
         for e in c["entries"]:
@@ -290,9 +332,9 @@ def render_notes_section(categories, notes):
     out = []
     a = out.append
     a('<section aria-labelledby="h-notes">')
-    a('<h2 id="h-notes">%s%s</h2>' % (esc(LABELS["notes_h2"]),
+    a('<h2 id="h-notes">%s%s</h2>' % (esc(labels["notes_h2"]),
                                       " <span aria-hidden=\"true\">·</span> %d" % len(notes) if notes else ""))
-    a('<p class="cat">%s</p>' % esc(LABELS["notes_lede"] if notes else LABELS["notes_empty"]))
+    a('<p class="cat">%s</p>' % esc(labels["notes_lede"] if notes else labels["notes_empty"]))
     if notes:
         a('<div class="notes">')
         for note in sorted(notes, key=lambda n: (n["date"], n["id"]), reverse=True):
@@ -308,38 +350,41 @@ def render_notes_section(categories, notes):
             a('<p class="meta">@<a href="https://github.com/%s" rel="noopener">%s</a> · %s · '
               '<a href="%s" rel="noopener">%s</a></p>'
               % (esc(note["author"]), esc(note["author"]), esc(note["date"]),
-                 esc(note["evidence"]), esc(LABELS["notes_source"])))
+                 esc(note["evidence"]), esc(labels["notes_source"])))
             a("</article>")
         a("</div>")
     a('<p class="notes-cta"><a href="%s">%s</a> · <a href="%s">%s</a></p>'
-      % (esc(ISSUE_FORM), esc(LABELS["notes_share"]), esc(DISCUSSIONS), esc(LABELS["notes_discuss"])))
+      % (esc(ISSUE_FORM), esc(labels["notes_share"]), esc(DISCUSSIONS), esc(labels["notes_discuss"])))
     a("</section>")
     return out
 
 
-def render_all_html(categories, total, lastmod, notes=()):
-    attr, mon, sig = ATTR_DISPLAY["en"], MON_DISPLAY["en"], SIGNUP_DISPLAY["en"]
+def render_all_html(categories, total, lastmod, notes=(), lang="en"):
+    labels = LABELS_ZH if lang == "zh" else LABELS
+    attr, mon, sig = ATTR_DISPLAY[lang], MON_DISPLAY[lang], SIGNUP_DISPLAY[lang]
+    page_name = "all.zh-CN.html" if lang == "zh" else "all.html"
+    canonical = PAGES_URL + page_name
     out = []
     a = out.append
     a("<!doctype html>")
-    a('<html lang="en">')
+    a('<html lang="%s">' % ("zh-CN" if lang == "zh" else "en"))
     a("<head>")
     a('<meta charset="utf-8">')
     a('<meta name="viewport" content="width=device-width, initial-scale=1">')
-    a("<title>%s</title>" % esc(LABELS["title"]))
-    a('<meta name="description" content="All %d license-verified free resources for creators in '
-      'one static, crawlable table: license, attribution, monetization and sign-up per entry.">' % total)
-    a('<link rel="canonical" href="%sall.html">' % PAGES_URL)
+    a("<title>%s</title>" % esc(labels["title"]))
+    a('<meta name="description" content="%s">' % esc(labels["meta_desc"] % total))
+    a('<link rel="canonical" href="%s">' % esc(canonical))
+    a('<link rel="alternate" hreflang="en" href="%sall.html">' % PAGES_URL)
+    a('<link rel="alternate" hreflang="zh-CN" href="%sall.zh-CN.html">' % PAGES_URL)
     a('<meta name="robots" content="index,follow">')
-    a('<meta property="og:title" content="%s">' % esc(LABELS["title"]))
+    a('<meta property="og:title" content="%s">' % esc(labels["title"]))
     a('<meta property="og:type" content="website">')
-    a('<meta property="og:url" content="%sall.html">' % PAGES_URL)
+    a('<meta property="og:url" content="%s">' % esc(canonical))
     img_w, img_h = png_size(SOCIAL_PNG_SRC)
     a('<meta property="og:image" content="%ssocial-preview.png">' % PAGES_URL)
     a('<meta property="og:image:width" content="%d">' % img_w)
     a('<meta property="og:image:height" content="%d">' % img_h)
-    a('<meta property="og:image:alt" content="Free for Creators — license-verified free '
-      'assets for video creators, streamers, podcasters, game devs and designers">')
+    a('<meta property="og:image:alt" content="%s">' % esc(labels["og_alt"]))
     # `<` is escaped as \u003c so a name/url containing "</script>" cannot terminate the
     # block early. Inside <script> HTML entities are NOT decoded, so & stays literal.
     ld = json.dumps(jsonld(categories, total, lastmod), ensure_ascii=False,
@@ -348,34 +393,42 @@ def render_all_html(categories, total, lastmod, notes=()):
     a("<style>%s</style>" % CSS)
     a("</head>")
     a("<body>")
-    a('<a class="skip" href="#main">Skip to the table</a>')
+    a('<a class="skip" href="#main">%s</a>' % esc(labels["skip"]))
     a('<main id="main" tabindex="-1">')
-    a("<h1>%s</h1>" % esc(LABELS["h1"]))
-    a('<p class="lede">%s</p>' % esc(LABELS["intro"] % total))
-    a('<p class="lede"><a href="%s">%s</a> · <a href="https://github.com/%s/tree/main/data">%s</a> · '
-      '<a href="https://github.com/%s/blob/main/README.zh-CN.md">%s</a></p>'
-      % (PAGES_URL, esc(LABELS["interactive"]), REPO, esc(LABELS["repo"]), REPO, esc(LABELS["zh_readme"])))
-    a('<nav class="toc" aria-label="%s">' % esc(LABELS["toc"]))
+    a("<h1>%s</h1>" % esc(labels["h1"]))
+    a('<p class="lede">%s</p>' % esc(labels["intro"] % total))
+    links = [(PAGES_URL, labels["interactive"]),
+             ("https://github.com/%s/tree/main/data" % REPO, labels["repo"]),
+             (labels["alt_href"], labels["alt_label"]),
+             ("https://github.com/%s/blob/main/README.zh-CN.md" % REPO, labels["zh_readme"])]
+    a('<p class="lede">%s</p>' % " · ".join(
+        '<a href="%s">%s</a>' % (esc(href), esc(text)) for href, text in links))
+    a('<nav class="toc" aria-label="%s">' % esc(labels["toc"]))
     for c in categories:
-        a('<a href="#%s">%s (%d)</a>' % (esc(c["slug"]), esc(c["category"]), len(c["entries"])))
-    a('<a href="#notes">%s</a>' % esc(LABELS["notes_h2"]))
+        name = (c.get("category_zh") or c["category"]) if lang == "zh" else c["category"]
+        a('<a href="#%s">%s (%d)</a>' % (esc(c["slug"]), esc(name), len(c["entries"])))
+    a('<a href="#notes">%s</a>' % esc(labels["notes_h2"]))
     a("</nav>")
     for c in categories:
+        name = (c.get("category_zh") or c["category"]) if lang == "zh" else c["category"]
+        desc = (c.get("description_zh") or c["description"]) if lang == "zh" else c["description"]
         a('<section aria-labelledby="h-%s">' % esc(c["slug"]))
         a('<h2 id="h-%s">%s <span aria-hidden="true">·</span> %d</h2>'
-          % (esc(c["slug"]), esc(c["category"]), len(c["entries"])))
-        a('<p class="cat">%s</p>' % esc(c["description"]))
+          % (esc(c["slug"]), esc(name), len(c["entries"])))
+        a('<p class="cat">%s</p>' % esc(desc))
         a('<div class="tbl-scroll">')
         a("<table>")
-        a("<caption>%s</caption>" % esc(c["category"]))
+        a("<caption>%s</caption>" % esc(name))
         a("<thead><tr>" + "".join(
             '<th scope="col"%s>%s</th>' % (' class="hide-sm"' if i in (2, 5) else "", esc(h))
-            for i, h in enumerate(LABELS["th"])) + "</tr></thead>")
+            for i, h in enumerate(labels["th"])) + "</tr></thead>")
         a("<tbody>")
         for e in c["entries"]:
-            about = esc(e["description"])
-            if e.get("notes"):
-                about += " <em>%s</em>" % esc(e["notes"])
+            desc = (e.get("description_zh") or e["description"]) if lang == "zh" else e["description"]
+            about = esc(desc)
+            note = (e.get("notes_zh") or e.get("notes")) if lang == "zh" else e.get("notes")
+            if note:
+                about += " <em>%s</em>" % esc(note)
             a("<tr>")
             a('<th scope="row"><a href="%s" rel="noopener">%s</a></th>' % (esc(e["url"]), esc(e["name"])))
             a('<td class="about">%s</td>' % about)
@@ -387,12 +440,12 @@ def render_all_html(categories, total, lastmod, notes=()):
         a("</tbody></table>")
         a("</div>")
         a("</section>")
-    out.extend(render_notes_section(categories, notes))
+    out.extend(render_notes_section(categories, notes, lang))
     a("</main>")
     a("<footer>")
-    a("<p>%s</p>" % esc(LABELS["license_note"]))
+    a("<p>%s</p>" % esc(labels["license_note"]))
     a("<p>%s · <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a> · %s</p>"
-      % (esc(LABELS["generated"]), esc("last data change: " + lastmod)))
+      % (esc(labels["generated"]), esc(labels["last_change"] + lastmod)))
     a("</footer>")
     a("</body>")
     a("</html>")
@@ -406,11 +459,13 @@ def render_sitemap(lastmod):
             "    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n"
             "  <url>\n    <loc>%sall.html</loc>\n    <lastmod>%s</lastmod>\n"
             "    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n"
+            "  <url>\n    <loc>%sall.zh-CN.html</loc>\n    <lastmod>%s</lastmod>\n"
+            "    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n"
             "  <url>\n    <loc>%schangelog.html</loc>\n    <lastmod>%s</lastmod>\n"
             "    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>\n"
             "  <url>\n    <loc>%sfeed.xml</loc>\n    <lastmod>%s</lastmod>\n"
             "    <changefreq>weekly</changefreq>\n    <priority>0.3</priority>\n  </url>\n"
-            "</urlset>\n" % (PAGES_URL, lastmod, PAGES_URL, lastmod,
+            "</urlset>\n" % (PAGES_URL, lastmod, PAGES_URL, lastmod, PAGES_URL, lastmod,
                              PAGES_URL, lastmod, PAGES_URL, lastmod))
 
 
@@ -597,6 +652,7 @@ def main():
     commits = data_history()
     pages = {
         ALL_HTML: render_all_html(categories, total, lastmod, notes),
+        ALL_HTML_ZH: render_all_html(categories, total, lastmod, notes, lang="zh"),
         SITEMAP: render_sitemap(lastmod),
         CHANGELOG: render_changelog(commits, total, lastmod),
         FEED: render_feed(commits, lastmod),

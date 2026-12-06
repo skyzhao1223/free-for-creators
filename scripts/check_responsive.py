@@ -82,6 +82,7 @@ WIDTHS = [
 PAGES = [
     ("index.html", ["table", "grid"], "all", True),
     ("all.html", [None], "all", True),
+    ("all.zh-CN.html", [None], "all", True),
     ("404.html", [None], "static", False),
     ("changelog.html", [None], "static", False),
 ]

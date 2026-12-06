@@ -18,6 +18,8 @@ Three modes:
     python3 scripts/check_entry.py --all              audit every entry in data/
     python3 scripts/check_entry.py --candidates c.json  gate new entries, evidence required
     python3 scripts/check_entry.py --all --offline    skip the live link check
+    python3 scripts/check_entry.py --all --offline --strict-zh
+                                                  fail on missing Chinese fields (CI)
     python3 scripts/check_entry.py --license-audit    which entries' licence wording is
                                                       unverified, or older than a year
 
@@ -132,7 +134,7 @@ def check_voice(entry, where, errors):
             errors.append('%s: %s says "%s" — an unverifiable size claim' % (where, field, m.group(0)))
 
 
-def check_coherence(entry, where, errors, warnings):
+def check_coherence(entry, where, errors, warnings, strict_zh=False):
     """Cross-field rules the schema cannot express."""
     fam = entry.get("license_family")
     mon = entry.get("monetization")
@@ -163,16 +165,15 @@ def check_coherence(entry, where, errors, warnings):
     if fam == "cc0" and mon not in ("allowed", None):
         warnings.append("%s: license_family is 'cc0' but monetization is %r — worth a second "
                         "look" % (where, mon))
-    # Translation gaps are warnings, not errors: the source of every Chinese string here is
-    # a human writing it, and failing the build over one would trade a slightly weaker
-    # Chinese page for a contributor who cannot merge at all. The cost is real but bounded —
-    # the row renders in English, and site/index.html's search index stops matching Chinese
-    # keywords for that entry.
+    # Translation gaps are warnings by default and errors under --strict-zh. The default
+    # keeps a contributor who cannot write Chinese mergeable; CI opts into strict mode
+    # because the shipped data is fully translated and a silent fallback would be a regression.
+    zh = errors if strict_zh else warnings
     if not entry.get("description_zh"):
-        warnings.append("%s: no description_zh — that row renders in English on the Chinese "
-                        "page and cannot be found by a Chinese search" % where)
+        zh.append("%s: no description_zh — that row renders in English on the Chinese "
+                  "page and cannot be found by a Chinese search" % where)
     if entry.get("notes") and not entry.get("notes_zh"):
-        warnings.append("%s: has English notes but no notes_zh" % where)
+        zh.append("%s: has English notes but no notes_zh" % where)
     check_provenance(entry, where, errors)
 
 
@@ -372,7 +373,7 @@ def report_license_audit(max_age_days, show_all=False):
     return 1 if stale else 0
 
 
-def audit_all(offline):
+def audit_all(offline, strict_zh=False):
     entries, seen_urls, seen_names = [], {}, set()
     existing, _, _ = load_existing()
     errors, warnings = [], []
@@ -386,7 +387,7 @@ def audit_all(offline):
             errors.append("%s: missing required field(s) %s" % (where, missing))
         check_length_and_chars(entry, where, errors, warnings)
         check_voice(entry, where, errors)
-        check_coherence(entry, where, errors, warnings)
+        check_coherence(entry, where, errors, warnings, strict_zh)
         # Rebuild the dedup maps as we go so a duplicate is reported once, against the
         # later of the two entries.
         check_url(entry, where, errors, seen_urls, seen_names)
@@ -397,7 +398,7 @@ def audit_all(offline):
     return entries, errors, warnings
 
 
-def gate_candidates(path, offline):
+def gate_candidates(path, offline, strict_zh=False):
     with open(path, encoding="utf-8") as fh:
         cands = json.load(fh)
     if not isinstance(cands, list):
@@ -418,7 +419,7 @@ def gate_candidates(path, offline):
             errors.append("%s: no such category file data/%s" % (where, target))
         check_length_and_chars(entry, where, errors, warnings)
         check_voice(entry, where, errors)
-        check_coherence(entry, where, errors, warnings)
+        check_coherence(entry, where, errors, warnings, strict_zh)
         check_url(entry, where, errors, seen_urls, seen_names)
         check_evidence(cand, where, errors)
         if not offline and entry.get("url"):
@@ -433,6 +434,8 @@ def main():
     ap.add_argument("--all", action="store_true", help="audit every entry in data/")
     ap.add_argument("--candidates", metavar="FILE", help="gate a candidate JSON file")
     ap.add_argument("--offline", action="store_true", help="skip the live link check")
+    ap.add_argument("--strict-zh", action="store_true",
+                    help="fail instead of warning when description_zh / notes_zh are missing")
     ap.add_argument("--quiet", action="store_true", help="only print a summary line")
     ap.add_argument("--license-audit", action="store_true",
                     help="report which entries' licence wording is unverified or too old to trust")
@@ -451,11 +454,11 @@ def main():
 
     if args.candidates:
         label = "candidates from %s" % args.candidates
-        items, errors, warnings = gate_candidates(args.candidates, args.offline)
+        items, errors, warnings = gate_candidates(args.candidates, args.offline, args.strict_zh)
         count = len(items)
     else:
         label = "every entry in data/"
-        items, errors, warnings = audit_all(args.offline)
+        items, errors, warnings = audit_all(args.offline, args.strict_zh)
         count = len(items)
 
     if not args.quiet:

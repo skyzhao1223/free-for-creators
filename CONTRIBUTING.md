@@ -15,7 +15,7 @@ You can either open an issue with the [Suggest a resource](../../issues/new/choo
 
    ```bash
    python3 scripts/build_readme.py   # README.md, README.zh-CN.md, banner counts
-   python3 scripts/build_site.py     # site/all.html, site/sitemap.xml, site/data/
+   python3 scripts/build_site.py     # site/all.html, site/all.zh-CN.html, site/sitemap.xml, site/data/
    ```
 
 4. Commit the JSON and the regenerated files, then open a PR. CI validates the data against `schema/entry.schema.json`, checks that the READMEs / `site/all.html` / banner counts are all in sync, and a bot link-checks the URLs your PR adds and comments the results on the PR (❌ broken links block the merge; ⚠️ *blocked* means the site refused our bot or needs a human in a browser — verify those once).
@@ -41,7 +41,7 @@ When something arrives through the issue template, run the *whole* loop — ship
 
 1. **Verify against the source, not the submission text.** Fetch the homepage and the license page named in the issue. For open-source projects the repo's own `LICENSE` is authoritative: `gh api repos/OWNER/REPO/license --jq .license.spdx_id`.
 2. **Add the entry** with the `license`, `license_family`, `attribution`, `monetization` and `signup` values verification actually supports, and put the limits (no resale, no AI training, credit required, account needed after N downloads) in `notes` / `notes_zh`.
-3. **Run the gate:** `python3 scripts/check_entry.py --all --offline`. It enforces the parts of the criteria a schema cannot: no unverifiable quantity claims ("thousands of") or empty superlatives, `conditional` monetization must have its condition recorded somewhere, `contains_cc0` implies `license_family: mixed`, `noncommercial` implies `not-allowed`, URLs canonical and untracked and unique, and missing `description_zh` / `notes_zh` translations are surfaced as warnings. CI runs the same command, so a violation cannot reach `main` — but catching it here saves a red build. To check a candidate *before* it is written into `data/`, use `--candidates` with a JSON file of `{file, entry, evidence}` objects; that mode additionally requires `evidence.quote` (the licence wording you read), `evidence.source` (where you read it) and, whenever `signup` is not `"unknown"`, `evidence.signup_how`.
+3. **Run the gate:** `python3 scripts/check_entry.py --all --offline --strict-zh`. It enforces the parts of the criteria a schema cannot: no unverifiable quantity claims ("thousands of") or empty superlatives, `conditional` monetization must have its condition recorded somewhere, `contains_cc0` implies `license_family: mixed`, `noncommercial` implies `not-allowed`, URLs canonical and untracked and unique, and `description_zh` / `notes_zh` must be present. CI runs the same command, so a violation cannot reach `main` — but catching it here saves a red build. (`--strict-zh` is what turns translation gaps into errors; without it they are warnings, so a contributor who cannot write Chinese can still validate a candidate locally.) To check a candidate *before* it is written into `data/`, use `--candidates` with a JSON file of `{file, entry, evidence}` objects; that mode additionally requires `evidence.quote` (the licence wording you read), `evidence.source` (where you read it) and, whenever `signup` is not `"unknown"`, `evidence.signup_how`.
 4. **Regenerate** both derived sets: `python3 scripts/build_readme.py && python3 scripts/build_site.py`.
 5. **Commit with `Closes #N`** in the message and push. Without that keyword GitHub will not close the issue for you.
 6. **Comment on the issue** with what you verified, where the entry now lives, and the limits you recorded — then close it by hand if step 5 did not catch it.
@@ -130,7 +130,7 @@ Single source of truth: `schema/entry.schema.json`. `scripts/build_readme.py` re
 | `monetization` | ✅ | `allowed` / `conditional` / `varies` / `not-allowed` | Safe in monetized content? |
 | `signup` | optional¹ | `required` / `not-required` / `optional` / `unknown` | Account needed to download? |
 | `notes` | optional | string | Caveats: free-tier caps, platform restrictions, … |
-| `description_zh` | optional | ≤160 chars | Chinese description of the entry; without it that row renders in English and `check_entry.py` prints a warning — it never fails the build |
+| `description_zh` | optional (CI-required) | ≤160 chars | Chinese description of the entry; without it that row renders in English. CI runs `--strict-zh`, so a missing translation fails the gate |
 | `notes_zh` | optional | string | Chinese caveats (fallback: `notes`) |
 | `submitted_by` | optional | GitHub username | Credits whoever suggested the entry: it appears under [Contributors](#contributors) and beside the entry in both READMEs. Needed when the suggestion arrived as an issue and a maintainer landed it — an entry added by a contributor's own pull request is credited automatically (see [Credits](#credits)). Omit it when the maintainer adds an entry themselves |
 | `contains_cc0` | optional | boolean | With `license_family: mixed` only: the site *does* host CC0/public-domain items, but they must be filtered per asset |
@@ -253,7 +253,7 @@ To correct a credit by hand, edit `contributors.json` (or the entry's `submitted
 ## Style
 
 - Descriptions in English, imperative-free, no marketing fluff ("amazing", "best").
-- Adding `description_zh` (and `notes_zh` when you add `notes`) is very welcome — native wording beats machine translation. Neither is required: the build warns when a translation is missing but never fails on it. A row with no Chinese renders in English on `README.zh-CN.md` and on the site, and Chinese search will not match that entry.
+- Add `description_zh` (and `notes_zh` when you add `notes`) — native wording beats machine translation. The schema keeps them optional so a first-time contributor can validate a candidate without them, but CI runs `--strict-zh`: every shipped entry is fully translated, so a missing field fails the gate rather than silently rendering that row in English on `README.zh-CN.md`, the site and the Chinese static table.
 - One fact per entry; if a site has a separate free section, link **to the free section** when a stable URL for it exists — e.g. `https://www.motionelements.com/free/stock-footage`, `https://www.vecteezy.com/free-vector`. A green `linkcheck.py` is necessary but nowhere near sufficient: three kinds of page pass it and are still useless.
 
   | Trap | Real example from this repo | Does `linkcheck.py` catch it? |
@@ -272,7 +272,7 @@ To correct a credit by hand, edit `contributors.json` (or the entry's `submitted
 The interactive directory at https://skyzhao1223.github.io/free-for-creators/ is a dependency-free single-page app ([`site/index.html`](site/index.html)) that fetches the very same `data/*.json` at runtime — no second source of truth. Two scripts produce everything the deployed site needs:
 
 ```bash
-python3 scripts/build_site.py      # site/data/*.json + site/all.html + site/sitemap.xml
+python3 scripts/build_site.py      # site/data/*.json + site/all.html + site/all.zh-CN.html + site/sitemap.xml
 python3 scripts/build_llms.py      # site/llms.txt + site/llms-full.txt
 python3 -m http.server -d site 8000   # open http://localhost:8000
 ```
@@ -280,7 +280,7 @@ python3 -m http.server -d site 8000   # open http://localhost:8000
 All seven outputs are **gitignored** and regenerated by the [Pages workflow](.github/workflows/pages.yml) on every deploy — so adding an entry never requires you to run them, and CI cannot fail on them:
 
 - `site/data/` — per-category copies plus generated `manifest.json` and `all.json` (every category merged into one file, handy for programmatic use), and `experiences.json` (the creator field notes the interactive page renders).
-- `site/all.html` — a fully static, no-JavaScript mirror of every entry, because `index.html` renders client-side and a crawler that does not run JavaScript would otherwise see an empty directory. It carries the `ItemList`/`Dataset` JSON-LD with live counts.
+- `site/all.html` — a fully static, no-JavaScript mirror of every entry, because `index.html` renders client-side and a crawler that does not run JavaScript would otherwise see an empty directory. It carries the `ItemList`/`Dataset` JSON-LD with live counts. `site/all.zh-CN.html` is the same mirror rendered from the `*_zh` fields, with its own canonical URL and reciprocal `hreflang` links.
 - `site/sitemap.xml` — both URLs, with `<lastmod>` taken from the last commit that touched `data/`.
 - `site/llms.txt` — the [llmstxt.org](https://llmstxt.org) summary: what the directory is, the derived counts, the last link-check date, where the JSON lives, and how to cite an entry (name the license and attribution rule, link the resource — not us).
 - `site/llms-full.txt` — every entry in one file as `license | attribution | monetized | sign-up | URL`, so a model can quote a column without fetching anything. `build_llms.py` imports `build_readme`, so the counts cannot drift from the READMEs.

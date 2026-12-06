@@ -77,12 +77,14 @@ jobs:
       # internally coherent — no unverifiable quantity claims, no empty superlatives, no
       # "conditional" monetization with nothing recording the condition, no duplicate or
       # tracked URL. Offline on purpose: the live link check is linkcheck.yml's job, and
-      # repeating 200 requests here would only make this workflow slow.
+      # repeating 200 requests here would only make this workflow slow. --strict-zh
+      # keeps the Chinese README and the zh static table fully translated: every
+      # shipped entry has *_zh fields, so a new gap is a regression, not a style choice.
       - name: Audit entry quality
-        run: python scripts/check_entry.py --all --offline
+        run: python scripts/check_entry.py --all --offline --strict-zh
       - name: Check README is in sync with data/
         run: python scripts/build_readme.py --check
-      # site/all.html, site/sitemap.xml and site/data/ are all deploy-time artifacts
+      # site/all.html, site/all.zh-CN.html, sitemap.xml and site/data/ are deploy-time artifacts
       # (gitignored), so there is nothing to sync-check here. Building them into a
       # throwaway directory proves the Pages payload still assembles, and fails if
       # site/index.html's CAT_COLORS drifts from CATEGORY_ORDER.

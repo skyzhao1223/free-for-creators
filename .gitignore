@@ -9,6 +9,7 @@ __pycache__/
 # so committing them would make every data change fail its own sync check.
 site/data/
 site/all.html
+site/all.zh-CN.html
 site/sitemap.xml
 # changelog.html and feed.xml are derived from git history, which a pull request cannot
 # know the shape of before GitHub merges it — a committed copy would fail its own sync

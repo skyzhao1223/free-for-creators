@@ -124,9 +124,10 @@ class CoherenceTests(unittest.TestCase):
         check_entry.check_coherence(entry(license_family="cc0", attribution="required"), "w", errors, warnings)
         self.assertTrue(any("attribution" in e for e in errors), errors)
 
-    def test_missing_description_zh_is_a_warning_not_an_error(self):
+    def test_missing_description_zh_is_a_warning_by_default(self):
         # Deliberately not a required field: somebody who cannot write Chinese can still
         # land an entry, and that row renders in English on the Chinese page instead.
+        # CI opts into --strict-zh to keep the shipped data fully translated.
         self.assertNotIn("description_zh", check_entry.REQUIRED_ENTRY_FIELDS)
         errors, warnings = [], []
         e = entry()
@@ -140,6 +141,15 @@ class CoherenceTests(unittest.TestCase):
         check_entry.check_coherence(entry(notes="Credit required."), "w", errors, warnings)
         self.assertEqual(errors, [])
         self.assertTrue(any("notes_zh" in w for w in warnings), warnings)
+
+    def test_strict_zh_turns_translation_gaps_into_errors(self):
+        e = entry(notes="Credit required.")
+        del e["description_zh"]
+        errors, warnings = [], []
+        check_entry.check_coherence(e, "w", errors, warnings, strict_zh=True)
+        self.assertEqual(warnings, [])
+        self.assertTrue(any("description_zh" in x for x in errors), errors)
+        self.assertTrue(any("notes_zh" in x for x in errors), errors)
 
 
 class UrlTests(unittest.TestCase):

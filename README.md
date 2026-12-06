@@ -31,7 +31,7 @@ Every entry answers three questions that decide whether a free asset is actually
 
 A weekly GitHub Action link-checks every URL and files an issue on a dead one. The entries live as JSON in [`data/`](data), released under CC0.
 
-🌐 **[Browse the interactive directory](https://skyzhao1223.github.io/free-for-creators/)**: search and filter by license, attribution and monetization.
+🌐 **[Browse the interactive directory](https://skyzhao1223.github.io/free-for-creators/)**: search and filter by license, attribution and monetization. No JavaScript? Use the [static table](https://skyzhao1223.github.io/free-for-creators/all.html) or [简体中文静态表](https://skyzhao1223.github.io/free-for-creators/all.zh-CN.html).
 
 > ⚠️ **Disclaimer** — Licenses change and this list is maintained by volunteers. It is not legal advice. Always verify the current license on the source website before publishing, especially for monetized or client work.
 

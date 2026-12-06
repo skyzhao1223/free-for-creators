@@ -9,7 +9,7 @@
 <title>Free for Creators — license-verified free assets for creators</title>
 <meta name="description" content="Interactive directory of free resources for video creators, streamers, podcasters, game devs and designers — filter by license, attribution and monetization. 许可透明的创作者免费素材清单。">
 <link rel="canonical" href="https://skyzhao1223.github.io/free-for-creators/">
-<link rel="alternate" type="application/atom+xml" title="New resources" href="feed.xml">
+<link rel="alternate" type="application/atom+xml" title="New resources" data-i18n-title="atom_title" href="feed.xml">
 <!-- Start the data fetch during HTML parse instead of after the inline script runs. -->
 <link rel="preload" href="data/all.json" as="fetch" crossorigin>
 <script type="application/ld+json">
@@ -530,8 +530,8 @@ footer a:hover { text-decoration: underline; }
       <span class="stats mono" id="stats"></span>
       <a class="ib only-wide" href="https://github.com/skyzhao1223/free-for-creators" target="_blank" rel="noopener">GitHub</a>
       <a class="ib only-wide" href="https://github.com/skyzhao1223/free-for-creators#readme" target="_blank" rel="noopener">README</a>
-      <button class="ib" id="lang-btn" type="button" aria-label="Switch language">中文</button>
-      <button class="ib" id="theme-btn" type="button" aria-label="Toggle theme">🌙</button>
+      <button class="ib" id="lang-btn" type="button" data-i18n-aria="lang_aria">中文</button>
+      <button class="ib" id="theme-btn" type="button" data-i18n-aria="theme_aria">🌙</button>
     </div>
   </div>
 </header>
@@ -542,22 +542,22 @@ footer a:hover { text-decoration: underline; }
     <div class="ctl-row">
       <div class="search-box">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
-        <input id="search" type="search" autocomplete="off" spellcheck="false" aria-label="Search resources">
+        <input id="search" type="search" autocomplete="off" spellcheck="false" data-i18n-aria="search_aria">
         <kbd class="k-slash">/</kbd>
       </div>
-      <button class="ib" id="pal-open" type="button" title="Command palette"><span class="mono">⌘K</span></button>
-      <div class="vbtns" role="group" aria-label="View">
+      <button class="ib" id="pal-open" type="button" data-i18n-title="palette_title"><span class="mono">⌘K</span></button>
+      <div class="vbtns" role="group" data-i18n-aria="view_aria">
         <button class="vbtn" id="view-table" type="button" title="Table view" aria-pressed="true">☰</button>
         <button class="vbtn" id="view-grid" type="button" title="Grid view" aria-pressed="false">▦</button>
       </div>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    <div class="chips" id="chips" role="group" data-i18n-aria="cats_aria"></div>
     <div class="filters">
       <label class="tgl"><input type="checkbox" id="f-monetization"><span data-i18n="f_mon"></span></label>
       <label class="tgl"><input type="checkbox" id="f-attribution"><span data-i18n="f_attr"></span></label>
       <label class="tgl" data-i18n-title="f_signup_tip"><input type="checkbox" id="f-signup"><span data-i18n="f_signup"></span></label>
       <label class="tgl" data-i18n-title="f_cc0_tip"><input type="checkbox" id="f-cc0"><span data-i18n="f_cc0"></span></label>
-      <select id="sort" class="sortsel" aria-label="Sort order"></select>
+      <select id="sort" class="sortsel" data-i18n-aria="sort_aria"></select>
       <button id="share" class="chip" type="button"><span data-i18n="share_btn"></span></button>
       <button id="clear" type="button" hidden></button>
     </div>
@@ -565,19 +565,22 @@ footer a:hover { text-decoration: underline; }
 </div>
 
 <main class="wrap">
-  <div id="bento" role="group" aria-label="Category overview"></div>
-  <h2 class="sr-only" id="results-heading">Resources</h2>
+  <div id="bento" role="group" data-i18n-aria="bento_aria"></div>
+  <h2 class="sr-only" id="results-heading" data-i18n="results_heading">Resources</h2>
   <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
   <div id="results" tabindex="-1">
     <noscript>
       <style>#results .loading { display: none; }</style>
       <div class="empty"><span class="big">🎁</span>
-        <p>This directory is interactive, so it needs JavaScript. Every entry is also
-           available without it:</p>
-        <p>· <a href="all.html">the full static table (all resources, no JavaScript)</a><br>
-           · <a href="data/all.json">data/all.json (machine-readable, CC0)</a><br>
-           · <a href="https://github.com/skyzhao1223/free-for-creators#readme">the README on GitHub</a></p>
-        <p lang="zh">本目录为交互式页面，需要 JavaScript。不开 JS 也能看全部内容：见上面的静态表格与 JSON。</p>
+        <p><strong>EN</strong> This directory is interactive, so it needs JavaScript. Every entry
+           is also available without it: <a href="all.html">static table</a> ·
+           <a href="data/all.json">data/all.json (CC0)</a> ·
+           <a href="https://github.com/skyzhao1223/free-for-creators#readme">README</a> ·
+           <a href="all.zh-CN.html">中文静态表</a></p>
+        <p lang="zh"><strong>中文</strong> 本目录为交互式页面，需要 JavaScript。不开 JS 也能看全部内容：
+           <a href="all.zh-CN.html">中文静态表</a> · <a href="data/all.json">data/all.json（CC0）</a> ·
+           <a href="https://github.com/skyzhao1223/free-for-creators/blob/main/README.zh-CN.md">中文 README</a> ·
+           <a href="all.html">English static table</a></p>
       </div>
     </noscript>
     <div class="loading"><span class="spin">🎁</span><span id="loading-text"></span></div>
@@ -597,7 +600,7 @@ footer a:hover { text-decoration: underline; }
 </main>
 
 <div class="palette" id="palette" hidden>
-  <div class="pal-panel" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="pal-panel" role="dialog" aria-modal="true" data-i18n-aria="palette_title">
     <input id="pal-input" type="text" autocomplete="off" spellcheck="false"
            role="combobox" aria-expanded="false" aria-controls="pal-list"
            aria-autocomplete="list" aria-activedescendant="">
@@ -606,7 +609,7 @@ footer a:hover { text-decoration: underline; }
   </div>
 </div>
 
-<button id="to-top" type="button" aria-label="Back to top">↑</button>
+<button id="to-top" type="button" data-i18n-aria="top_aria">↑</button>
 
 <footer><div class="wrap" id="footer-text"></div></footer>
 
@@ -661,6 +664,17 @@ const I18N = {
     loaderr: "Failed to load data: ",
     footer: 'plain html/css/js · data: <a href="https://github.com/' + REPO + '/tree/main/data">data/*.json</a> (<a href="data/all.json">all.json</a>) · <a href="all.html">no-JS static table</a> · <a href="changelog.html">what&#39;s new</a> (<a href="feed.xml">atom</a>) · content <a href="https://creativecommons.org/publicdomain/zero/1.0/">cc0</a> · licenses change — verify at source · not legal advice',
     lang_btn: "中文",
+    lang_aria: "Switch language",
+    theme_aria: "Toggle theme",
+    search_aria: "Search resources",
+    palette_title: "Command palette",
+    view_aria: "View",
+    cats_aria: "Categories",
+    sort_aria: "Sort order",
+    bento_aria: "Category overview",
+    top_aria: "Back to top",
+    results_heading: "Resources",
+    atom_title: "New resources",
     view_table: "Table view",
     view_grid: "Grid view",
     palette_ph: "Search resources and categories…",
@@ -731,6 +745,17 @@ const I18N = {
     loaderr: "数据加载失败：",
     footer: '纯 html/css/js · 数据源：<a href="https://github.com/' + REPO + '/tree/main/data">data/*.json</a>（<a href="data/all.json">all.json</a>）· <a href="all.html">无 JS 静态表</a> · <a href="changelog.html">更新记录</a>（<a href="feed.xml">Atom</a>）· 内容 <a href="https://creativecommons.org/publicdomain/zero/1.0/">cc0</a> · 许可会变，发布前请到源站核对 · 不构成法律建议',
     lang_btn: "EN",
+    lang_aria: "切换语言",
+    theme_aria: "切换主题",
+    search_aria: "搜索资源",
+    palette_title: "命令面板",
+    view_aria: "视图",
+    cats_aria: "分类",
+    sort_aria: "排序方式",
+    bento_aria: "分类总览",
+    top_aria: "回到顶部",
+    results_heading: "资源列表",
+    atom_title: "最新资源",
     view_table: "表格视图",
     view_grid: "网格视图",
     palette_ph: "搜索资源与分类…",
@@ -857,7 +882,9 @@ function logoHtml(e, slug, cls) {
 
 /* ---------- shareable hash state ---------- */
 function writeHash() {
-  const p = [];
+  /* Always emit lang, even for the browser default: a copied URL must reopen in
+     exactly the language the sender saw, not the recipient's browser locale. */
+  const p = ["lang=" + LANG];
   if (q) p.push("q=" + encodeURIComponent(q));
   if (activeSlug) p.push("cat=" + encodeURIComponent(activeSlug));
   if (state.monetization) p.push("mon=1");
@@ -902,7 +929,12 @@ function readHash() {
     } catch (e) {
       return; /* malformed percent-encoding (#q=100%) must not kill the boot */
     }
-    if (k === "q") { q = v.toLowerCase(); $("search").value = v; }
+    if (k === "lang") {
+      /* An explicit link wins over localStorage so a shared view opens in the
+         language the sender was actually looking at. */
+      if (v === "zh" || v === "en") LANG = v;
+    }
+    else if (k === "q") { q = v.toLowerCase(); $("search").value = v; }
     else if (k === "cat") activeSlug = v;
     else if (k === "mon") { state.monetization = v === "1"; $("f-monetization").checked = state.monetization; }
     else if (k === "attr") { state.attribution = v === "1"; $("f-attribution").checked = state.attribution; }
@@ -1101,6 +1133,9 @@ function render() {
   $("pal-hint").textContent = t("palette_hint");
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); });
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    el.setAttribute("aria-label", t(el.dataset.i18nAria));
+  });
   $("footer-text").innerHTML = t("footer");
   renderNotes();
   $("theme-btn").textContent = document.documentElement.dataset.theme === "dark" ? "🌙" : "☀️";

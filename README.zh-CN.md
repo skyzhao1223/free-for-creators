@@ -31,7 +31,7 @@
 
 GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条目以 JSON 存于 [`data/`](data)，采用 CC0 发布。
 
-🌐 **[打开交互式目录网站](https://skyzhao1223.github.io/free-for-creators/)**：支持搜索，并按许可、署名、商用条件筛选。
+🌐 **[打开交互式目录网站](https://skyzhao1223.github.io/free-for-creators/)**：支持搜索，并按许可、署名、商用条件筛选。不想开 JavaScript？见[中文静态表](https://skyzhao1223.github.io/free-for-creators/all.zh-CN.html)或 [English static table](https://skyzhao1223.github.io/free-for-creators/all.html)。
 
 > ⚠️ **免责声明** — 许可条款会变，本清单由志愿者维护，不构成法律建议。发布前（尤其是货币化或商单内容）请务必到源站核对最新许可。
 

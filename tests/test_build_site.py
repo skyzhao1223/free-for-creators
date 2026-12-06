@@ -58,9 +58,36 @@ class CatColorTests(unittest.TestCase):
 class SitemapTests(unittest.TestCase):
     def test_lists_every_page_and_the_feed(self):
         xml = build_site.render_sitemap("2026-10-18")
-        for url in ("", "all.html", "changelog.html", "feed.xml"):
+        for url in ("", "all.html", "all.zh-CN.html", "changelog.html", "feed.xml"):
             self.assertIn("%s%s<" % (build_site.PAGES_URL, url), xml.replace("</loc>", "<"))
-        self.assertEqual(xml.count("<lastmod>2026-10-18</lastmod>"), 4)
+        self.assertEqual(xml.count("<lastmod>2026-10-18</lastmod>"), 5)
+
+
+class StaticMirrorI18nTests(unittest.TestCase):
+    CATEGORIES = [{
+        "slug": "music", "category": "Music", "category_zh": "音乐",
+        "description": "English category", "description_zh": "中文分类",
+        "entries": [{
+            "name": "Example", "url": "https://example.net/", "description": "English entry",
+            "description_zh": "中文条目", "license": "CC0", "license_family": "cc0",
+            "attribution": "not-required", "monetization": "allowed", "signup": "not-required",
+            "notes": "English note", "notes_zh": "中文备注",
+        }],
+    }]
+
+    def test_zh_mirror_renders_chinese_fields(self):
+        html = build_site.render_all_html(self.CATEGORIES, 1, "2026-10-18", lang="zh")
+        self.assertIn('<html lang="zh-CN">', html)
+        for text in ("音乐", "中文分类", "中文条目", "中文备注", "English version (no JS)"):
+            self.assertIn(text, html)
+        self.assertIn('hreflang="zh-CN"', html)
+        self.assertNotIn("English category", html)
+
+    def test_en_mirror_stays_english(self):
+        html = build_site.render_all_html(self.CATEGORIES, 1, "2026-10-18")
+        self.assertIn('<html lang="en">', html)
+        self.assertIn("English entry", html)
+        self.assertNotIn("中文条目", html)
 
 
 class ChangelogSentenceTests(unittest.TestCase):
