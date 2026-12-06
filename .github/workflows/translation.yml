@@ -41,6 +41,17 @@ jobs:
             const report = (p && fs.existsSync(p)) ? fs.readFileSync(p, "utf8") : "_Report unavailable — see workflow logs._";
             const { owner, repo } = context.repo;
             const title = "🌐 Translation backlog: zh-TW";
+            const glossary = "\n## zh-TW 用語表 (glossary)\n\n" +
+              "| English | zh-TW |\n| --- | --- |\n" +
+              "| description | 描述 |\n| notes | 備註 |\n| license | 授權條款 |\n" +
+              "| attribution / credit | 署名 / 標示來源 |\n| monetization / commercial use | 商用 / 商業用途 |\n" +
+              "| signup / account | 註冊 / 帳號 |\n| royalty-free | 免版稅 |\n" +
+              "| public domain | 公有領域 |\n| allowed | 允許 |\n| conditional | 有條件 |\n" +
+              "| varies | 視情況 |\n| not-allowed | 不允許 |\n| required | 需要 |\n" +
+              "| not-required | 不需要 |\n\n" +
+              "Keep one fact per field and preserve the licence limits. When the English " +
+              "`notes` records a specific restriction (no resale, Content ID, AI training), " +
+              "that restriction must survive the translation — do not soften it.";
             const body = report +
               "\n---\n" +
               "Claim a few entries and send a small PR that adds `description_zh_tw` (and " +
@@ -51,7 +62,8 @@ jobs:
               "those before opening the PR.\n" +
               "- Credit is automatic: merging a PR adds you to `contributors.json`.\n" +
               "- This issue is regenerated weekly; it closes itself when the language reaches " +
-              "full coverage (the workflow updates it, so please do not edit the numbers by hand).";
+              "full coverage (the workflow updates it, so please do not edit the numbers by hand)." +
+              glossary;
             const { data: open } = await github.rest.issues.listForRepo({
               owner, repo, state: "open", per_page: 100,
             });
