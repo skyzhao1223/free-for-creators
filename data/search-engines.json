@@ -17,6 +17,10 @@
       "signup": "not-required",
       "notes": "Always check the license shown for each individual result.",
       "notes_zh": "以每条结果展示的许可为准。",
+      "description_zh_tw": "搜尋超過 8 億個來自全網的創用 CC 圖片與音訊。",
+      "notes_zh_tw": "務必檢查每個個別結果所示的授權條款。",
+      "description_ja": "Web 全体から 8 億件以上のクリエイティブ・コモンズ画像・オーディオを検索。",
+      "notes_ja": "各結果に表示されるライセンスを必ず確認してください。",
       "description_ko": "웹 전반의 크리에이티브 커먼즈 이미지 및 오디오 8 억 개 이상 검색.",
       "notes_ko": "각 개별 결과에 표시된 라이선스 반드시 확인해야 합니다."
     },
@@ -31,6 +35,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "搜尋來自多個公有領域與創用 CC 來源的免費照片。",
+      "description_ja": "パブリックドメインおよび CC 源から多数の無料写真を検索。",
       "description_ko": "여러 퍼블릭 도메인 및 CC 출처의 무료 사진 검색."
     },
     {
@@ -43,6 +49,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "超過 1 億個免費授權媒體檔案，編輯與歷史內容首選。",
+      "description_ja": "1 億件以上のフリーライセンスメディア。編集・歴史コンテンツに強く。",
       "description_ko": "1 억 개 이상의 무료 라이선스 미디어 파일. 편집 및 역사적 콘텐츠에 적합."
     },
     {
@@ -58,6 +66,10 @@
       "notes": "A discovery/curation site, not a stock host; check each work.",
       "notes_zh": "属发现/策展站点而非素材托管；请逐件核对作品状态。",
       "linkcheck_js": true,
+      "description_zh_tw": "關於重現公有領域作品的論文集與精選。",
+      "notes_zh_tw": "為發現與策展網站，非素材託管；請檢查每部作品。",
+      "description_ja": "再発見されたパブリックドメイン作品に関するエッセイとコレクション。",
+      "notes_ja": "発見・キュレーションサイトであり、ストックホストではない。各作品を確認してください。",
       "description_ko": "재발견된 퍼블릭 도메인 작품에 대한 에세이와 컬렉션.",
       "notes_ko": "발견 및 큐레이션 사이트이며 스톡 호스트 아님. 각 작품별 라이선스 확인 필요."
     },
@@ -71,6 +83,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "美國數位公共圖書館：整合美國圖書館與博物館的藏品。",
+      "description_ja": "アメリカデジタル公共図書館：米国図書館・博物館の集約アイテム。",
       "description_ko": "미국 도서관과 박물관의 항목을 통합한 디지털 공공 도서관."
     },
     {
@@ -83,6 +97,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "歐洲文化遺產：超過 3,000 個機構的藝術品、照片與聲音。",
+      "description_ja": "欧州文化遺産：3,000 以上の機関から収集した美術・写真・音響。",
       "description_ko": "유럽 문화유산: 3,000 개 이상 기관의 예술 작품, 사진 및 사운드."
     },
     {
@@ -97,6 +113,10 @@
       "signup": "not-required",
       "notes": "States that no listed resource needs a sign-up; each entry carries its own licence tag, so check that tag per asset.",
       "notes_zh": "站点声明所收录资源均无需注册；每条各带许可标签，取用前按标签核对。",
+      "description_zh_tw": "免費照片、影片、音訊、圖示、字體與 Mockup 目錄，每項附通俗授權標籤。",
+      "notes_zh_tw": "說明所列資源無需註冊；每筆項目自帶授權標籤，請依資產個別確認。",
+      "description_ja": "無料写真・動画・オーディオ・アイコン・フォント・モックアップのディレクトリ。各項目に平易なライセンスタグ付き。",
+      "notes_ja": "リストされたリソースすべてで登録不要と明記。各アセットのライセンスタグを個別に確認してください。",
       "description_ko": "무료 사진, 비디오, 오디오, 아이콘, 폰트 및 모크업의 디렉토리. 각 항목에 평이한 라이선스 태그 포함.",
       "notes_ko": "목록에 있는 리소스는 가입이 필요 없다고 명시. 각 항목에 자체 라이선스 태그가 있으므로 자산별로 확인하세요."
     },
@@ -112,6 +132,10 @@
       "signup": "not-required",
       "notes": "Only includes sites that explicitly gave permission and links back to each; results are photos, not video or audio.",
       "notes_zh": "仅收录明确授权并回链的站点；结果是图片，不含视频与音频。",
+      "description_zh_tw": "跨搜尋獲其授權的免費素材網站，僅限圖片。",
+      "notes_zh_tw": "僅包含明確授權的網站並回鏈至各來源；結果僅為照片，不含影片或音訊。",
+      "description_ja": "許可を得た無料ストックフォトサイト間でメタ検索。画像のみ。",
+      "notes_ja": "明示的に許可を与えたサイトのみを含み、各サイトへリンク。結果は写真のみで動画・オーディオは除外。",
       "description_ko": "무료 스톡 사진 사이트 중 권한을 부여한 사이트들을 메타 검색. 이미지 전용.",
       "notes_ko": "명시적 권한 부여 사이트만 포함되며 각 사이트로 연결됨. 결과물은 사진이며 비디오나 오디오는 아님."
     },
@@ -127,6 +151,10 @@
       "signup": "not-required",
       "notes": "Shows only results it judges commercially usable, but the underlying licence still comes from each source site.",
       "notes_zh": "只展示其判定可商用的结果，但实际许可仍由各源站决定。",
+      "description_zh_tw": "跨搜尋免費素材網站，篩選僅顯示含商業使用授權的結果。",
+      "notes_zh_tw": "僅顯示其判定可商業使用的結果，但底層授權仍來自各來源網站。",
+      "description_ja": "無料ストックフォトサイト間でクロス検索。商用利用ライセンス付き結果にフィルタリング。",
+      "notes_ja": "商用利用可能と判断した結果のみ表示しますが、実際のライセンスは各ソースサイトから適用されます。",
       "description_ko": "무료 스톡 사진 사이트를 교차 검색. 상업 이용 라이선스 결과만 필터링.",
       "notes_ko": "상업적으로 사용 가능하다고 판단한 결과만 표시하지만, 실제 라이선스는 각 출처 사이트에서 유래."
     }

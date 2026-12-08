@@ -15,6 +15,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "100% CC0 HDRIs、PBR 貼圖與 3D 模型。",
+      "description_ja": "100% CC0のHDR環境、PBRテクスチャ、3Dモデル。",
       "description_ko": "100% CC0 HDR 환경, PBR 텍스처 및 3D 모델."
     },
     {
@@ -27,6 +29,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "超過 2,000 種 CC0 PBR 材質，適用於任何遊戲引擎或渲染器。",
+      "description_ja": "2,000以上のCC0 PBRマテリアル。あらゆるエンジン・レンダラー対応。",
       "description_ko": "엔진이나 렌더러에 무관한 2,000 개 이상의 CC0 PBR 소재."
     },
     {
@@ -41,6 +45,10 @@
       "signup": "not-required",
       "notes": "Redistribution of the raw files is not allowed.",
       "notes_zh": "不得二次分发原始文件。",
+      "description_zh_tw": "免費的PBR貼圖與3D模型。",
+      "notes_zh_tw": "原始檔案不得重新分發。",
+      "description_ja": "無料PBRテクスチャと3Dモデル。",
+      "notes_ja": "生データの再配布は不可。",
       "description_ko": "무료 PBR 텍스처 및 3D 모델 제공",
       "notes_ko": "원본 파일의 재배포는 불가"
     },
@@ -56,6 +64,10 @@
       "signup": "required",
       "notes": "Free credits cap resolution; some commercial uses need a paid license.",
       "notes_zh": "免费额度限制分辨率；部分商业用途需付费许可。",
+      "description_zh_tw": "素材庫提供每日免費額度方案。",
+      "notes_zh_tw": "免費額度限制解析度；部分商用需購買授權。",
+      "description_ja": "無料デイリークレジット枠を含むマテリアルライブラリ。",
+      "notes_ja": "無料枠は解像度に制限あり。一部の商用利用には有料ライセンスが必要。",
       "description_ko": "무료 일일 크레딧 티어를 제공하는 소재 라이브러리입니다.",
       "notes_ko": "무료 이용량은 해상도 제한이 있으며, 일부 상업적 이용은 유료 라이선스가 필요합니다."
     },
@@ -71,6 +83,10 @@
       "signup": "required",
       "notes": "Free usage is tied to Unreal Engine under current terms; verify before other engines.",
       "notes_zh": "按现行条款免费使用与 UE 绑定；其他引擎请先确认。",
+      "description_zh_tw": "寫實掃描素材；免費用於 Unreal Engine 專案。",
+      "notes_zh_tw": "免費使用目前綁定 Unreal Engine；其他引擎使用前請確認授權條款。",
+      "description_ja": "フォトリアルなスキャンアセット。Unreal Engineプロジェクト向け無料。",
+      "notes_ja": "現在の利用規約ではUnreal Engine限定の無料利用。他エンジン利用前に確認を。",
       "description_ko": "실사 스캔 자산; 언리얼 엔진 프로젝트 무료 사용 가능.",
       "notes_ko": "현재 약관은 언리얼 엔진 사용과 연동됨. 다른 엔진 사용 시 반드시 확인하세요."
     },
@@ -84,6 +100,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "required",
+      "description_zh_tw": "Adobe 提供的自動綁定角色與即用動畫。",
+      "description_ja": "Adobeによる自動リグ済みキャラクターと即座に使えるアニメーション。",
       "description_ko": "Adobe 에서 제공하는 자동 리깅 캐릭터와 완성형 애니메이션."
     },
     {
@@ -96,6 +114,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "CC0 2D/3D 遊戲資產、UI 套件與音效。",
+      "description_ja": "CC0の2D/3Dゲームアセット、UIパック、音声。",
       "description_ko": "CC0 2D/3D 게임 자산, UI 팩 및 오디오."
     },
     {
@@ -109,6 +129,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "長期運作的開放授權遊戲藝術品社群檔案庫。",
+      "description_ja": "オープンライセンスのゲームアートが蓄積された長寿コミュニティアーカイブ。",
       "description_ko": "공개 라이선스 게임 아트 장기간 커뮤니티 아카이브."
     },
     {
@@ -123,6 +145,10 @@
       "signup": "not-required",
       "notes": "No account needed: click Download Now, then \"No thanks, just take me to the downloads\" to skip the name-your-price step.",
       "notes_zh": "无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。",
+      "description_zh_tw": "itch.io 資產市集的免費區塊。",
+      "notes_zh_tw": "無需註冊：點擊「立即下載」後，選擇「不，直接帶我去下載」即可跳過定價步驟。",
+      "description_ja": "itch.ioアセットマーケットプレイスの無料セクション。",
+      "notes_ja": "アカウント不要。「Download Now」→「No thanks, just take me to the downloads」で価格入力ステップをスキップ。",
       "description_ko": "itch.io 자산 마켓플레이스의 무료 섹션입니다.",
       "notes_ko": "가입 불필요: 'Download Now' 클릭 후 'No thanks, just take me to the downloads' 선택하여 가격 입력 단계 우회."
     },
@@ -137,6 +163,8 @@
       "attribution": "varies",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "免費低多邊形模型，多數為 CC0。",
+      "description_ja": "無料ローポリモデル。主にCC0。",
       "description_ko": "무료 로우폴리 모델, 대부분 CC0."
     },
     {
@@ -149,6 +177,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "主題式 CC0 遊戲資產包（地牢、城市、自然）。",
+      "description_ja": "ゲーム向けCC0アセットパック（ダンジョン、都市、自然など）。",
       "description_ko": "게임용 테마별 CC0 자산 팩(지하, 도시, 자연)."
     },
     {
@@ -161,6 +191,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "required",
+      "description_zh_tw": "可下載的免費模型，並可按 CC 授權篩選。",
+      "description_ja": "CCライセンスでフィルタリング可能な無料モデルダウンロードサイト。",
       "description_ko": "CC 라이선스로 필터링 가능한 무료 모델 다운로드."
     },
     {
@@ -174,6 +206,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "NASA 提供的公有領域 3D 模型、貼圖與圖片。",
+      "description_ja": "NASAのパブリックドメイン3Dモデル、テクスチャ、画像。",
       "description_ko": "NASA 의 퍼블릭 도메인 3D 모델, 텍스처 및 이미지."
     },
     {
@@ -188,6 +222,10 @@
       "signup": "required",
       "notes": "Clicking Free Download opens a login panel — an account is needed even for the free models.",
       "notes_zh": "点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。",
+      "description_zh_tw": "大型 3D 素材市場中的免費模型專區。",
+      "notes_zh_tw": "點擊「免費下載」會彈出登入視窗，即使下載免費模型也需註冊帳號。",
+      "description_ja": "主要3Dマーケットプレイスの無料モデルセクション。",
+      "notes_ja": "「Free Download」クリックでログインパネルが開く。無料モデルでもアカウント必須。",
       "description_ko": "주요 3D 마켓플레이스의 무료 모델 섹션입니다.",
       "notes_ko": "무료 다운로드 클릭 시 로그인 패널이 열립니다. 무료 모델 사용에도 가입이 필요합니다."
     },
@@ -201,6 +239,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "optional",
+      "description_zh_tw": "TurboSquid 的免費模型區塊。",
+      "description_ja": "TurboSquidの無料モデルセクション。",
       "description_ko": "TurboSquid 의 무료 모델 섹션."
     },
     {
@@ -213,6 +253,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "optional",
+      "description_zh_tw": "SketchUp 社群貢獻的免費 3D 模型。",
+      "description_ja": "SketchUpコミュニティから提供される無料の3Dモデル。",
       "description_ko": "SketchUp 커뮤니티에서 기여한 무료 3D 모델."
     },
     {
@@ -225,6 +267,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "optional",
+      "description_zh_tw": "大型 3D 市場中的免費模型專區。",
+      "description_ja": "大規模な3Dマーケットプレイスの無料モデルセクション。",
       "description_ko": "대형 3D 마켓플레이스의 무료 모델 섹션."
     },
     {
@@ -237,6 +281,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "風格化 CC0 低多邊形素材包：動物、地牢、科幻等。",
+      "description_ja": "スタイリッシュなCC0ローポリパック：動物、ダンジョン、SFなど。",
       "description_ko": "동물, 던전, SF 등 다양한 주제의 스타일리시 CC0 로우폴리 팩."
     },
     {
@@ -251,6 +297,10 @@
       "signup": "optional",
       "notes": "Free for commercial game projects; no reselling raw assets.",
       "notes_zh": "可免费用于商业游戏项目；不得转售原始素材。",
+      "description_zh_tw": "免費 2D 遊戲素材：角色、瓦片、GUI 套件等。",
+      "notes_zh_tw": "可商用於遊戲專案；禁止轉售原始素材。",
+      "description_ja": "無料の2Dゲームアセット：スプライト、タイルセット、GUIキットなど。",
+      "notes_ja": "商用ゲームプロジェクト利用可。生アセットの転売は不可。",
       "description_ko": "스프라이트, 타일셋, GUI 키트 등 무료 2D 게임 자산.",
       "notes_ko": "상업적 게임 프로젝트에 무료 사용 가능하지만, 원본 자산을 재판매는 불가."
     },
@@ -266,6 +316,10 @@
       "signup": "not-required",
       "notes": "Textures are downloaded one at a time from each post; a bulk folder is offered to supporters.",
       "notes_zh": "纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。",
+      "description_zh_tw": "適用於 Blender、Unity、Unreal 與 Godot 的無縫 PBR 材質掃描，全為 CC0。",
+      "notes_zh_tw": "每篇文章一次下載一張；支援者可取得整齊資料夾。",
+      "description_ja": "Blender、Unity、Unreal、Godot向けのシームレスPBR素材スキャン、すべてCC0。",
+      "notes_ja": "テクスチャは各投稿から1つずつダウンロード。バッチフォルダはサポーター向け。",
       "description_ko": "Blender, Unity, Unreal, Godot용 시ーム리스 PBR 마티리얼 스캔, 모두 CC0.",
       "notes_ko": "텍스처는 각 게시물에서 하나씩 다운로드되며, 후원자에게는 번들 폴더 제공."
     },
@@ -281,6 +335,10 @@
       "signup": "not-required",
       "notes": "The site states the library is CC0 with no AI-generated content, no login and no ads.",
       "notes_zh": "官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。",
+      "description_zh_tw": "真實拍攝的 CC0 HDR 環境，未裁剪線性高解析度。",
+      "notes_zh_tw": "網站宣稱 CC0、無 AI 生成、無登入、無廣告。",
+      "description_ja": "CC0としてリリースされた実写HDRイ、未クリップの線形高解像度形式。",
+      "notes_ja": "サイトはCC0でAI生成なし、ログイン不要、広告なしと明記。",
       "description_ko": "실제 촬영된 CC0 HDRIs, 언클립드 선형 고해상도 형식.",
       "notes_ko": "사이트는 CC0, AI 생성물 없음, 로그인 불필요, 광고 없음을 명시합니다."
     },
@@ -296,6 +354,10 @@
       "signup": "not-required",
       "notes": "CC BY-ND: commercial use with credit is fine, but the HDRIs must not be modified or redistributed as derivatives.",
       "notes_zh": "CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。",
+      "description_zh_tw": "免費 HDR 天空素材，用於打光與天空替換，實拍而非生成。",
+      "notes_zh_tw": "CC BY-ND：可商用並署名，但不得修改或作為衍生作品分發。",
+      "description_ja": "照明や空の差し替え用の無料HDRスカイ、ロケーション撮影。",
+      "notes_ja": "CC BY-ND：クレジット付き商用利用可だが、改変や派生作品としての再配布不可。",
       "description_ko": "현장 촬영된 무료 HDR 하늘, 조명 및 하늘 교체용.",
       "notes_ko": "CC BY-ND: 상업적 이용과 크레딧은 가능하나, HDRIs는 수정이나 파생물 배포 불가."
     },
@@ -311,6 +373,10 @@
       "signup": "not-required",
       "notes": "Custom CC0-based terms: no redistribution or hotlinking, and the licence covers only files downloaded from their own site.",
       "notes_zh": "自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。",
+      "description_zh_tw": "基於 CC0 的自訂授權 PBR 材質與 3D 模型，最高 4K。",
+      "notes_zh_tw": "自訂條款：禁止重新分發或熱連結；授權僅限自站下載檔案。",
+      "description_ja": "独自CC0ベースライセンスのPBR素材と3Dモデル、最大4K解像度。",
+      "notes_ja": "再配布・ホットリンキング不可。ライセンスは同サイトからダウンロードしたファイルのみ。",
       "description_ko": "최대 4K 해상도의 PBR 마티리얼과 3D 모델, 커스텀 CC0 기반 라이선스.",
       "notes_ko": "재배포 및 핫링크 불가; 라이선스는 해당 사이트에서 다운로드한 파일만 적용."
     },
@@ -327,6 +393,10 @@
       "notes_zh": "这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。",
       "license_family": "mixed",
       "submitted_by": "omrishragaxyz",
+      "description_zh_tw": "Godot 4.5+ 免費 HDR 天空：2048x1024 半浮點 EXR，含 WorldEnvironment 場景與導入說明。",
+      "notes_zh_tw": "來自付費包的免費單天空示範，可商用；禁止轉售、作為素材包分發或用於 AI 訓練。",
+      "description_ja": "Godot 4.5+向け無料HDRスカイ：2048x1024ハーフフロートEXRとシーン、インポートメモ付き。",
+      "notes_ja": "有料パックの無料デモ。商用利用可だが、転売・再配布・AI学習不可。CC0ではない。",
       "description_ko": "Godot 4.5+용 무료 HDR 하늘: 2048x1024 half-float EXR 및 월드 환경 씬.",
       "notes_ko": "상업적 프로젝트에서 사용 가능하나 재판매, 스톡 배포, AI 학습 불가; CC0 아님."
     },
@@ -342,6 +412,10 @@
       "signup": "not-required",
       "notes": "Homepage states CC0; textures are free for commercial projects.",
       "notes_zh": "首页声明 CC0，贴图可免费商用。",
+      "description_zh_tw": "CC0 PBR 材質、HDR 與 3D 資產，適用於遊戲引擎與 3D 渲染。",
+      "notes_zh_tw": "首頁標註 CC0；材質可商用。",
+      "description_ja": "ゲームエンジン・3Dレンダリング向けのCC0 PBRテクスチャ、HDRイ、3Dアセット。",
+      "notes_ja": "トップページにCC0明記。テクスチャは商用プロジェクト利用可。",
       "description_ko": "게임 엔진과 3D 렌더링용 CC0 PBR 텍스처, HDRIs 및 3D 자산.",
       "notes_ko": "홈페이지는 CC0를 명시하며, 텍스처는 상업적 프로젝트에 무료 사용 가능."
     },
@@ -357,6 +431,10 @@
       "signup": "required",
       "notes": "Downloads need a free account; always check the per-model license badge before shipping.",
       "notes_zh": "下载需注册免费账号；使用前务必查看模型页的许可标签。",
+      "description_zh_tw": "3D 模型平台，支援授權篩選；CC0 與 CC-BY 模型免費下載。",
+      "notes_zh_tw": "下載需免費註冊；出貨前務必確認每款模型的授權標籤。",
+      "description_ja": "ライセンスフィルター付き3Dモデルプラットフォーム。CC0・CC-BYモデルは無料ダウンロード。",
+      "notes_ja": "ダウンロードには無料アカウント必要。出荷前に各モデルのライセンスバッジを確認。",
       "description_ko": "라이선스 필터가 있는 3D 모델 플랫폼; CC0 및 CC-BY 모델은 무료 다운로드.",
       "notes_ko": "다운로드에는 무료 가입이 필요하며, 배포 전 각 모델의 라이선스 배지 확인 필수."
     },
@@ -372,6 +450,10 @@
       "signup": "required",
       "notes": "Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models.",
       "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。",
+      "description_zh_tw": "Blender 資產庫外掛，擁有大量免費模型、材質與 HDR 的免費層級。",
+      "notes_zh_tw": "需 Blendkit 外掛與免費帳號；每項資產頁註明授權。免版稅項目不可轉售為模型。",
+      "description_ja": "Blenderアセットライブラリアドオン。無料枠に多数のモデル、素材、HDRイ。",
+      "notes_ja": "Blendkitアドオンと無料アカウント必要。各アセットページにライセンス明記。ロイヤリティフリーは転売不可。",
       "description_ko": "Blendkit 플러그인: 무료 티어에 많은 모델, 마티리얼, HDRIs 포함.",
       "notes_ko": "플러그인과 무료 가입 필요; 각 자산 페이지에 라이선스 명시. 로열티 프리 항목은 모델로 재판매 불가."
     },
@@ -390,6 +472,10 @@
       "submitted_by": "carrabre",
       "license_checked": "2026-12-06",
       "license_source": "https://mint.gg/free-3d-models/catalog.json",
+      "description_zh_tw": "Mint 免費收藏中的 CC0 3D 模型，GLB 格式，無需帳號。",
+      "notes_zh_tw": "CC0 僅涵蓋此收藏模型，不含使用者私有創作或 Mint 付費生成服務；含 Kenney CC0 車組車輛。",
+      "description_ja": "Mintの無料コレクションからGLB形式のCC0 3Dモデルをダウンロード。アカウント不要。",
+      "notes_ja": "CC0は同コレクションのみ。ユーザー作成や有料生成サービスは対象外。Kenney CC0 Car Kitも含まれる。",
       "description_ko": "Mint 무료 컬렉션의 GLB 형식 CC0 3D 모델, 계정 불필요.",
       "notes_ko": "CC0는 컬렉션 모델만 적용되며, 사용자 생성물이나 유료 생성 서비스 제외; Kenney CC0 Car Kit 포함."
     }

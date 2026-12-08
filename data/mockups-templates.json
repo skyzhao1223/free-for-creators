@@ -15,6 +15,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "匯集來自網路各地的免費寫實風格 PSD 樣機資源。",
+      "description_ja": "Web 全体から集めた無料フォトリアルな PSD モックアップの集約サイト。",
       "description_ko": "웹 전반에서 수집한 무료 포토리얼리스틱 PSD 모크업 아гре게이터입니다."
     },
     {
@@ -29,6 +31,10 @@
       "signup": "not-required",
       "notes": "Check the license note on each download page.",
       "notes_zh": "以下载页标注的许可为准。",
+      "description_zh_tw": "免費高解析度 PSD 樣機與設計範本。",
+      "notes_zh_tw": "請查看每個下載頁面的授權說明。",
+      "description_ja": "無料の高解像度 PSD モックアップとデザインテンプレート。",
+      "notes_ja": "各ダウンロードページのライセンス注釈を確認してください。",
       "description_ko": "고해상도 무료 PSD 모크업과 디자인 템플릿을 제공합니다.",
       "notes_ko": "각 다운로드 페이지의 라이선스 주석을 반드시 확인하세요."
     },
@@ -43,6 +49,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "linkcheck_js": true,
+      "description_zh_tw": "來自精品設計商店的高品質免費裝置與場景樣機。",
+      "description_ja": "プレミアムショップから提供される高品質な無料デバイス・シーンモックアップ。",
       "description_ko": "프리미엄 샵에서 제공하는 고품질 무료 기기 및 씬 모크업입니다."
     },
     {
@@ -57,6 +65,10 @@
       "signup": "required",
       "notes": "Free downloads need a free account; the $10/mo Plus tier is the unlimited option, not a gate on the free files.",
       "notes_zh": "下载免费素材需先注册免费账号；$10/月的 Plus 是无限下载档，并非免费文件的门槛。",
+      "description_zh_tw": "免費設計資源：樣機、圖示、UI 套件等。",
+      "notes_zh_tw": "免費下載需註冊免費帳號；$10/月的 Plus 層級為無限制方案，並非限制免費檔案。",
+      "description_ja": "無料のデザインリソース：モックアップ、アイコン、UI キット。",
+      "notes_ja": "無料ダウンロードには無料アカウント登録が必要。$10/月の Plus は無制限プランであり、無料ファイルへの制限ではない。",
       "description_ko": "무료 디자인 리소스: 모크업, 아이콘, UI 키트 등을 제공합니다.",
       "notes_ko": "무료 다운로드에는 무료 계정 가입이 필요하며, $10/월 플러스 티어는 무제한 옵션일 뿐 무료 파일의 진입 장벽이 아닙니다."
     },
@@ -72,6 +84,10 @@
       "signup": "required",
       "notes": "Canva content has resale and redistribution restrictions; read the Content License.",
       "notes_zh": "Canva 素材有转售与再分发限制；请阅读内容许可。",
+      "description_zh_tw": "免費縮圖、貼文、簡報與短影音範本。",
+      "notes_zh_tw": "Canva 內容有轉售與再分發限制，請閱讀內容授權條款。",
+      "description_ja": "サムネイル、投稿、スライド、ショート動画用の無料テンプレート。",
+      "notes_ja": "Canva コンテンツは転売・再配布に制限あり。コンテンツライセンスを必ず確認。",
       "description_ko": "썸네일, 포스트, 데크, 쇼츠용 무료 템플릿을 제공합니다.",
       "notes_ko": "Canva 콘텐츠는 재판매 및 재배포 제한이 적용되므로 콘텐츠 라이선스를 반드시 읽으세요."
     },
@@ -85,6 +101,8 @@
       "attribution": "not-required",
       "monetization": "varies",
       "signup": "required",
+      "description_zh_tw": "免費社群媒體圖文與品牌識別範本。",
+      "description_ja": "ソーシャルメディアグラフィックとブランディング用の無料テンプレート。",
       "description_ko": "소셜 미디어 그래픽과 브랜딩용 무료 템플릿을 제공합니다."
     },
     {
@@ -99,6 +117,10 @@
       "signup": "required",
       "notes": "Free tier limits resolution and template count.",
       "notes_zh": "免费档限制分辨率与模板数量。",
+      "description_zh_tw": "可於瀏覽器運作的樣機生成器，提供免費範本，現已整合至 Canva。",
+      "notes_zh_tw": "免費版限制解析度與可使用的範本數量。",
+      "description_ja": "ブラウザベースのモックアップ生成ツール。無料テンプレートあり、現在は Canva 傘下。",
+      "notes_ja": "無料プランは解像度とテンプレート数に制限あり。",
       "description_ko": "무료 템플릿을 제공하는 브라우저 기반 모크업 생성기이며 현재 Canva에 통합되었습니다.",
       "notes_ko": "무료 티어는 해상도와 템플릿 수에 제한이 있습니다."
     },
@@ -114,6 +136,10 @@
       "signup": "optional",
       "notes": "Check the license note on each free item page.",
       "notes_zh": "免费条目以下载页许可说明为准。",
+      "description_zh_tw": "免費 PSD 樣機、圖形與網頁設計資源。",
+      "notes_zh_tw": "請查看每個免費項目頁面的授權說明。",
+      "description_ja": "無料の PSD モックアップ、グラフィック、Web デザインリソース。",
+      "notes_ja": "各無料アイテムページのライセンス注釈を確認してください。",
       "description_ko": "무료 PSD 모크업, 그래픽 및 웹 디자인 리소스를 제공합니다.",
       "notes_ko": "각 무료 항목 페이지의 라이선스 주석을 반드시 확인하세요."
     },
@@ -129,6 +155,10 @@
       "signup": "not-required",
       "notes": "CC BY 3.0: credit HTML5 UP for the design. Attribution-free versions are sold via the author's Pixelarity.",
       "notes_zh": "CC BY 3.0：需为设计署名 HTML5 UP；作者的 Pixelarity 提供免署名版本。",
+      "description_zh_tw": "AJ 設計的流暢全螢幕響應式 HTML5 網站範本。",
+      "notes_zh_tw": "CC BY 3.0：需標示設計來自 HTML5 UP；免署名版本由作者 Pixelarity 販售。",
+      "description_ja": "AJ によるスリムでフルレスポンシブな HTML5 サイトテンプレート。",
+      "notes_ja": "CC BY 3.0：デザインは HTML5 UP にクレジット。クレジット不要版は作者の Pixelarity で販売。",
       "description_ko": "AJ가 제작한 세련되고 완전히 반응형인 HTML5 사이트 템플릿입니다.",
       "notes_ko": "CC BY 3.0: 디자인에 대한 크레딧은 HTML5 UP을 표기해야 합니다. 저작자 표시 없이 사용할 수 있는 버전은 저자의 Pixelarity에서 유료로 판매됩니다."
     },
@@ -142,6 +172,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "免費 MIT 授權的 Bootstrap 主題、範本與程式碼片段。",
+      "description_ja": "MIT ライセンスの無料 Bootstrap テーマ、テンプレート、スニペット。",
       "description_ko": "MIT 라이선스 적용된 무료 Bootstrap 테마, 템플릿 및 코드 스니펫을 제공합니다."
     },
     {
@@ -156,6 +188,10 @@
       "signup": "not-required",
       "notes": "Most templates are free for commercial use; check each template's license note.",
       "notes_zh": "多数模板可免费商用；以每个模板的许可说明为准。",
+      "description_zh_tw": "免費 PowerPoint 與 Google Slides 簡報範本。",
+      "notes_zh_tw": "多數範本允許商業使用，請查看每個範本的授權說明。",
+      "description_ja": "PowerPoint と Google スライド用の無料プレゼンテーションテンプレート。",
+      "notes_ja": "多くのテンプレートは商用利用可だが、各テンプレートのライセンス注釈を確認。",
       "description_ko": "PowerPoint 및 Google Slides용 무료 프레젠테이션 템플릿을 제공합니다.",
       "notes_ko": "대부분의 템플릿은 상업적 이용이 허용되지만 각 템플릿의 라이선스 주석을 확인하세요."
     },
@@ -171,6 +207,10 @@
       "signup": "not-required",
       "notes": "License page allows unlimited personal/commercial projects with no credit; reselling the resources themselves is prohibited.",
       "notes_zh": "许可页允许不限量商用且无需署名；禁止转售资源本身。",
+      "description_zh_tw": "樣機、UI 套件與設計資源；個人與商業用途免版稅，無需署名。",
+      "notes_zh_tw": "授權允許無限個人與商業專案且不需署名，但禁止轉售資源本身。",
+      "description_ja": "モックアップ、UI キット、デザインリソース。個人・商用でロイヤリティフリー、クレジット不要。",
+      "notes_ja": "ライセンスページでは無制限の個人・商用利用が許可され、クレジット不要。ただし、リソース自体の転売は禁止。",
       "description_ko": "모크업, UI 키트 및 디자인 리소스; 개인 및 상업 작업에 로열티 프리이며 저작자 표시 불필요.",
       "notes_ko": "라이선스 페이지는 개인/상업 프로젝트에 무제한 사용과 크레딧 불필요를 허용하나, 리소스 자체의 재판매는 금지됩니다."
     }
