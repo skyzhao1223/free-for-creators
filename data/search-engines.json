@@ -16,7 +16,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Always check the license shown for each individual result.",
-      "notes_zh": "以每条结果展示的许可为准。"
+      "notes_zh": "以每条结果展示的许可为准。",
+      "description_zh_tw": "搜尋超過 8 億個來自全網的創用 CC 圖片與音訊。",
+      "notes_zh_tw": "務必檢查每個個別結果所示的授權條款。"
     },
     {
       "name": "Every Stock Photo",
@@ -28,7 +30,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "搜尋來自多個公有領域與創用 CC 來源的免費照片。"
     },
     {
       "name": "Wikimedia Commons",
@@ -39,7 +42,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "超過 1 億個免費授權媒體檔案，編輯與歷史內容首選。"
     },
     {
       "name": "The Public Domain Review",
@@ -53,7 +57,9 @@
       "signup": "not-required",
       "notes": "A discovery/curation site, not a stock host; check each work.",
       "notes_zh": "属发现/策展站点而非素材托管；请逐件核对作品状态。",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_zh_tw": "關於重現公有領域作品的論文集與精選。",
+      "notes_zh_tw": "為發現與策展網站，非素材託管；請檢查每部作品。"
     },
     {
       "name": "DPLA",
@@ -64,7 +70,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "美國數位公共圖書館：整合美國圖書館與博物館的藏品。"
     },
     {
       "name": "Europeana",
@@ -75,7 +82,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "歐洲文化遺產：超過 3,000 個機構的藝術品、照片與聲音。"
     },
     {
       "name": "All The Free Stock",
@@ -88,7 +96,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "States that no listed resource needs a sign-up; each entry carries its own licence tag, so check that tag per asset.",
-      "notes_zh": "站点声明所收录资源均无需注册；每条各带许可标签，取用前按标签核对。"
+      "notes_zh": "站点声明所收录资源均无需注册；每条各带许可标签，取用前按标签核对。",
+      "description_zh_tw": "免費照片、影片、音訊、圖示、字體與 Mockup 目錄，每項附通俗授權標籤。",
+      "notes_zh_tw": "說明所列資源無需註冊；每筆項目自帶授權標籤，請依資產個別確認。"
     },
     {
       "name": "Stock Up",
@@ -101,7 +111,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Only includes sites that explicitly gave permission and links back to each; results are photos, not video or audio.",
-      "notes_zh": "仅收录明确授权并回链的站点；结果是图片，不含视频与音频。"
+      "notes_zh": "仅收录明确授权并回链的站点；结果是图片，不含视频与音频。",
+      "description_zh_tw": "跨搜尋獲其授權的免費素材網站，僅限圖片。",
+      "notes_zh_tw": "僅包含明確授權的網站並回鏈至各來源；結果僅為照片，不含影片或音訊。"
     },
     {
       "name": "O-DAN",
@@ -114,7 +126,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Shows only results it judges commercially usable, but the underlying licence still comes from each source site.",
-      "notes_zh": "只展示其判定可商用的结果，但实际许可仍由各源站决定。"
+      "notes_zh": "只展示其判定可商用的结果，但实际许可仍由各源站决定。",
+      "description_zh_tw": "跨搜尋免費素材網站，篩選僅顯示含商業使用授權的結果。",
+      "notes_zh_tw": "僅顯示其判定可商業使用的結果，但底層授權仍來自各來源網站。"
     }
   ]
 }

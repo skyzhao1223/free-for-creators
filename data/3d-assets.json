@@ -14,7 +14,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "100% CC0 HDRIs、PBR 貼圖與 3D 模型。"
     },
     {
       "name": "ambientCG",
@@ -25,7 +26,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "超過 2,000 種 CC0 PBR 材質，適用於任何遊戲引擎或渲染器。"
     },
     {
       "name": "FreePBR",
@@ -38,7 +40,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Redistribution of the raw files is not allowed.",
-      "notes_zh": "不得二次分发原始文件。"
+      "notes_zh": "不得二次分发原始文件。",
+      "description_zh_tw": "免費的PBR貼圖與3D模型。",
+      "notes_zh_tw": "原始檔案不得重新分發。"
     },
     {
       "name": "Textures.com",
@@ -51,7 +55,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free credits cap resolution; some commercial uses need a paid license.",
-      "notes_zh": "免费额度限制分辨率；部分商业用途需付费许可。"
+      "notes_zh": "免费额度限制分辨率；部分商业用途需付费许可。",
+      "description_zh_tw": "素材庫提供每日免費額度方案。",
+      "notes_zh_tw": "免費額度限制解析度；部分商用需購買授權。"
     },
     {
       "name": "Quixel Megascans",
@@ -64,7 +70,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free usage is tied to Unreal Engine under current terms; verify before other engines.",
-      "notes_zh": "按现行条款免费使用与 UE 绑定；其他引擎请先确认。"
+      "notes_zh": "按现行条款免费使用与 UE 绑定；其他引擎请先确认。",
+      "description_zh_tw": "寫實掃描素材；免費用於 Unreal Engine 專案。",
+      "notes_zh_tw": "免費使用目前綁定 Unreal Engine；其他引擎使用前請確認授權條款。"
     },
     {
       "name": "Mixamo",
@@ -75,7 +83,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "required"
+      "signup": "required",
+      "description_zh_tw": "Adobe 提供的自動綁定角色與即用動畫。"
     },
     {
       "name": "Kenney",
@@ -86,7 +95,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "CC0 2D/3D 遊戲資產、UI 套件與音效。"
     },
     {
       "name": "OpenGameArt",
@@ -98,7 +108,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "長期運作的開放授權遊戲藝術品社群檔案庫。"
     },
     {
       "name": "itch.io Free Game Assets",
@@ -111,7 +122,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "No account needed: click Download Now, then \"No thanks, just take me to the downloads\" to skip the name-your-price step.",
-      "notes_zh": "无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。"
+      "notes_zh": "无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。",
+      "description_zh_tw": "itch.io 資產市集的免費區塊。",
+      "notes_zh_tw": "無需註冊：點擊「立即下載」後，選擇「不，直接帶我去下載」即可跳過定價步驟。"
     },
     {
       "name": "Poly Pizza",
@@ -123,7 +136,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "免費低多邊形模型，多數為 CC0。"
     },
     {
       "name": "KayKit",
@@ -134,7 +148,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "主題式 CC0 遊戲資產包（地牢、城市、自然）。"
     },
     {
       "name": "Sketchfab Free Models",
@@ -145,7 +160,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "required"
+      "signup": "required",
+      "description_zh_tw": "可下載的免費模型，並可按 CC 授權篩選。"
     },
     {
       "name": "NASA 3D Resources",
@@ -157,7 +173,8 @@
       "contains_cc0": true,
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "NASA 提供的公有領域 3D 模型、貼圖與圖片。"
     },
     {
       "name": "CGTrader Free Models",
@@ -170,7 +187,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Clicking Free Download opens a login panel — an account is needed even for the free models.",
-      "notes_zh": "点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。"
+      "notes_zh": "点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。",
+      "description_zh_tw": "大型 3D 素材市場中的免費模型專區。",
+      "notes_zh_tw": "點擊「免費下載」會彈出登入視窗，即使下載免費模型也需註冊帳號。"
     },
     {
       "name": "TurboSquid Free Models",
@@ -181,7 +200,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_zh_tw": "TurboSquid 的免費模型區塊。"
     },
     {
       "name": "SketchUp 3D Warehouse",
@@ -192,7 +212,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_zh_tw": "SketchUp 社群貢獻的免費 3D 模型。"
     },
     {
       "name": "Free3D",
@@ -203,7 +224,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_zh_tw": "大型 3D 市場中的免費模型專區。"
     },
     {
       "name": "Quaternius",
@@ -214,7 +236,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "風格化 CC0 低多邊形素材包：動物、地牢、科幻等。"
     },
     {
       "name": "CraftPix Freebies",
@@ -227,7 +250,9 @@
       "monetization": "allowed",
       "signup": "optional",
       "notes": "Free for commercial game projects; no reselling raw assets.",
-      "notes_zh": "可免费用于商业游戏项目；不得转售原始素材。"
+      "notes_zh": "可免费用于商业游戏项目；不得转售原始素材。",
+      "description_zh_tw": "免費 2D 遊戲素材：角色、瓦片、GUI 套件等。",
+      "notes_zh_tw": "可商用於遊戲專案；禁止轉售原始素材。"
     },
     {
       "name": "3D Textures.me",
@@ -240,7 +265,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Textures are downloaded one at a time from each post; a bulk folder is offered to supporters.",
-      "notes_zh": "纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。"
+      "notes_zh": "纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。",
+      "description_zh_tw": "適用於 Blender、Unity、Unreal 與 Godot 的無縫 PBR 材質掃描，全為 CC0。",
+      "notes_zh_tw": "每篇文章一次下載一張；支援者可取得整齊資料夾。"
     },
     {
       "name": "Open HDRI",
@@ -253,7 +280,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "The site states the library is CC0 with no AI-generated content, no login and no ads.",
-      "notes_zh": "官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。"
+      "notes_zh": "官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。",
+      "description_zh_tw": "真實拍攝的 CC0 HDR 環境，未裁剪線性高解析度。",
+      "notes_zh_tw": "網站宣稱 CC0、無 AI 生成、無登入、無廣告。"
     },
     {
       "name": "No Emotion HDRs",
@@ -266,7 +295,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "CC BY-ND: commercial use with credit is fine, but the HDRIs must not be modified or redistributed as derivatives.",
-      "notes_zh": "CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。"
+      "notes_zh": "CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。",
+      "description_zh_tw": "免費 HDR 天空素材，用於打光與天空替換，實拍而非生成。",
+      "notes_zh_tw": "CC BY-ND：可商用並署名，但不得修改或作為衍生作品分發。"
     },
     {
       "name": "Share Textures",
@@ -279,7 +310,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Custom CC0-based terms: no redistribution or hotlinking, and the licence covers only files downloaded from their own site.",
-      "notes_zh": "自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。"
+      "notes_zh": "自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。",
+      "description_zh_tw": "基於 CC0 的自訂授權 PBR 材質與 3D 模型，最高 4K。",
+      "notes_zh_tw": "自訂條款：禁止重新分發或熱連結；授權僅限自站下載檔案。"
     },
     {
       "name": "NebulaKit Deep Field 11",
@@ -293,7 +326,9 @@
       "notes": "It's a free one-sky demo from a paid pack, usable in commercial projects. Don't resell or redistribute it as stock or in asset packs, and no AI training. It's free but not CC0.",
       "notes_zh": "这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。",
       "license_family": "mixed",
-      "submitted_by": "omrishragaxyz"
+      "submitted_by": "omrishragaxyz",
+      "description_zh_tw": "Godot 4.5+ 免費 HDR 天空：2048x1024 半浮點 EXR，含 WorldEnvironment 場景與導入說明。",
+      "notes_zh_tw": "來自付費包的免費單天空示範，可商用；禁止轉售、作為素材包分發或用於 AI 訓練。"
     },
     {
       "name": "cgbookcase",
@@ -306,7 +341,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Homepage states CC0; textures are free for commercial projects.",
-      "notes_zh": "首页声明 CC0，贴图可免费商用。"
+      "notes_zh": "首页声明 CC0，贴图可免费商用。",
+      "description_zh_tw": "CC0 PBR 材質、HDR 與 3D 資產，適用於遊戲引擎與 3D 渲染。",
+      "notes_zh_tw": "首頁標註 CC0；材質可商用。"
     },
     {
       "name": "Sketchfab",
@@ -319,7 +356,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Downloads need a free account; always check the per-model license badge before shipping.",
-      "notes_zh": "下载需注册免费账号；使用前务必查看模型页的许可标签。"
+      "notes_zh": "下载需注册免费账号；使用前务必查看模型页的许可标签。",
+      "description_zh_tw": "3D 模型平台，支援授權篩選；CC0 與 CC-BY 模型免費下載。",
+      "notes_zh_tw": "下載需免費註冊；出貨前務必確認每款模型的授權標籤。"
     },
     {
       "name": "Blendkit (formerly BlenderKit)",
@@ -332,7 +371,9 @@
       "monetization": "allowed",
       "signup": "required",
       "notes": "Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models.",
-      "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。"
+      "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。",
+      "description_zh_tw": "Blender 資產庫外掛，擁有大量免費模型、材質與 HDR 的免費層級。",
+      "notes_zh_tw": "需 Blendkit 外掛與免費帳號；每項資產頁註明授權。免版稅項目不可轉售為模型。"
     },
     {
       "name": "Mint Free 3D Models",
@@ -348,7 +389,9 @@
       "notes_zh": "CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。",
       "submitted_by": "carrabre",
       "license_checked": "2026-12-06",
-      "license_source": "https://mint.gg/free-3d-models/catalog.json"
+      "license_source": "https://mint.gg/free-3d-models/catalog.json",
+      "description_zh_tw": "Mint 免費收藏中的 CC0 3D 模型，GLB 格式，無需帳號。",
+      "notes_zh_tw": "CC0 僅涵蓋此收藏模型，不含使用者私有創作或 Mint 付費生成服務；含 Kenney CC0 車組車輛。"
     }
   ]
 }
