@@ -257,6 +257,24 @@
       "license_source": "https://creatorstock.io/terms",
       "description_ja": "クリエイター撮影の縦動画・写真。商用・クレジット不要。",
       "notes_ja": "無料コンテンツのみ。商用利用・クレジット不要だが、特定人物・ロゴ・他社作品は除外。競合ライブラリ作成不可。ダウンロードには無料アカウント必須。"
+    },
+    {
+      "name": "Edgeloop",
+      "url": "https://edgeloop.studio/free-hero-video-backgrounds",
+      "description": "Three seamless 8-second 3D video loops for website hero sections, in desktop and phone formats.",
+      "description_zh": "三段 8 秒无缝 3D 循环视频，适用于网站首屏，提供桌面与手机版本。",
+      "license": "Edgeloop free sample loops licence",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "required",
+      "notes": "Free loops are emailed via the free waitlist (email only, no password). Credit optional; unlimited commercial and client work. No resale, sharing, templates, logos, AI training or NFTs.",
+      "notes_zh": "免费样本在加入等候名单后通过邮件发送（只需邮箱，无账号密码）。可署名但非必需；商业与客户项目数量不限。不得转售、分享、放入模板或素材包、用于商标、训练 AI 或发行 NFT。",
+      "submitted_by": "zacharagones",
+      "license_checked": "2026-12-08",
+      "license_source": "https://edgeloop.studio/terms",
+      "description_ja": "ウェブサイトのヒーローセクション向け、8秒のシームレスな3Dループ3本。デスクトップ版とスマートフォン版を収録。",
+      "notes_ja": "無料ループは待機リスト登録後にメールで届きます（メールアドレスのみ、アカウントやパスワードは不要）。クレジットは任意。商用・クライアント案件は無制限。転売、共有、テンプレート、ロゴ、AI学習、NFT化は不可。"
     }
   ]
 }
