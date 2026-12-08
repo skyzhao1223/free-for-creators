@@ -15,6 +15,7 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
+      "description_zh_tw": "匯集來自網路各地的免費寫實風格 PSD 樣機資源。",
       "description_ja": "Web 全体から集めた無料フォトリアルな PSD モックアップの集約サイト。"
     },
     {
@@ -29,6 +30,8 @@
       "signup": "not-required",
       "notes": "Check the license note on each download page.",
       "notes_zh": "以下载页标注的许可为准。",
+      "description_zh_tw": "免費高解析度 PSD 樣機與設計範本。",
+      "notes_zh_tw": "請查看每個下載頁面的授權說明。",
       "description_ja": "無料の高解像度 PSD モックアップとデザインテンプレート。",
       "notes_ja": "各ダウンロードページのライセンス注釈を確認してください。"
     },
@@ -43,6 +46,7 @@
       "monetization": "allowed",
       "signup": "not-required",
       "linkcheck_js": true,
+      "description_zh_tw": "來自精品設計商店的高品質免費裝置與場景樣機。",
       "description_ja": "プレミアムショップから提供される高品質な無料デバイス・シーンモックアップ。"
     },
     {
@@ -57,6 +61,8 @@
       "signup": "required",
       "notes": "Free downloads need a free account; the $10/mo Plus tier is the unlimited option, not a gate on the free files.",
       "notes_zh": "下载免费素材需先注册免费账号；$10/月的 Plus 是无限下载档，并非免费文件的门槛。",
+      "description_zh_tw": "免費設計資源：樣機、圖示、UI 套件等。",
+      "notes_zh_tw": "免費下載需註冊免費帳號；$10/月的 Plus 層級為無限制方案，並非限制免費檔案。",
       "description_ja": "無料のデザインリソース：モックアップ、アイコン、UI キット。",
       "notes_ja": "無料ダウンロードには無料アカウント登録が必要。$10/月の Plus は無制限プランであり、無料ファイルへの制限ではない。"
     },
@@ -72,6 +78,8 @@
       "signup": "required",
       "notes": "Canva content has resale and redistribution restrictions; read the Content License.",
       "notes_zh": "Canva 素材有转售与再分发限制；请阅读内容许可。",
+      "description_zh_tw": "免費縮圖、貼文、簡報與短影音範本。",
+      "notes_zh_tw": "Canva 內容有轉售與再分發限制，請閱讀內容授權條款。",
       "description_ja": "サムネイル、投稿、スライド、ショート動画用の無料テンプレート。",
       "notes_ja": "Canva コンテンツは転売・再配布に制限あり。コンテンツライセンスを必ず確認。"
     },
@@ -85,6 +93,7 @@
       "attribution": "not-required",
       "monetization": "varies",
       "signup": "required",
+      "description_zh_tw": "免費社群媒體圖文與品牌識別範本。",
       "description_ja": "ソーシャルメディアグラフィックとブランディング用の無料テンプレート。"
     },
     {
@@ -99,6 +108,8 @@
       "signup": "required",
       "notes": "Free tier limits resolution and template count.",
       "notes_zh": "免费档限制分辨率与模板数量。",
+      "description_zh_tw": "可於瀏覽器運作的樣機生成器，提供免費範本，現已整合至 Canva。",
+      "notes_zh_tw": "免費版限制解析度與可使用的範本數量。",
       "description_ja": "ブラウザベースのモックアップ生成ツール。無料テンプレートあり、現在は Canva 傘下。",
       "notes_ja": "無料プランは解像度とテンプレート数に制限あり。"
     },
@@ -114,6 +125,8 @@
       "signup": "optional",
       "notes": "Check the license note on each free item page.",
       "notes_zh": "免费条目以下载页许可说明为准。",
+      "description_zh_tw": "免費 PSD 樣機、圖形與網頁設計資源。",
+      "notes_zh_tw": "請查看每個免費項目頁面的授權說明。",
       "description_ja": "無料の PSD モックアップ、グラフィック、Web デザインリソース。",
       "notes_ja": "各無料アイテムページのライセンス注釈を確認してください。"
     },
@@ -129,6 +142,8 @@
       "signup": "not-required",
       "notes": "CC BY 3.0: credit HTML5 UP for the design. Attribution-free versions are sold via the author's Pixelarity.",
       "notes_zh": "CC BY 3.0：需为设计署名 HTML5 UP；作者的 Pixelarity 提供免署名版本。",
+      "description_zh_tw": "AJ 設計的流暢全螢幕響應式 HTML5 網站範本。",
+      "notes_zh_tw": "CC BY 3.0：需標示設計來自 HTML5 UP；免署名版本由作者 Pixelarity 販售。",
       "description_ja": "AJ によるスリムでフルレスポンシブな HTML5 サイトテンプレート。",
       "notes_ja": "CC BY 3.0：デザインは HTML5 UP にクレジット。クレジット不要版は作者の Pixelarity で販売。"
     },
@@ -142,6 +157,7 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
+      "description_zh_tw": "免費 MIT 授權的 Bootstrap 主題、範本與程式碼片段。",
       "description_ja": "MIT ライセンスの無料 Bootstrap テーマ、テンプレート、スニペット。"
     },
     {
@@ -156,6 +172,8 @@
       "signup": "not-required",
       "notes": "Most templates are free for commercial use; check each template's license note.",
       "notes_zh": "多数模板可免费商用；以每个模板的许可说明为准。",
+      "description_zh_tw": "免費 PowerPoint 與 Google Slides 簡報範本。",
+      "notes_zh_tw": "多數範本允許商業使用，請查看每個範本的授權說明。",
       "description_ja": "PowerPoint と Google スライド用の無料プレゼンテーションテンプレート。",
       "notes_ja": "多くのテンプレートは商用利用可だが、各テンプレートのライセンス注釈を確認。"
     },
@@ -171,6 +189,8 @@
       "signup": "not-required",
       "notes": "License page allows unlimited personal/commercial projects with no credit; reselling the resources themselves is prohibited.",
       "notes_zh": "许可页允许不限量商用且无需署名；禁止转售资源本身。",
+      "description_zh_tw": "樣機、UI 套件與設計資源；個人與商業用途免版稅，無需署名。",
+      "notes_zh_tw": "授權允許無限個人與商業專案且不需署名，但禁止轉售資源本身。",
       "description_ja": "モックアップ、UI キット、デザインリソース。個人・商用でロイヤリティフリー、クレジット不要。",
       "notes_ja": "ライセンスページでは無制限の個人・商用利用が許可され、クレジット不要。ただし、リソース自体の転売は禁止。"
     }
