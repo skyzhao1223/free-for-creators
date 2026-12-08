@@ -15,7 +15,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費高畫質與 4K 庫存影片，授權條款極為寬鬆。"
+      "description_zh_tw": "免費高畫質與 4K 庫存影片，授權條款極為寬鬆。",
+      "description_ja": "非常に寛容なライセンスの無料HD・4Kストック映像。"
     },
     {
       "name": "Pixabay Videos",
@@ -27,7 +28,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "大型免費素材庫，包含動態圖形與循環片段。"
+      "description_zh_tw": "大型免費素材庫，包含動態圖形與循環片段。",
+      "description_ja": "大規模な無料映像ライブラリ。モーショングラフィックとループも多数。"
     },
     {
       "name": "Mixkit Video",
@@ -39,7 +41,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費高畫質片段，並提供 Premiere、After Effects 與 DaVinci 模板。"
+      "description_zh_tw": "免費高畫質片段，並提供 Premiere、After Effects 與 DaVinci 模板。",
+      "description_ja": "無料HDクリップに加え、Premiere・After Effects・DaVinci向けテンプレートも。"
     },
     {
       "name": "Coverr",
@@ -51,7 +54,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費電影感片段，最初為網站背景設計。"
+      "description_zh_tw": "免費電影感片段，最初為網站背景設計。",
+      "description_ja": "Web背景用に制作された無料シネマティッククリップ。"
     },
     {
       "name": "Videvo",
@@ -66,7 +70,9 @@
       "notes": "Watch the per-asset license label; CC-BY items require attribution.",
       "notes_zh": "注意逐条许可标签；CC-BY 条目需署名。",
       "description_zh_tw": "免費素材與動態圖形，每件資產皆有獨立授權。",
-      "notes_zh_tw": "請留意每件資產的授權標籤；CC-BY 項目需要署名。"
+      "notes_zh_tw": "請留意每件資產的授權標籤；CC-BY 項目需要署名。",
+      "description_ja": "無料映像・モーショングラフィック。各素材に個別ライセンスが適用される。",
+      "notes_ja": "各素材のライセンスラベルを確認。CC-BY素材はクレジット表記必須。"
     },
     {
       "name": "Videezy",
@@ -82,7 +88,9 @@
       "notes_zh": "标准素材可免费商用但需署名；每次下载消耗 1 个 credit，因此必须注册账号。",
       "linkcheck_js": true,
       "description_zh_tw": "免費高畫質與 4K 片段，大多數需要署名連結。",
-      "notes_zh_tw": "標準片段免費商用但需署名；每次下載消耗信用點，因此需要註冊帳號。"
+      "notes_zh_tw": "標準片段免費商用但需署名；每次下載消耗信用點，因此需要註冊帳號。",
+      "description_ja": "無料HD・4Kクリップ。多くはクレジットリンクを要求。",
+      "notes_ja": "標準クリップはクレジット表記で商用利用可。ダウンロードごとに利用枠を消費するため、アカウント登録が必要。"
     },
     {
       "name": "Vidsplay",
@@ -97,7 +105,9 @@
       "notes": "Cannot be redistributed as stock footage elsewhere.",
       "notes_zh": "不得在其他平台作为图库素材二次分发。",
       "description_zh_tw": "每週新增免費片段。",
-      "notes_zh_tw": "不得在其他平台作為庫存影片重新分發。"
+      "notes_zh_tw": "不得在其他平台作為庫存影片重新分發。",
+      "description_ja": "毎週新規無料クリップが追加される。",
+      "notes_ja": "他社ストック映像として再配布不可。"
     },
     {
       "name": "Dareful",
@@ -112,7 +122,9 @@
       "notes": "Credit by linking back, e.g. \"Video courtesy of Dareful\" plus a link to the clip page.",
       "notes_zh": "需回链署名，例如「Video courtesy of Dareful」并链接到该素材页。",
       "description_zh_tw": "免費 4K 庫存影片片段。",
-      "notes_zh_tw": "需透過連結標示來源，例如「影片由 Dareful 提供」並附上該片段頁面連結。"
+      "notes_zh_tw": "需透過連結標示來源，例如「影片由 Dareful 提供」並附上該片段頁面連結。",
+      "description_ja": "無料4Kストック映像クリップ。",
+      "notes_ja": "「Video courtesy of Dareful」などのクレジット表記とクリップページへのリンクを必須とする。"
     },
     {
       "name": "Life of Vids",
@@ -124,7 +136,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費藝術風格片段，由廣告公司釋出。"
+      "description_zh_tw": "免費藝術風格片段，由廣告公司釋出。",
+      "description_ja": "広告代理店が公開した無料アート系クリップ。"
     },
     {
       "name": "Mazwai",
@@ -136,7 +149,8 @@
       "attribution": "varies",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "由攝影師貢獻的電影感素材。"
+      "description_zh_tw": "由攝影師貢獻的電影感素材。",
+      "description_ja": "映像作家が寄稿したシネマティック映像。"
     },
     {
       "name": "SplitShire",
@@ -151,7 +165,9 @@
       "notes": "No redistribution as stock.",
       "notes_zh": "不得作为图库二次分发。",
       "description_zh_tw": "攝影師 Daniel Nanescu 的免費照片與影片。",
-      "notes_zh_tw": "不得作為庫存影片重新分發。"
+      "notes_zh_tw": "不得作為庫存影片重新分發。",
+      "description_ja": "写真家Daniel Nanescuによる無料写真・映像。",
+      "notes_ja": "他社ストック素材として再配布不可。"
     },
     {
       "name": "NASA Image and Video Library",
@@ -168,7 +184,9 @@
       "notes_zh": "NASA 素材一般不受版权保护；含可识别人物时需谨慎。",
       "linkcheck_js": true,
       "description_zh_tw": "公有領域太空素材、發射影片與地球影像。",
-      "notes_zh_tw": "NASA 媒體通常不受版權保護；若出現可辨識人物需特別注意。"
+      "notes_zh_tw": "NASA 媒體通常不受版權保護；若出現可辨識人物需特別注意。",
+      "description_ja": "パブリックドメインの宇宙映像、打上げ映像、地球イメージ。",
+      "notes_ja": "NASAメディアは原則著作権保護対象外だが、特定人物が写っている場合は注意が必要。"
     },
     {
       "name": "Prelinger Archives",
@@ -181,7 +199,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "歷史廣告、教育與業餘影片，大多屬於公有領域。"
+      "description_zh_tw": "歷史廣告、教育與業餘影片，大多屬於公有領域。",
+      "description_ja": "歴史的広告・教育・アマチュア映画。多くはパブリックドメイン。"
     },
     {
       "name": "Pond5 Public Domain Project",
@@ -193,7 +212,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "required",
-      "description_zh_tw": "公有領域的免費歷史與檔案媒體。"
+      "description_zh_tw": "公有領域的免費歷史與檔案媒體。",
+      "description_ja": "パブリックドメインの歴史的・アーカイブ映像・画像。"
     },
     {
       "name": "ESA Multimedia",
@@ -208,7 +228,9 @@
       "notes": "Free for educational, editorial and informational use with a credit; entertainment, advertising and merchandise need ESA's written authorisation.",
       "notes_zh": "教育、编辑与信息类用途免费（须署名，如「Video: ESA」或「©ESA」）；娱乐、广告、周边商品等商业使用需 ESA 书面单独授权。",
       "description_zh_tw": "歐洲太空總署的地球與太空影片與圖片。",
-      "notes_zh_tw": "教育、編輯與資訊用途可免費使用並標示來源；娛樂、廣告與商品化需書面授權。"
+      "notes_zh_tw": "教育、編輯與資訊用途可免費使用並標示來源；娛樂、廣告與商品化需書面授權。",
+      "description_ja": "欧州宇宙機関の地球・宇宙映像・画像。",
+      "notes_ja": "教育・報道・情報利用はクレジット付で無料。娯楽・広告・商品化はESAの書面許可が必要。"
     },
     {
       "name": "DVIDS",
@@ -223,7 +245,9 @@
       "notes": "Identifiable people may not be shown endorsing anything.",
       "notes_zh": "含可识别人物时，不得暗示其为你背书。",
       "description_zh_tw": "美國軍方全球防務行動的公有領域影片與影像。",
-      "notes_zh_tw": "不得展示可辨識人士為任何事物背書。"
+      "notes_zh_tw": "不得展示可辨識人士為任何事物背書。",
+      "description_ja": "米軍の防衛作戦映像・画像（パブリックドメイン）。",
+      "notes_ja": "特定人物が何らかの商品を推奨する姿は使用不可。"
     },
     {
       "name": "Beachfront B-Roll",
@@ -238,7 +262,9 @@
       "notes": "Credit appreciated but not required; no reselling as stock.",
       "notes_zh": "欢迎署名但不强制；不得作为图库转售。",
       "description_zh_tw": "自由攝影師 Dustin Beckstrand 的免費 HD 與 4K 補充影片。",
-      "notes_zh_tw": "建議署名但不強制；禁止作為素材庫轉售。"
+      "notes_zh_tw": "建議署名但不強制；禁止作為素材庫轉售。",
+      "description_ja": "映画作家Dustin BeckstrandのHD・4K Bロール。",
+      "notes_ja": "クレジットは推奨だが必須ではない。ストックとして再販売不可。"
     },
     {
       "name": "CreatorStock",
@@ -256,7 +282,9 @@
       "license_checked": "2026-11-29",
       "license_source": "https://creatorstock.io/terms",
       "description_zh_tw": "創作者拍攝的垂直影片與照片；免費內容可商用且免署名。",
-      "notes_zh_tw": "僅限免費內容：可商用免署名，但排除可辨識人物、商標與第三方藝術；不得彙編競爭素材庫；下載需免費註冊帳號。"
+      "notes_zh_tw": "僅限免費內容：可商用免署名，但排除可辨識人物、商標與第三方藝術；不得彙編競爭素材庫；下載需免費註冊帳號。",
+      "description_ja": "クリエイター撮影の縦動画・写真。商用・クレジット不要。",
+      "notes_ja": "無料コンテンツのみ。商用利用・クレジット不要だが、特定人物・ロゴ・他社作品は除外。競合ライブラリ作成不可。ダウンロードには無料アカウント必須。"
     },
     {
       "name": "Edgeloop",
@@ -274,7 +302,9 @@
       "license_checked": "2026-12-08",
       "license_source": "https://edgeloop.studio/terms",
       "description_zh_tw": "三段 8 秒無縫 3D 循環影片，適用於網站首屏，提供桌面與手機版本。",
-      "notes_zh_tw": "免費樣本在加入等候名單後透過郵件寄送（只需電子郵件，無帳號密碼）。可署名但非強制；商業與客戶專案數量不限。不得轉售、分享、放入範本或素材包、用於商標、訓練 AI 或發行 NFT。"
+      "notes_zh_tw": "免費樣本在加入等候名單後透過郵件寄送（只需電子郵件，無帳號密碼）。可署名但非強制；商業與客戶專案數量不限。不得轉售、分享、放入範本或素材包、用於商標、訓練 AI 或發行 NFT。",
+      "description_ja": "ウェブサイトのヒーローセクション向け、8秒のシームレスな3Dループ3本。デスクトップ版とスマートフォン版を収録。",
+      "notes_ja": "無料ループは待機リスト登録後にメールで届きます（メールアドレスのみ、アカウントやパスワードは不要）。クレジットは任意。商用・クライアント案件は無制限。転売、共有、テンプレート、ロゴ、AI学習、NFT化は不可。"
     }
   ]
 }

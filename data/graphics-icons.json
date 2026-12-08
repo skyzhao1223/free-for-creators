@@ -15,7 +15,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "開源插畫，可自訂顏色，適用於任何專案。"
+      "description_zh_tw": "開源插畫，可自訂顏色，適用於任何專案。",
+      "description_ja": "プロジェクトごとに色をカスタマイズできるオープンソースイラスト。",
+      "notes_ja": ""
     },
     {
       "name": "Storyset by Freepik",
@@ -30,7 +32,9 @@
       "notes": "Always credit Storyset when using the free illustrations; a Flaticon Premium license removes that requirement.",
       "notes_zh": "使用免费插画时必须署名 Storyset；持有 Flaticon Premium 可免署名。",
       "description_zh_tw": "可編輯、可動畫插畫，支援在瀏覽器中重新設計。",
-      "notes_zh_tw": "使用免費插畫務必標示 Storyset；Flaticon Premium 授權可免除。"
+      "notes_zh_tw": "使用免費插畫務必標示 Storyset；Flaticon Premium 授權可免除。",
+      "description_ja": "ブラウザで再スタイリング可能な編集・アニメーション対応イラスト。",
+      "notes_ja": "無料イラスト使用時は必ずStorysetをクレジット。Flaticon Premiumライセンスなら不要。"
     },
     {
       "name": "Humaaans",
@@ -42,7 +46,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Pablo Stanley 的混搭插畫庫，涵蓋人物與場景。"
+      "description_zh_tw": "Pablo Stanley 的混搭插畫庫，涵蓋人物與場景。",
+      "description_ja": "Pablo Stanleyによる人物イラストのミックス＆マッチライブラリ。",
+      "notes_ja": ""
     },
     {
       "name": "Open Peeps",
@@ -56,7 +62,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://www.openpeeps.com/",
-      "description_zh_tw": "手繪人物插畫，可組合為完整場景。"
+      "description_zh_tw": "手繪人物插畫，可組合為完整場景。",
+      "description_ja": "手描き人物イラストをシーンに組み立てる。",
+      "notes_ja": ""
     },
     {
       "name": "Open Doodles",
@@ -68,7 +76,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Pablo Stanley 的免費隨性塗鴉插畫。"
+      "description_zh_tw": "Pablo Stanley 的免費隨性塗鴉插畫。",
+      "description_ja": "Pablo Stanleyによる無料スケッチ風ドゥードーイラスト。",
+      "notes_ja": ""
     },
     {
       "name": "DrawKit",
@@ -80,7 +90,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費與付費插畫包，適用於產品與行銷。"
+      "description_zh_tw": "免費與付費插畫包，適用於產品與行銷。",
+      "description_ja": "製品・マーケティング向けの無料・有料イラストパック",
+      "notes_ja": ""
     },
     {
       "name": "ManyPixels Illustration Gallery",
@@ -95,7 +107,9 @@
       "notes": "Cannot be resold or redistributed as stock.",
       "notes_zh": "不得转售或作为图库分发。",
       "description_zh_tw": "2,000+ 免版稅插畫，支援色彩自訂。",
-      "notes_zh_tw": "不可轉售或重新分發為庫存素材；商用請留意授權限制。"
+      "notes_zh_tw": "不可轉售或重新分發為庫存素材；商用請留意授權限制。",
+      "description_ja": "2,000 件以上のロイヤリティフリーイラスト。色のカスタマイズが可能。",
+      "notes_ja": "ストック素材として再販売・再配布は不可。"
     },
     {
       "name": "IRA Design",
@@ -107,7 +121,9 @@
       "attribution": "varies",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "自製漸層角色與背景插畫。"
+      "description_zh_tw": "自製漸層角色與背景插畫。",
+      "description_ja": "独自にグラデーションキャラクターと背景イラストを構築",
+      "notes_ja": ""
     },
     {
       "name": "Absurd Design",
@@ -122,7 +138,9 @@
       "notes": "Check the current license terms for attribution rules.",
       "notes_zh": "署名要求以当前许可条款为准。",
       "description_zh_tw": "超現實手繪插畫包，適合落地頁。",
-      "notes_zh_tw": "請查閱當前授權條款以確認署名規則。"
+      "notes_zh_tw": "請查閱當前授權條款以確認署名規則。",
+      "description_ja": "ランディングページ用のシュールな手描きイラストパック",
+      "notes_ja": "クレジット表記の要否は、現在のライセンス条項を確認してください。"
     },
     {
       "name": "Blush",
@@ -137,7 +155,9 @@
       "notes": "No credit needed. Not allowed: reselling or redistributing the art, or using it as the basis for merchandise.",
       "notes_zh": "无需署名。但不得转售或再分发插画本身，也不得以其为基础制作周边商品（如直接印在 T 恤上售卖）。",
       "description_zh_tw": "藝術家創作插畫市集，含免費合集。",
-      "notes_zh_tw": "無需署名；禁止轉售、重新分發或作為商品設計基礎。"
+      "notes_zh_tw": "無需署名；禁止轉售、重新分發或作為商品設計基礎。",
+      "description_ja": "アーティストによるイラストのコレクションが揃うマーケットプレイス。",
+      "notes_ja": "クレジット不要。ただし、再販売・再配布、および商品素材としての使用は不可。"
     },
     {
       "name": "SVG Repo",
@@ -149,7 +169,9 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
-      "description_zh_tw": "500,000+ 開源授權向量與圖示，支援授權篩選。"
+      "description_zh_tw": "500,000+ 開源授權向量與圖示，支援授權篩選。",
+      "description_ja": "50 万点以上のオープンライセンスベクター・アイコン、ライセンスフィルター搭載",
+      "notes_ja": ""
     },
     {
       "name": "Iconify",
@@ -161,7 +183,9 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
-      "description_zh_tw": "一站式搜尋 200,000+ 圖示，涵蓋 100+ 開源套件。"
+      "description_zh_tw": "一站式搜尋 200,000+ 圖示，涵蓋 100+ 開源套件。",
+      "description_ja": "100 以上のオープンソースセットから 20 万点以上のアイコンを一元検索",
+      "notes_ja": ""
     },
     {
       "name": "Feather Icons",
@@ -173,7 +197,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "極簡、一致的開源圖示套件。"
+      "description_zh_tw": "極簡、一致的開源圖示套件。",
+      "description_ja": "ミニマルで統一感のあるオープンソースアイコンセット",
+      "notes_ja": ""
     },
     {
       "name": "Tabler Icons",
@@ -187,7 +213,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/tabler/tabler-icons/HEAD/LICENSE",
-      "description_zh_tw": "5,900+ 免費 MIT 授權 SVG 圖示，適用於網頁與印刷。"
+      "description_zh_tw": "5,900+ 免費 MIT 授權 SVG 圖示，適用於網頁與印刷。",
+      "description_ja": "5,900 点以上の MIT ライセンス SVG アイコン、Web・印刷向け",
+      "notes_ja": ""
     },
     {
       "name": "Lucide",
@@ -201,7 +229,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/lucide-icons/lucide/HEAD/LICENSE",
-      "description_zh_tw": "Feather 圖示的社群維護分支，持續開發。"
+      "description_zh_tw": "Feather 圖示的社群維護分支，持續開發。",
+      "description_ja": "Feather のコミュニティメンテナンスフォーク、活発な開発中",
+      "notes_ja": ""
     },
     {
       "name": "Bootstrap Icons",
@@ -213,7 +243,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "免費 SVG 圖示庫，可與任何框架搭配使用。"
+      "description_zh_tw": "免費 SVG 圖示庫，可與任何框架搭配使用。",
+      "description_ja": "無料 SVG アイコンライブラリ、あらゆるフレームワークで利用可能",
+      "notes_ja": ""
     },
     {
       "name": "bioicons",
@@ -228,7 +260,9 @@
       "notes": "Mixed CC0 / CC BY / CC BY-SA / MIT — the BY and BY-SA subsets need credit; each icon's license is listed on site.",
       "notes_zh": "混合 CC0 / CC BY / CC BY-SA / MIT——其中 BY 与 BY-SA 子集需要署名；站内会标注每个图标的许可。",
       "description_zh_tw": "科學與生物插畫的免費開源圖示圖庫。",
-      "notes_zh_tw": "混合 CC0/CC BY/CC BY-SA/MIT；CC BY 與 CC BY-SA 需署名，每張圖示授權列於網站。"
+      "notes_zh_tw": "混合 CC0/CC BY/CC BY-SA/MIT；CC BY 與 CC BY-SA 需署名，每張圖示授權列於網站。",
+      "description_ja": "科学・生物学イラスト向けフリーオープンライセンスアイコンギャラリー",
+      "notes_ja": "CC0/CC BY/CC BY-SA/MIT混在。BY・BY-SAはクレジット必須。各アイコンのライセンスはサイト内記載。"
     },
     {
       "name": "Flaticon",
@@ -243,7 +277,9 @@
       "notes": "Free downloads need attribution; Premium removes it and lifts the free-user cap on edited icons per collection.",
       "notes_zh": "免费下载需署名；Premium 可免署名，并解除免费用户每个合集的可编辑图标上限。",
       "description_zh_tw": "圖示目錄，免費方案需署名。",
-      "notes_zh_tw": "免費下載需署名；Premium 移除署名要求並解除免費用戶每合集編輯圖示數量上限。"
+      "notes_zh_tw": "免費下載需署名；Premium 移除署名要求並解除免費用戶每合集編輯圖示數量上限。",
+      "description_ja": "無料プランはクレジット表記が必須のアイコンカタログ。",
+      "notes_ja": "無料ダウンロードはクレジット表記が必要。プレミアムプランは表記不要になり、編集済みアイコンのコレクションあたりの上限が解除される。"
     },
     {
       "name": "The Noun Project",
@@ -258,7 +294,9 @@
       "notes": "Free-account downloads require attribution; attribution-free downloads are a Noun Pro benefit.",
       "notes_zh": "免费账号下载需署名；免署名下载属 Noun Pro 付费权益。",
       "description_zh_tw": "涵蓋各種概念的圖示；免費下載需署名。",
-      "notes_zh_tw": "免費帳號下載需署名；免署名下載為 Noun Pro 會員權益。"
+      "notes_zh_tw": "免費帳號下載需署名；免署名下載為 Noun Pro 會員權益。",
+      "description_ja": "アイデアに合わせたアイコン。無料ダウンロードはクレジット表記必須。",
+      "notes_ja": "無料アカウント利用時はクレジット表記必須。クレジット表記不要のダウンロードはNoun Proの会員特典。"
     },
     {
       "name": "Icons8",
@@ -273,7 +311,9 @@
       "notes": "Free tier needs a visible link to icons8.com wherever the asset appears — footer, app About/Settings, game credits or the listing.",
       "notes_zh": "免费档需在使用处放置可见的 icons8.com 链接——页脚、App 的关于/设置、游戏 Credits 或商品详情页均可。",
       "description_zh_tw": "一致的圖示、插畫與音樂系列；免費方案需連結。",
-      "notes_zh_tw": "免費方案需在資產出現處（頁尾、應用程式關於/設定、遊戲版權或列表）顯示 icons8.com 連結。"
+      "notes_zh_tw": "免費方案需在資產出現處（頁尾、應用程式關於/設定、遊戲版權或列表）顯示 icons8.com 連結。",
+      "description_ja": "一貫したアイコン・イラスト・音楽ファミリー。無料プランではアセット出現箇所にアイコン8.comへのリンク表示が必要。",
+      "notes_ja": "無料プランでは、アセットが現れるすべての場所（フッター、アプリの「About/Settings」、ゲームクレジット、リストページなど）にicons8.comへの目立つリンクを配置する必要がある。"
     },
     {
       "name": "Heroicons",
@@ -287,7 +327,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/LICENSE",
-      "description_zh_tw": "由 Tailwind CSS 團隊精心製作的精美手繪風格 SVG 圖示。"
+      "description_zh_tw": "由 Tailwind CSS 團隊精心製作的精美手繪風格 SVG 圖示。",
+      "description_ja": "Tailwind CSS の制作者が手作業で制作した美しい SVG アイコン。",
+      "notes_ja": ""
     },
     {
       "name": "Phosphor Icons",
@@ -301,7 +343,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/phosphor-icons/phosphor-icons/HEAD/LICENSE",
-      "description_zh_tw": "靈活開放原始碼圖示家族，提供六種字重選擇。"
+      "description_zh_tw": "靈活開放原始碼圖示家族，提供六種字重選擇。",
+      "description_ja": "6 つのウェイトを持つ柔軟なオープンソースアイコンファミリー。",
+      "notes_ja": ""
     },
     {
       "name": "Iconoir",
@@ -313,7 +357,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "超過 1,600 個開放原始碼圖示。"
+      "description_zh_tw": "超過 1,600 個開放原始碼圖示。",
+      "description_ja": "1,600 以上のオープンソースアイコン。",
+      "notes_ja": ""
     },
     {
       "name": "Remix Icon",
@@ -325,7 +371,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "中性風格的開放原始碼系統圖示。"
+      "description_zh_tw": "中性風格的開放原始碼系統圖示。",
+      "description_ja": "ニュートラルなスタイルのオープンソースシステムシンボルアイコン。",
+      "notes_ja": ""
     },
     {
       "name": "Material Symbols",
@@ -338,7 +386,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "linkcheck_js": true,
-      "description_zh_tw": "Google 的可變圖示家族，Material Icons 的繼任者。"
+      "description_zh_tw": "Google 的可變圖示家族，Material Icons 的繼任者。",
+      "description_ja": "Material Icons の後継となる Google の可変アイコンファミリー。",
+      "notes_ja": ""
     },
     {
       "name": "Magnific (formerly Freepik)",
@@ -353,7 +403,9 @@
       "notes": "Renamed from Freepik (2026). Free tier needs a visible 'Designed by Freepik' credit link, 10 stock downloads/day; the pricing page also calls the free plan personal-use-only.",
       "notes_zh": "2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。",
       "description_zh_tw": "免費向量、PSD 與照片目錄；免費方案需署名。",
-      "notes_zh_tw": "2026 年更名為 Freepik。免費方案需顯示「Designed by Freepik」連結，每日下載 10 張；官方定價頁亦稱免費方案限個人使用。"
+      "notes_zh_tw": "2026 年更名為 Freepik。免費方案需顯示「Designed by Freepik」連結，每日下載 10 張；官方定價頁亦稱免費方案限個人使用。",
+      "description_ja": "無料ベクター、PSD、写真のカタログ。無料プランはクレジット表記必須。",
+      "notes_ja": "2026 年に Freepik に改称。無料プランは「Designed by Freepik」のクレジットリンク必須、1 日 10 枚のダウンロード制限。価格ページも「個人利用のみ」と明記。"
     },
     {
       "name": "Vecteezy",
@@ -365,7 +417,9 @@
       "attribution": "required",
       "monetization": "conditional",
       "signup": "required",
-      "description_zh_tw": "免費向量與照片，免費方案需署名。"
+      "description_zh_tw": "免費向量與照片，免費方案需署名。",
+      "description_ja": "無料ベクターと写真。無料プランはクレジット表記必須。",
+      "notes_ja": ""
     },
     {
       "name": "3dicons",
@@ -377,7 +431,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "超過 5,000 個渲染完成的開放原始碼 3D 圖示庫。"
+      "description_zh_tw": "超過 5,000 個渲染完成的開放原始碼 3D 圖示庫。",
+      "description_ja": "5,000 以上のレンダリング済みアイコンを含むオープンソース 3D アイコンライブラリ。",
+      "notes_ja": ""
     },
     {
       "name": "Openclipart",
@@ -389,7 +445,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "長期運作的社群剪貼圖庫，全部為 CC0。"
+      "description_zh_tw": "長期運作的社群剪貼圖庫，全部為 CC0。",
+      "description_ja": "長年運営されるコミュニティクリップアートライブラリ。すべて CC0。",
+      "notes_ja": ""
     },
     {
       "name": "Simple Icons",
@@ -401,7 +459,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "知名品牌與服務的 SVG 圖示，以 24px 網格統一呈現為開放資料集。"
+      "description_zh_tw": "知名品牌與服務的 SVG 圖示，以 24px 網格統一呈現為開放資料集。",
+      "description_ja": "著名なブランドとサービスの SVG アイコン。24px グリッドで統一されたオープンデータセット。",
+      "notes_ja": ""
     },
     {
       "name": "Octicons",
@@ -413,7 +473,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "GitHub 自家介面圖示，以 SVG 形式發布於 Primer 設計系統中。"
+      "description_zh_tw": "GitHub 自家介面圖示，以 SVG 形式發布於 Primer 設計系統中。",
+      "description_ja": "GitHub 独自インターフェースの SVG アイコン。Primer デザインシステム内公開。",
+      "notes_ja": ""
     },
     {
       "name": "Devicon",
@@ -425,7 +487,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "程式語言、框架與開發工具的圖示，提供純圖示與文字標識兩種變體。"
+      "description_zh_tw": "程式語言、框架與開發工具的圖示，提供純圖示與文字標識兩種變體。",
+      "description_ja": "プログラミング言語、フレームワーク、開発者ツール用のアイコン。プレーンとワードマークの両バリエーション。",
+      "notes_ja": ""
     },
     {
       "name": "Boxicons",
@@ -440,7 +504,9 @@
       "notes": "The icons are CC BY 4.0 but the author waives credit: \"Attribution is not required but is appreciated.\" Font files are OFL 1.1, code MIT.",
       "notes_zh": "图标为 CC BY 4.0，但作者明确免署名：「Attribution is not required but is appreciated」。字体文件为 OFL 1.1，代码 MIT。",
       "description_zh_tw": "開放原始碼網頁圖示集，含常規、實心與 Logo 風格，提供 SVG 與圖示字體。",
-      "notes_zh_tw": "圖示為 CC BY 4.0，但作者表示「署名非必需但受歡迎」。字體檔案為 OFL 1.1，程式碼為 MIT。"
+      "notes_zh_tw": "圖示為 CC BY 4.0，但作者表示「署名非必需但受歡迎」。字體檔案為 OFL 1.1，程式碼為 MIT。",
+      "description_ja": "オープンソースウェブアイコンセット。通常、ソリッド、ロゴの 3 スタイル。SVG とアイコンフォントで提供。",
+      "notes_ja": "アイコンは CC BY 4.0 だが著者はクレジットを免除：「クレジットは必須ではないが歓迎される」。フォントは OFL 1.1、コードは MIT。"
     },
     {
       "name": "Material Design Icons (Pictogrammers)",
@@ -454,7 +520,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/Templarian/MaterialDesign/HEAD/LICENSE",
-      "description_zh_tw": "社群維護的 Google Material Icons 延伸版本，以 SVG 與圖示字體分發。"
+      "description_zh_tw": "社群維護的 Google Material Icons 延伸版本，以 SVG 與圖示字體分發。",
+      "description_ja": "Google Material Icons のコミュニティ維持拡張版。SVG とアイコンフォントで配布。",
+      "notes_ja": ""
     },
     {
       "name": "Font Awesome Free",
@@ -469,7 +537,9 @@
       "notes": "Free-tier icons are CC BY 4.0, so credit Font Awesome with a link; the code and fonts are MIT/OFL.",
       "notes_zh": "免费档图标为 CC BY 4.0，需以链接形式署名 Font Awesome；代码与字体为 MIT/OFL。",
       "description_zh_tw": "長期運作的圖示集；免費方案提供實心、常規與品牌風格的 SVG 與網頁字體。",
-      "notes_zh_tw": "免費方案圖示為 CC BY 4.0，需署名並連結 Font Awesome；程式碼與字體為 MIT/OFL。"
+      "notes_zh_tw": "免費方案圖示為 CC BY 4.0，需署名並連結 Font Awesome；程式碼與字體為 MIT/OFL。",
+      "description_ja": "長年運営されるアイコンセット。無料プランはソリッド、通常、ブランドの 3 スタイルを SVG とウェブフォントで提供。",
+      "notes_ja": "無料アイコンは CC BY 4.0。Font Awesome のクレジットとリンク必須。コードとフォントは MIT/OFL。"
     },
     {
       "name": "Lucide Animated",
@@ -481,7 +551,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Lucide 圖示集的動畫變體，以 React 組件與 CSS 形式直接嵌入。"
+      "description_zh_tw": "Lucide 圖示集的動畫變體，以 React 組件與 CSS 形式直接嵌入。",
+      "description_ja": "Lucide アイコンのアニメーション版。React コンポーネントとCSSとしてドロップイン可能。",
+      "notes_ja": ""
     },
     {
       "name": "SVGL",
@@ -493,7 +565,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "社群維護的品牌與科技圖示庫，提供乾淨、可複製貼上的 SVG。"
+      "description_zh_tw": "社群維護的品牌與科技圖示庫，提供乾淨、可複製貼上的 SVG。",
+      "description_ja": "コミュニティが維持するブランド・テクノロジーロゴのライブラリ。クリーンなSVGでコピー＆ペースト可能。",
+      "notes_ja": ""
     },
     {
       "name": "Use Animations",
@@ -508,7 +582,9 @@
       "notes": "Free files are CC BY unless stated otherwise; commercial use in web and mobile apps is explicitly permitted.",
       "notes_zh": "免费文件除另行说明外均为 CC BY；明确允许在网页与移动应用中商用。",
       "description_zh_tw": "免費的網頁與行動裝置動畫圖示，提供 Lottie JSON 與 React 組件。",
-      "notes_zh_tw": "檔案為 CC BY（除非另有說明）；網頁與行動應用程式商用明確允許。"
+      "notes_zh_tw": "檔案為 CC BY（除非另有說明）；網頁與行動應用程式商用明確允許。",
+      "description_ja": "Web・モバイル向けの無料アニメーションアイコン。Lottie JSON と React コンポーネントで提供。",
+      "notes_ja": "基本は CC BY。商用利用（Web・モバイルアプリ）は明示的に許可。"
     },
     {
       "name": "typicons.font",
@@ -523,7 +599,9 @@
       "notes": "Split licence: font files are SIL OFL 1.1 while the artwork is CC BY-SA, so credit is required.",
       "notes_zh": "双重许可：字体文件为 SIL OFL 1.1，图形为 CC BY-SA，因此需要署名。",
       "description_zh_tw": "開源介面圖示集，以網頁字體與 SVG 分發，採用混合授權。",
-      "notes_zh_tw": "字體檔案為 SIL OFL 1.1，圖形為 CC BY-SA，因此需署名。"
+      "notes_zh_tw": "字體檔案為 SIL OFL 1.1，圖形為 CC BY-SA，因此需署名。",
+      "description_ja": "オープンソースのインターフェースアイコンセット。WebフォントとSVGで、分割ライセンス配布。",
+      "notes_ja": "フォントは SIL OFL 1.1、アートワークは CC BY-SA。クレジット表記必須。"
     },
     {
       "name": "illlustrations",
@@ -535,7 +613,9 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "開源插畫集，描繪日常人類情境，提供 PNG 與 Figma 格式。"
+      "description_zh_tw": "開源插畫集，描繪日常人類情境，提供 PNG 與 Figma 格式。",
+      "description_ja": "日常の人間関係を描いたオープンソースイラストセット。PNG と Figma 形式で提供。",
+      "notes_ja": ""
     },
     {
       "name": "OpenMoji",
@@ -550,7 +630,9 @@
       "notes": "Attribution required; derivative emoji collections must keep the same CC BY-SA terms.",
       "notes_zh": "必须署名；改编后的 emoji 集合需以相同 CC BY-SA 条款共享。",
       "description_zh_tw": "開源表情符號集，超過 4,000 個圖示，提供 SVG 與 PNG；CC BY-SA 4.0。",
-      "notes_zh_tw": "需署名；衍生表情符號集必須保留相同 CC BY-SA 條款。"
+      "notes_zh_tw": "需署名；衍生表情符號集必須保留相同 CC BY-SA 條款。",
+      "description_ja": "4,000 以上のオープンソース絵文字セット。SVG と PNG、CC BY-SA 4.0。",
+      "notes_ja": "クレジット表記必須。派生絵文字コレクションも同条件を維持する必要がある。"
     },
     {
       "name": "Game-icons.net",
@@ -565,7 +647,9 @@
       "notes": "Attribution (link to game-icons.net) is required; icons are free for commercial projects.",
       "notes_zh": "必须署名（链接 game-icons.net）；可免费用于商业项目。",
       "description_zh_tw": "超過 4,000 個免費遊戲圖示，提供 SVG/PNG；CC BY 3.0；需署名。",
-      "notes_zh_tw": "需連結至 game-icons.net 進行署名；商用專案免費使用。"
+      "notes_zh_tw": "需連結至 game-icons.net 進行署名；商用專案免費使用。",
+      "description_ja": "4,000 以上の無料ゲームアイコン。SVG/PNG、CC BY 3.0、クレジット表記必須。",
+      "notes_ja": "game-icons.netへのリンクによるクレジット必須。商用プロジェクトでも無料。"
     },
     {
       "name": "Noto Emoji",
@@ -580,7 +664,9 @@
       "notes": "GitHub LICENSE verified as OFL-1.1: free to use and embed including commercially; the font itself may not be sold standalone.",
       "notes_zh": "GitHub LICENSE 核实为 OFL-1.1：可免费用与嵌入（含商业）；字体本身不得单独售卖。",
       "description_zh_tw": "Google 開源表情符號集（Noto Emoji 字體與 PNG/SVG 圖形），採用 SIL OFL。",
-      "notes_zh_tw": "GitHub LICENSE 驗證為 OFL-1.1：免費使用與嵌入（含商用）；字體本身不得單獨販售。"
+      "notes_zh_tw": "GitHub LICENSE 驗證為 OFL-1.1：免費使用與嵌入（含商用）；字體本身不得單獨販售。",
+      "description_ja": "Google のオープンソース絵文字セット（Noto Emoji フォントと PNG/SVG）。SIL OFL。",
+      "notes_ja": "商用利用・埋め込み可。フォント単体での販売は不可。GitHub LICENSE 確認済み。"
     },
     {
       "name": "Twemoji",
@@ -595,7 +681,9 @@
       "notes": "Community-maintained fork of Twitter's Twemoji. Artwork requires attribution; the code is MIT.",
       "notes_zh": "Twitter Twemoji 的社区维护分支；图形需署名，代码为 MIT。",
       "description_zh_tw": "開源表情符號圖形（SVG/PNG）與程式庫；圖形 CC BY 4.0，程式碼 MIT。",
-      "notes_zh_tw": "社群維護的 Twitter Twemoji 分支；圖形需署名；程式碼為 MIT。"
+      "notes_zh_tw": "社群維護的 Twitter Twemoji 分支；圖形需署名；程式碼為 MIT。",
+      "description_ja": "オープンソース絵文字アートワークとライブラリ。CC BY 4.0（グラフィック）、MIT（コード）。",
+      "notes_ja": "Twitter の Twemoji のコミュニティフォーク。アートワークはクレジット必須、コードは MIT。"
     },
     {
       "name": "Eva Icons",
@@ -609,7 +697,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/akveo/eva-icons/HEAD/LICENSE.txt",
-      "description_zh_tw": "開源圖示集，提供輪廓與填充樣式，含 SVG、字體與框架構建。"
+      "description_zh_tw": "開源圖示集，提供輪廓與填充樣式，含 SVG、字體與框架構建。",
+      "description_ja": "輪郭・塗りつぶしスタイルのオープンソースアイコンセット。SVG、フォント、フレームワークビルド対応。",
+      "notes_ja": ""
     },
     {
       "name": "Ionicons",
@@ -623,7 +713,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/ionic-team/ionicons/HEAD/LICENSE",
-      "description_zh_tw": "圖示集提供 iOS 與 Material 風格，以 SVG、網頁字體與框架組件形式提供。"
+      "description_zh_tw": "圖示集提供 iOS 與 Material 風格，以 SVG、網頁字體與框架組件形式提供。",
+      "description_ja": "iOS と Material スタイルのアイコンセット。SVG、Webフォント、フレームワークコンポーネント対応。",
+      "notes_ja": ""
     },
     {
       "name": "Radix Icons",
@@ -637,7 +729,9 @@
       "signup": "not-required",
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/radix-ui/icons/HEAD/LICENSE",
-      "description_zh_tw": "15x15 圖示集，基於一致網格繪製，提供 React 組件與 SVG。"
+      "description_zh_tw": "15x15 圖示集，基於一致網格繪製，提供 React 組件與 SVG。",
+      "description_ja": "一貫したグリッドで描かれた 15x15 アイコンセット。React コンポーネントと SVG で提供。",
+      "notes_ja": ""
     },
     {
       "name": "System UIcons",
@@ -654,7 +748,9 @@
       "license_checked": "2026-10-18",
       "license_source": "https://systemuicons.com/",
       "description_zh_tw": "系統與產品圖示集，以 SVG 與網頁字體分發。",
-      "notes_zh_tw": "網站自訂條款而非明確授權名稱：「按您想的方式使用，無需署名」。"
+      "notes_zh_tw": "網站自訂條款而非明確授權名稱：「按您想的方式使用，無需署名」。",
+      "description_ja": "システム・製品向けのアイコンセット。SVG と Webフォントとして配布。",
+      "notes_ja": "ライセンス名は明記せず、サイト独自の条件：「自由に使用、クレジット不要」とのこと。"
     },
     {
       "name": "UXWing",
@@ -671,7 +767,9 @@
       "license_checked": "2026-10-18",
       "license_source": "https://uxwing.com/license/",
       "description_zh_tw": "圖示庫提供多種風格的 SVG 與 PNG 下載，並附帶 SVG 編輯器。",
-      "notes_zh_tw": "禁止轉售圖示；品牌標誌與圖示名稱遵循授權條款獨立章節。"
+      "notes_zh_tw": "禁止轉售圖示；品牌標誌與圖示名稱遵循授權條款獨立章節。",
+      "description_ja": "SVG と PNG ダウンロード（複数スタイル）に加え、SVG エディタも備えたアイコンライブラリ。",
+      "notes_ja": "アイコンの再販売は不可。ブランドロゴ・アイコン名はライセンスの別セクションで規定。"
     },
     {
       "name": "Oreo Doodle Icons",
@@ -689,7 +787,9 @@
       "license_checked": "2026-10-25",
       "license_source": "https://raw.githubusercontent.com/oreo-design/doodle-icons/main/LICENSE",
       "description_zh_tw": "手繪 SVG 圖示，可自動繪製並搖曳，提供純 SVG 檔案或 React 組件。",
-      "notes_zh_tw": "免費圖示在 GitHub 與 npm 上為 MIT（@oreo-design/doodle-icons）；付費 Pro 集不屬於此條目。"
+      "notes_zh_tw": "免費圖示在 GitHub 與 npm 上為 MIT（@oreo-design/doodle-icons）；付費 Pro 集不屬於此條目。",
+      "description_ja": "手描き SVG アイコン。自己描画・振動アニメーションあり。純粋 SVG または React コンポーネント。",
+      "notes_ja": "GitHub・npm（@oreo-design/doodle-icons）は MIT。別途有料の Pro セットは含まれない。"
     }
   ]
 }

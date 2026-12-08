@@ -16,7 +16,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "linkcheck_js": true,
-      "description_zh_tw": "超過 1,700 個字體家族，幾乎全部採用開放授權。"
+      "description_zh_tw": "超過 1,700 個字體家族，幾乎全部採用開放授權。",
+      "description_ja": "1,700以上のフォントファミリー。ほぼすべてがオープンライセンス。"
     },
     {
       "name": "Fontshare",
@@ -29,7 +30,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "linkcheck_js": true,
-      "description_zh_tw": "來自印度字體工廠的專業品質免費字體。"
+      "description_zh_tw": "來自印度字體工廠的專業品質免費字體。",
+      "description_ja": "インドのタイポグラフィファウンドリから提供されるプロフェッショナル品質の無料フォント。"
     },
     {
       "name": "Bunny Fonts",
@@ -41,7 +43,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "隱私友善、全 OFL 授權的 Google Fonts 替換方案。"
+      "description_zh_tw": "隱私友善、全 OFL 授權的 Google Fonts 替換方案。",
+      "description_ja": "プライバシー重視。全OFLライセンス。Google Fontsのドロップイン代替品。"
     },
     {
       "name": "Font Squirrel",
@@ -53,7 +56,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "人工篩選字體，100% 免費用於商業用途。"
+      "description_zh_tw": "人工篩選字體，100% 免費用於商業用途。",
+      "description_ja": "手作業で厳選されたフォント。商用利用も100%無料。"
     },
     {
       "name": "The League of Moveable Type",
@@ -65,7 +69,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "原始開源字體工廠，奠定現代自由字體生態基礎。"
+      "description_zh_tw": "原始開源字體工廠，奠定現代自由字體生態基礎。",
+      "description_ja": "元祖オープンソースタイポグラフィファウンドリ。"
     },
     {
       "name": "Velvetyne",
@@ -77,7 +82,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "實驗性與獨特風格的免費開源字體集合。"
+      "description_zh_tw": "實驗性與獨特風格的免費開源字體集合。",
+      "description_ja": "実験的かつユニークな無料オープンソースタイポグラフィ。"
     },
     {
       "name": "Font Library",
@@ -89,7 +95,8 @@
       "attribution": "varies",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "社群維護的自由字體目錄，持續更新。"
+      "description_zh_tw": "社群維護的自由字體目錄，持續更新。",
+      "description_ja": "リベアタイポグラフィのコミュニティカタログ。"
     },
     {
       "name": "DaFont",
@@ -104,7 +111,9 @@
       "notes": "Always check the per-font license file before commercial use.",
       "notes_zh": "商用前务必逐字核对许可文件。",
       "description_zh_tw": "使用者投稿字體目錄，許多僅供展示或個人使用。",
-      "notes_zh_tw": "商用前務必檢查每個字體的授權檔案，避免侵權風險。"
+      "notes_zh_tw": "商用前務必檢查每個字體的授權檔案，避免侵權風險。",
+      "description_ja": "ユーザー投稿フォントのカタログ。一部はデモ用または個人利用のみ。",
+      "notes_ja": "商用利用前に、各フォントのライセンスファイルを必ず確認してください。"
     },
     {
       "name": "1001 Fonts",
@@ -116,7 +125,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
-      "description_zh_tw": "超過 10,000 個字體，支援按授權條件篩選。"
+      "description_zh_tw": "超過 10,000 個字體，支援按授權條件篩選。",
+      "description_ja": "10,000以上のフォント。ライセンスでフィルタリング可能。"
     },
     {
       "name": "free-font (CJK)",
@@ -131,7 +141,9 @@
       "notes": "Chinese-language list; mostly OFL, but a few fonts are personal-use-only, CC BY-NC or need authorization — check each font's license tag.",
       "notes_zh": "绝大多数为 OFL 等开源许可，但少数字体标记为「个人免费」「个人非商业」「CC BY-NC」或「需要授权」——商用前请逐个核对许可标签。",
       "description_zh_tw": "中文整理的可商用免費字體清單。",
-      "notes_zh_tw": "多為 OFL，少數僅限個人使用、CC BY-NC 或需授權，請依標籤確認。"
+      "notes_zh_tw": "多為 OFL，少數僅限個人使用、CC BY-NC 或需授權，請依標籤確認。",
+      "description_ja": "中国語の商用利用無料フォントリスト。",
+      "notes_ja": "主にOFLだが、個人利用のみ、CC BY-NC、または許可が必要なものもある。各フォントのライセンスタグを確認。"
     },
     {
       "name": "Use & Modify",
@@ -143,7 +155,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "瑞士設計師整理的免費字體目錄，提供篩選功能。"
+      "description_zh_tw": "瑞士設計師整理的免費字體目錄，提供篩選功能。",
+      "description_ja": "スイスデザイナーによる無料フォントカタログ。フィルタ機能付き。"
     },
     {
       "name": "Open Foundry",
@@ -158,7 +171,9 @@
       "notes": "Site FAQ: commercial use depends on each font's own licence and some have restrictions — read it before client work.",
       "notes_zh": "官网 FAQ：能否商用取决于每个字体自身的许可，部分许可存在限制——用于客户项目前请先阅读该字体许可。",
       "description_zh_tw": "開放授權字體展示平台，提供精選專案範例。",
-      "notes_zh_tw": "常見問題：商用取決於各字體個別授權，部分有限制，客戶專案前務必閱讀。"
+      "notes_zh_tw": "常見問題：商用取決於各字體個別授權，部分有限制，客戶專案前務必閱讀。",
+      "description_ja": "オープンライセンスのフォントを展示するプラットフォーム。",
+      "notes_ja": "FAQ：商用利用は各フォントのライセンスによる。クライアント作業前に必ず確認。"
     },
     {
       "name": "Source Han Sans (思源黑体)",
@@ -170,7 +185,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Adobe 與 Google 開源 CJK 無襯線字族，每語言區七種字重。"
+      "description_zh_tw": "Adobe 與 Google 開源 CJK 無襯線字族，每語言區七種字重。",
+      "description_ja": "AdobeとGoogleのオープンソースCJKサンセリフ。言語地域ごとに7つのウェイト。"
     },
     {
       "name": "Source Han Serif (思源宋体)",
@@ -182,7 +198,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Source Han Sans 襯線版，專為 CJK 正文、編輯與印刷設計。"
+      "description_zh_tw": "Source Han Sans 襯線版，專為 CJK 正文、編輯與印刷設計。",
+      "description_ja": "CJK本文・編集・印刷向け、Source Han Sansのセリフ版。"
     },
     {
       "name": "Sarasa Gothic (更纱黑体)",
@@ -194,7 +211,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Source Han Sans 與 Iosevka 合併，讓 CJK 文字在程式碼與終端機中對齊。"
+      "description_zh_tw": "Source Han Sans 與 Iosevka 合併，讓 CJK 文字在程式碼與終端機中對齊。",
+      "description_ja": "Source Han SansとIosevkaを統合。コードやターミナルでCJKテキストを等幅揃え。"
     },
     {
       "name": "Smiley Sans (得意黑)",
@@ -206,7 +224,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "Atelier Anchor 開源縮放中文字體，適合標題與海報。"
+      "description_zh_tw": "Atelier Anchor 開源縮放中文字體，適合標題與海報。",
+      "description_ja": "atelier Anchorによるオープンソース凝縮中国語表示フォント。見出し・ポスター向け。"
     },
     {
       "name": "LXGW WenKai (霞鹜文楷)",
@@ -218,7 +237,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "源自 Klee One 的開源楷書字族，適合閱讀、字幕與引用。"
+      "description_zh_tw": "源自 Klee One 的開源楷書字族，適合閱讀、字幕與引用。",
+      "description_ja": "Klee Oneを基にしたオープンソース中国楷体系。読み物・字幕・引用に適す。"
     },
     {
       "name": "Alibaba PuHuiTi (阿里巴巴普惠体)",
@@ -233,7 +253,9 @@
       "notes": "The vendor says individuals and businesses can use it commercially; the full licence page was unreachable, so check before redistributing.",
       "notes_zh": "官网称个人和商家都可商用；完整协议页面无法访问，再分发前请确认。",
       "description_zh_tw": "阿里巴巴中文字體，商用授權開放給個人與企業。",
-      "notes_zh_tw": "廠商稱個人與企業可商用；完整授權頁曾無法存取，分發前請確認。"
+      "notes_zh_tw": "廠商稱個人與企業可商用；完整授權頁曾無法存取，分發前請確認。",
+      "description_ja": "アリババの中国語フォントファミリー。個人・企業向けに商用権開放。",
+      "notes_ja": "ベンダーは商用利用を認めるが、ライセンスページはアクセス不可。再配布前に確認。"
     },
     {
       "name": "MiSans",
@@ -248,7 +270,9 @@
       "notes": "Official page states global free commercial use; no attribution required.",
       "notes_zh": "官方页面标注全球免费商用，无需署名。",
       "description_zh_tw": "小米 MiSans 字族，涵蓋中文、拉丁等，免費商用。",
-      "notes_zh_tw": "官方頁稱全球免費商用，無需署名。"
+      "notes_zh_tw": "官方頁稱全球免費商用，無需署名。",
+      "description_ja": "XiaomiのMiSansファミリー。中国語・ラテン文字など対応。商用利用無料。",
+      "notes_ja": "公式ページ：グローバルに商用利用無料。クレジット表記不要。"
     },
     {
       "name": "Fontsource",
@@ -263,7 +287,9 @@
       "notes": "Font licenses follow each family (mostly OFL); the platform itself is MIT, and files are self-hosted.",
       "notes_zh": "字体许可随各家族（多为 OFL）；平台本身为 MIT，文件自托管。",
       "description_zh_tw": "自託管開源字體為 npm 套件或 CDN 檔案，超過 2,000 個字族。",
-      "notes_zh_tw": "字體授權依各字族（多為 OFL）；平台本身為 MIT，檔案需自託管。"
+      "notes_zh_tw": "字體授權依各字族（多為 OFL）；平台本身為 MIT，檔案需自託管。",
+      "description_ja": "npmパッケージやCDNでフォントをセルフホスト。2000以上のファミリー。",
+      "notes_ja": "各ファミリーのライセンス（主にOFL）に従う。プラットフォーム自体はMIT。"
     },
     {
       "name": "Pretendard",
@@ -275,7 +301,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "description_zh_tw": "以 Inter 與 Source Han Sans 為基礎的韓國新無襯線字族，九種字重加變體。"
+      "description_zh_tw": "以 Inter 與 Source Han Sans 為基礎的韓國新無襯線字族，九種字重加變體。",
+      "description_ja": "InterとSource Han Sansを基にした韓国ネオ・グロテスク。9ウェイト＋可変フォント。"
     }
   ]
 }
