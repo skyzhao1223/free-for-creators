@@ -19,7 +19,9 @@
       "notes": "Filter by license; CC-BY sounds need credit in your description.",
       "notes_zh": "按许可证筛选；CC-BY 声音需在简介中署名。",
       "license_checked": "2026-10-18",
-      "license_source": "https://freesound.org/help/faq/"
+      "license_source": "https://freesound.org/help/faq/",
+      "description_ja": "CC0 および CC-BY ライセンスのサウンドを収集した共同データベース。",
+      "notes_ja": "ライセンスでフィルタ可能。CC-BY は説明欄へのクレジット表記必須。"
     },
     {
       "name": "ZapSplat",
@@ -32,7 +34,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Gold membership removes attribution and raises quality limits.",
-      "notes_zh": "Gold 会员可免署名并提高下载质量上限。"
+      "notes_zh": "Gold 会员可免署名并提高下载质量上限。",
+      "description_ja": "10 万点以上の無料効果音。無料枠はクレジット表記で利用可。",
+      "notes_ja": "ゴールド会員はクレジット不要かつ品質制限が緩和される。"
     },
     {
       "name": "Pixabay Sound Effects",
@@ -43,7 +47,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "Pixabay 提供のロイヤリティフリー効果音ライブラリ。"
     },
     {
       "name": "Mixkit Sound Effects",
@@ -54,7 +59,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "Envato Mixkit による動画・ゲーム・配信向け無料効果音。"
     },
     {
       "name": "BBC Sound Effects",
@@ -67,7 +73,9 @@
       "monetization": "not-allowed",
       "signup": "not-required",
       "notes": "NOT free for commercial or monetized content; great for learning and research.",
-      "notes_zh": "不可用于商业或已货币化内容；适合学习与研究。"
+      "notes_zh": "不可用于商业或已货币化内容；适合学习与研究。",
+      "description_ja": "歴史的な BBC アーカイブから 3 万 3000 点以上のサウンド。",
+      "notes_ja": "商用・収益化コンテンツには不可。学習・研究用途に最適。"
     },
     {
       "name": "Sonniss GDC Audio Bundles",
@@ -78,7 +86,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "年間複数ギガバイト規模のプロフェッショナルゲーム用オーディオパックを無料公開。"
     },
     {
       "name": "Orange Free Sounds",
@@ -89,7 +98,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "効果音、ループ、着信音などを含む大規模無料サウンドライブラリ。"
     },
     {
       "name": "SoundBible",
@@ -101,7 +111,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "シンプルで無駄のない無料効果音ダウンロードサイト。"
     },
     {
       "name": "Freesfx.co.uk",
@@ -116,7 +127,9 @@
       "notes": "Free for commercial and broadcast use, but the credit must include the freesfx.co.uk URL.",
       "notes_zh": "可用于商业与广播制作，但署名中必须包含 freesfx.co.uk 网址。",
       "license_checked": "2026-10-18",
-      "license_source": "https://www.freesfx.co.uk/"
+      "license_source": "https://www.freesfx.co.uk/",
+      "description_ja": "クレジット表記付きで利用可能な無料効果音。",
+      "notes_ja": "商用・放送利用可だが、クレジットには freesfx.co.uk の URL 必須。"
     },
     {
       "name": "Kenney Audio",
@@ -129,7 +142,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-18",
-      "license_source": "https://kenney.nl/support"
+      "license_source": "https://kenney.nl/support",
+      "description_ja": "Kenney による CC0 オーディオパック（UI、SF、RPG など）。"
     },
     {
       "name": "Tabletop Audio",
@@ -142,7 +156,9 @@
       "monetization": "not-allowed",
       "signup": "not-required",
       "notes": "NonCommercial only: fine for personal and non-monetized use.",
-      "notes_zh": "仅限非商业：可用于个人及未货币化内容。"
+      "notes_zh": "仅限非商业：可用于个人及未货币化内容。",
+      "description_ja": "テーブルトークRPG、配信、ポッドキャスト向けアンビエンスループ。",
+      "notes_ja": "非商用のみ：個人利用・非収益化利用には適している。"
     },
     {
       "name": "SFXMint",
@@ -158,7 +174,9 @@
       "notes_zh": "站内音效素材均为 CC0；独立的 AI 生成功能另行计费——发布前请先试听确认。",
       "submitted_by": "flreey",
       "license_checked": "2026-10-18",
-      "license_source": "https://sfxmint.com/"
+      "license_source": "https://sfxmint.com/",
+      "description_ja": "WAV/MP3 の CC0 ゲーム・UI 効果音。AI 生成またはプロシージャル合成。",
+      "notes_ja": "ライブラリ音源は CC0。AI 生成機能は別途課金制。配信前にプレビュー必須。"
     },
     {
       "name": "Soundza",
@@ -174,7 +192,9 @@
       "license_family": "site-free",
       "submitted_by": "vfseanm",
       "license_checked": "2026-10-18",
-      "license_source": "https://soundza.com/license"
+      "license_source": "https://soundza.com/license",
+      "description_ja": "WAV/MP3 のロイヤリティフリー効果音・音楽ループ・アンビエンス。クレジット不要、商用可。",
+      "notes_ja": "3 回以降は無料アカウント登録必須。単体配布・再販売・AI 学習利用不可。"
     },
     {
       "name": "99Sounds",
@@ -189,7 +209,9 @@
       "notes": "License page allows unlimited commercial use without credit, but the files may not be resold or redistributed on their own, nor used to build white-noise or sleep-sound apps.",
       "notes_zh": "许可页允许不限量商用且免署名；但不得单独转售或再分发这些音频文件，也不得用其素材制作白噪音或助眠类 App。",
       "license_checked": "2026-10-18",
-      "license_source": "https://99sounds.org/license/"
+      "license_source": "https://99sounds.org/license/",
+      "description_ja": "ロイヤリティフリー効果音パックとプラグイン。個人・商用利用可、クレジット不要。",
+      "notes_ja": "ライセンスページで商用利用無制限だが、単体再配布・再販売不可。ホワイトノイズや睡眠音アプリ構築も不可。"
     },
     {
       "name": "DailySounds",
@@ -205,7 +227,9 @@
       "notes_zh": "注册要求未能确认：未在干净浏览器里验证下载流程。片名、品牌或名人相关的音效属于粉丝/梗类内容，商用前请看清。禁止转售、再分发及注册 Content ID。",
       "submitted_by": "jaydenhertz",
       "license_checked": "2026-11-02",
-      "license_source": "https://dailysounds.org/license"
+      "license_source": "https://dailysounds.org/license",
+      "description_ja": "UI、ヒット、爆発、SF、足音、アンビエンス、ミームクリップなど。ブラウザプレビュー後、MP3/WAV/OGG ダウンロード。商用可、クレジット不要。",
+      "notes_ja": "未認証登録はブラウザテスト未実施。映画・ブランド・有名人名はファンコンテンツなので商用利用前に確認。再販売・再配布・Content ID 不可。"
     },
     {
       "name": "Hearthlight 00: Free Cozy Sound Effects Sampler",
@@ -221,7 +245,9 @@
       "notes_zh": "可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。",
       "submitted_by": "onefreeman1337",
       "license_checked": "2026-11-24",
-      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/hearthlight-00-free-sampler/LICENSE.txt"
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/hearthlight-00-free-sampler/LICENSE.txt",
+      "description_ja": "農耕・調理・ペットゲーム向け27個の心地よいSFX（WAV/OGG、5ループ含む）。商用ライセンスの無料サンプラー。",
+      "notes_ja": "商用ゲーム・映像・配信・クライアントワークでクレジット不要。ただし音声ファイルの転売不可。ライセンスは維持者の公開リポジトリで確認可能（itch.ioは現在アクセス不可）。"
     },
     {
       "name": "Reelhouse 00: Free Casino Sound Effects Sampler",
@@ -237,7 +263,9 @@
       "notes_zh": "itch.io 页面声明免费、可商用且免署名，购买页提供免账号下载入口；音效不得作为音效转售、注册 Content ID 或铸成 NFT，完整条款见 LICENSE.txt。",
       "submitted_by": "onefreeman1337",
       "license_checked": "2026-12-06",
-      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/reelhouse-00-free-casino-sound-effects-sampler/LICENSE.txt"
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/reelhouse-00-free-casino-sound-effects-sampler/LICENSE.txt",
+      "description_ja": "スロット・ルーレット・サイコロ・チップ向けカジノSFX 46個（WAV/OGG、6ループ）。商用利用・クレジット不要の無料配布。",
+      "notes_ja": "Itch.ioは「無料・ロイヤリティフリー・商用利用・クレジット不要・アカウント不要のダウンロードリンク」と明記。転売・Content ID登録・NFT化不可。詳細はLICENSE.txt参照。"
     }
   ]
 }

@@ -14,7 +14,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "非常に寛容なライセンスの無料HD・4Kストック映像。"
     },
     {
       "name": "Pixabay Videos",
@@ -25,7 +26,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "大規模な無料映像ライブラリ。モーショングラフィックとループも多数。"
     },
     {
       "name": "Mixkit Video",
@@ -36,7 +38,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "無料HDクリップに加え、Premiere・After Effects・DaVinci向けテンプレートも。"
     },
     {
       "name": "Coverr",
@@ -47,7 +50,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "Web背景用に制作された無料シネマティッククリップ。"
     },
     {
       "name": "Videvo",
@@ -60,7 +64,9 @@
       "monetization": "varies",
       "signup": "optional",
       "notes": "Watch the per-asset license label; CC-BY items require attribution.",
-      "notes_zh": "注意逐条许可标签；CC-BY 条目需署名。"
+      "notes_zh": "注意逐条许可标签；CC-BY 条目需署名。",
+      "description_ja": "無料映像・モーショングラフィック。各素材に個別ライセンスが適用される。",
+      "notes_ja": "各素材のライセンスラベルを確認。CC-BY素材はクレジット表記必須。"
     },
     {
       "name": "Videezy",
@@ -74,7 +80,9 @@
       "signup": "required",
       "notes": "Standard clips are free for commercial use with attribution, but each download costs a credit, so an account is required.",
       "notes_zh": "标准素材可免费商用但需署名；每次下载消耗 1 个 credit，因此必须注册账号。",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_ja": "無料HD・4Kクリップ。多くはクレジットリンクを要求。",
+      "notes_ja": "標準クリップはクレジット表記で商用利用可。ダウンロードごとに利用枠を消費するため、アカウント登録が必要。"
     },
     {
       "name": "Vidsplay",
@@ -87,7 +95,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Cannot be redistributed as stock footage elsewhere.",
-      "notes_zh": "不得在其他平台作为图库素材二次分发。"
+      "notes_zh": "不得在其他平台作为图库素材二次分发。",
+      "description_ja": "毎週新規無料クリップが追加される。",
+      "notes_ja": "他社ストック映像として再配布不可。"
     },
     {
       "name": "Dareful",
@@ -100,7 +110,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Credit by linking back, e.g. \"Video courtesy of Dareful\" plus a link to the clip page.",
-      "notes_zh": "需回链署名，例如「Video courtesy of Dareful」并链接到该素材页。"
+      "notes_zh": "需回链署名，例如「Video courtesy of Dareful」并链接到该素材页。",
+      "description_ja": "無料4Kストック映像クリップ。",
+      "notes_ja": "「Video courtesy of Dareful」などのクレジット表記とクリップページへのリンクを必須とする。"
     },
     {
       "name": "Life of Vids",
@@ -111,7 +123,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "広告代理店が公開した無料アート系クリップ。"
     },
     {
       "name": "Mazwai",
@@ -122,7 +135,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "映像作家が寄稿したシネマティック映像。"
     },
     {
       "name": "SplitShire",
@@ -135,7 +149,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "No redistribution as stock.",
-      "notes_zh": "不得作为图库二次分发。"
+      "notes_zh": "不得作为图库二次分发。",
+      "description_ja": "写真家Daniel Nanescuによる無料写真・映像。",
+      "notes_ja": "他社ストック素材として再配布不可。"
     },
     {
       "name": "NASA Image and Video Library",
@@ -150,7 +166,9 @@
       "signup": "not-required",
       "notes": "NASA media is generally not copyrightable; identifiable people need care.",
       "notes_zh": "NASA 素材一般不受版权保护；含可识别人物时需谨慎。",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_ja": "パブリックドメインの宇宙映像、打上げ映像、地球イメージ。",
+      "notes_ja": "NASAメディアは原則著作権保護対象外だが、特定人物が写っている場合は注意が必要。"
     },
     {
       "name": "Prelinger Archives",
@@ -162,7 +180,8 @@
       "contains_cc0": true,
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "歴史的広告・教育・アマチュア映画。多くはパブリックドメイン。"
     },
     {
       "name": "Pond5 Public Domain Project",
@@ -173,7 +192,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "required"
+      "signup": "required",
+      "description_ja": "パブリックドメインの歴史的・アーカイブ映像・画像。"
     },
     {
       "name": "ESA Multimedia",
@@ -186,7 +206,9 @@
       "monetization": "conditional",
       "signup": "not-required",
       "notes": "Free for educational, editorial and informational use with a credit; entertainment, advertising and merchandise need ESA's written authorisation.",
-      "notes_zh": "教育、编辑与信息类用途免费（须署名，如「Video: ESA」或「©ESA」）；娱乐、广告、周边商品等商业使用需 ESA 书面单独授权。"
+      "notes_zh": "教育、编辑与信息类用途免费（须署名，如「Video: ESA」或「©ESA」）；娱乐、广告、周边商品等商业使用需 ESA 书面单独授权。",
+      "description_ja": "欧州宇宙機関の地球・宇宙映像・画像。",
+      "notes_ja": "教育・報道・情報利用はクレジット付で無料。娯楽・広告・商品化はESAの書面許可が必要。"
     },
     {
       "name": "DVIDS",
@@ -199,7 +221,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Identifiable people may not be shown endorsing anything.",
-      "notes_zh": "含可识别人物时，不得暗示其为你背书。"
+      "notes_zh": "含可识别人物时，不得暗示其为你背书。",
+      "description_ja": "米軍の防衛作戦映像・画像（パブリックドメイン）。",
+      "notes_ja": "特定人物が何らかの商品を推奨する姿は使用不可。"
     },
     {
       "name": "Beachfront B-Roll",
@@ -212,7 +236,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Credit appreciated but not required; no reselling as stock.",
-      "notes_zh": "欢迎署名但不强制；不得作为图库转售。"
+      "notes_zh": "欢迎署名但不强制；不得作为图库转售。",
+      "description_ja": "映画作家Dustin BeckstrandのHD・4K Bロール。",
+      "notes_ja": "クレジットは推奨だが必須ではない。ストックとして再販売不可。"
     },
     {
       "name": "CreatorStock",
@@ -228,7 +254,9 @@
       "notes_zh": "免费内容可商用、无需署名；含可识别人物、商标或第三方作品的内容不在授权内，也不能汇编成同类素材服务。下载需注册免费账号。",
       "submitted_by": "AmxnCode",
       "license_checked": "2026-11-29",
-      "license_source": "https://creatorstock.io/terms"
+      "license_source": "https://creatorstock.io/terms",
+      "description_ja": "クリエイター撮影の縦動画・写真。商用・クレジット不要。",
+      "notes_ja": "無料コンテンツのみ。商用利用・クレジット不要だが、特定人物・ロゴ・他社作品は除外。競合ライブラリ作成不可。ダウンロードには無料アカウント必須。"
     }
   ]
 }

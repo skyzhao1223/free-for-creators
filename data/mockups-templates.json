@@ -14,7 +14,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "Web 全体から集めた無料フォトリアルな PSD モックアップの集約サイト。"
     },
     {
       "name": "GraphicsFuel",
@@ -27,7 +28,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Check the license note on each download page.",
-      "notes_zh": "以下载页标注的许可为准。"
+      "notes_zh": "以下载页标注的许可为准。",
+      "description_ja": "無料の高解像度 PSD モックアップとデザインテンプレート。",
+      "notes_ja": "各ダウンロードページのライセンス注釈を確認してください。"
     },
     {
       "name": "ls.graphics Free Mockups",
@@ -39,7 +42,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_ja": "プレミアムショップから提供される高品質な無料デバイス・シーンモックアップ。"
     },
     {
       "name": "Pixelbuddha Free",
@@ -52,7 +56,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Free downloads need a free account; the $10/mo Plus tier is the unlimited option, not a gate on the free files.",
-      "notes_zh": "下载免费素材需先注册免费账号；$10/月的 Plus 是无限下载档，并非免费文件的门槛。"
+      "notes_zh": "下载免费素材需先注册免费账号；$10/月的 Plus 是无限下载档，并非免费文件的门槛。",
+      "description_ja": "無料のデザインリソース：モックアップ、アイコン、UI キット。",
+      "notes_ja": "無料ダウンロードには無料アカウント登録が必要。$10/月の Plus は無制限プランであり、無料ファイルへの制限ではない。"
     },
     {
       "name": "Canva Templates",
@@ -65,7 +71,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Canva content has resale and redistribution restrictions; read the Content License.",
-      "notes_zh": "Canva 素材有转售与再分发限制；请阅读内容许可。"
+      "notes_zh": "Canva 素材有转售与再分发限制；请阅读内容许可。",
+      "description_ja": "サムネイル、投稿、スライド、ショート動画用の無料テンプレート。",
+      "notes_ja": "Canva コンテンツは転売・再配布に制限あり。コンテンツライセンスを必ず確認。"
     },
     {
       "name": "Adobe Express Templates",
@@ -76,7 +84,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "varies",
-      "signup": "required"
+      "signup": "required",
+      "description_ja": "ソーシャルメディアグラフィックとブランディング用の無料テンプレート。"
     },
     {
       "name": "Smartmockups",
@@ -89,7 +98,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free tier limits resolution and template count.",
-      "notes_zh": "免费档限制分辨率与模板数量。"
+      "notes_zh": "免费档限制分辨率与模板数量。",
+      "description_ja": "ブラウザベースのモックアップ生成ツール。無料テンプレートあり、現在は Canva 傘下。",
+      "notes_ja": "無料プランは解像度とテンプレート数に制限あり。"
     },
     {
       "name": "Pixeden",
@@ -102,7 +113,9 @@
       "monetization": "varies",
       "signup": "optional",
       "notes": "Check the license note on each free item page.",
-      "notes_zh": "免费条目以下载页许可说明为准。"
+      "notes_zh": "免费条目以下载页许可说明为准。",
+      "description_ja": "無料の PSD モックアップ、グラフィック、Web デザインリソース。",
+      "notes_ja": "各無料アイテムページのライセンス注釈を確認してください。"
     },
     {
       "name": "HTML5 UP",
@@ -115,7 +128,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "CC BY 3.0: credit HTML5 UP for the design. Attribution-free versions are sold via the author's Pixelarity.",
-      "notes_zh": "CC BY 3.0：需为设计署名 HTML5 UP；作者的 Pixelarity 提供免署名版本。"
+      "notes_zh": "CC BY 3.0：需为设计署名 HTML5 UP；作者的 Pixelarity 提供免署名版本。",
+      "description_ja": "AJ によるスリムでフルレスポンシブな HTML5 サイトテンプレート。",
+      "notes_ja": "CC BY 3.0：デザインは HTML5 UP にクレジット。クレジット不要版は作者の Pixelarity で販売。"
     },
     {
       "name": "Start Bootstrap",
@@ -126,7 +141,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "MIT ライセンスの無料 Bootstrap テーマ、テンプレート、スニペット。"
     },
     {
       "name": "SlidesCarnival",
@@ -139,7 +155,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Most templates are free for commercial use; check each template's license note.",
-      "notes_zh": "多数模板可免费商用；以每个模板的许可说明为准。"
+      "notes_zh": "多数模板可免费商用；以每个模板的许可说明为准。",
+      "description_ja": "PowerPoint と Google スライド用の無料プレゼンテーションテンプレート。",
+      "notes_ja": "多くのテンプレートは商用利用可だが、各テンプレートのライセンス注釈を確認。"
     },
     {
       "name": "GraphicBurger",
@@ -152,7 +170,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "License page allows unlimited personal/commercial projects with no credit; reselling the resources themselves is prohibited.",
-      "notes_zh": "许可页允许不限量商用且无需署名；禁止转售资源本身。"
+      "notes_zh": "许可页允许不限量商用且无需署名；禁止转售资源本身。",
+      "description_ja": "モックアップ、UI キット、デザインリソース。個人・商用でロイヤリティフリー、クレジット不要。",
+      "notes_ja": "ライセンスページでは無制限の個人・商用利用が許可され、クレジット不要。ただし、リソース自体の転売は禁止。"
     }
   ]
 }

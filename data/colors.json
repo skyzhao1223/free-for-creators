@@ -16,7 +16,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/yeun/open-color/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/yeun/open-color/HEAD/LICENSE",
+      "description_ja": "UI作業用の13段階カラーパレット。CSS、Sass、Less、JSONで提供。"
     },
     {
       "name": "Nord",
@@ -29,7 +30,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/nordtheme/nord/HEAD/license"
+      "license_source": "https://raw.githubusercontent.com/nordtheme/nord/HEAD/license",
+      "description_ja": "エディタ、ターミナル、デザインツール向けの16色極寒パレット。"
     },
     {
       "name": "Catppuccin",
@@ -42,7 +44,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/catppuccin/catppuccin/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/catppuccin/catppuccin/HEAD/LICENSE",
+      "description_ja": "パステルカラーの4つのパレット。アプリ、エディタ、ターミナル向けのコミュニティポートあり。"
     },
     {
       "name": "Radix Colors",
@@ -55,7 +58,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/radix-ui/colors/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/radix-ui/colors/HEAD/LICENSE",
+      "description_ja": "12段階のカラースケール。ダークとアルファ変種あり。UIやチャート向け。"
     },
     {
       "name": "WebGradients",
@@ -70,7 +74,9 @@
       "notes": "The site states free commercial use; the repository carries an MIT licence.",
       "notes_zh": "站点声明可免费商用；代码仓库采用 MIT 许可。",
       "license_checked": "2026-10-17",
-      "license_source": "https://webgradients.com/"
+      "license_source": "https://webgradients.com/",
+      "description_ja": "180種類の線形グラデーションをCSSで提供。SketchとPSDもダウンロード可能。",
+      "notes_ja": "サイトは商用利用を無料と明記。リポジトリはMITライセンス。"
     },
     {
       "name": "uiGradients",
@@ -83,7 +89,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/ghosh/uiGradients/HEAD/LICENSE.md"
+      "license_source": "https://raw.githubusercontent.com/ghosh/uiGradients/HEAD/LICENSE.md",
+      "description_ja": "グラデーションライブラリ。各プリセットでコピー可能なCSSとSVGを提供。"
     }
   ]
 }

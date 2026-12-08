@@ -14,7 +14,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "100% CC0のHDR環境、PBRテクスチャ、3Dモデル。"
     },
     {
       "name": "ambientCG",
@@ -25,7 +26,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "2,000以上のCC0 PBRマテリアル。あらゆるエンジン・レンダラー対応。"
     },
     {
       "name": "FreePBR",
@@ -38,7 +40,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Redistribution of the raw files is not allowed.",
-      "notes_zh": "不得二次分发原始文件。"
+      "notes_zh": "不得二次分发原始文件。",
+      "description_ja": "無料PBRテクスチャと3Dモデル。",
+      "notes_ja": "生データの再配布は不可。"
     },
     {
       "name": "Textures.com",
@@ -51,7 +55,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free credits cap resolution; some commercial uses need a paid license.",
-      "notes_zh": "免费额度限制分辨率；部分商业用途需付费许可。"
+      "notes_zh": "免费额度限制分辨率；部分商业用途需付费许可。",
+      "description_ja": "無料デイリークレジット枠を含むマテリアルライブラリ。",
+      "notes_ja": "無料枠は解像度に制限あり。一部の商用利用には有料ライセンスが必要。"
     },
     {
       "name": "Quixel Megascans",
@@ -64,7 +70,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free usage is tied to Unreal Engine under current terms; verify before other engines.",
-      "notes_zh": "按现行条款免费使用与 UE 绑定；其他引擎请先确认。"
+      "notes_zh": "按现行条款免费使用与 UE 绑定；其他引擎请先确认。",
+      "description_ja": "フォトリアルなスキャンアセット。Unreal Engineプロジェクト向け無料。",
+      "notes_ja": "現在の利用規約ではUnreal Engine限定の無料利用。他エンジン利用前に確認を。"
     },
     {
       "name": "Mixamo",
@@ -75,7 +83,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "required"
+      "signup": "required",
+      "description_ja": "Adobeによる自動リグ済みキャラクターと即座に使えるアニメーション。"
     },
     {
       "name": "Kenney",
@@ -86,7 +95,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "CC0の2D/3Dゲームアセット、UIパック、音声。"
     },
     {
       "name": "OpenGameArt",
@@ -98,7 +108,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "オープンライセンスのゲームアートが蓄積された長寿コミュニティアーカイブ。"
     },
     {
       "name": "itch.io Free Game Assets",
@@ -111,7 +122,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "No account needed: click Download Now, then \"No thanks, just take me to the downloads\" to skip the name-your-price step.",
-      "notes_zh": "无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。"
+      "notes_zh": "无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。",
+      "description_ja": "itch.ioアセットマーケットプレイスの無料セクション。",
+      "notes_ja": "アカウント不要。「Download Now」→「No thanks, just take me to the downloads」で価格入力ステップをスキップ。"
     },
     {
       "name": "Poly Pizza",
@@ -123,7 +136,8 @@
       "contains_cc0": true,
       "attribution": "varies",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "無料ローポリモデル。主にCC0。"
     },
     {
       "name": "KayKit",
@@ -134,7 +148,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "ゲーム向けCC0アセットパック（ダンジョン、都市、自然など）。"
     },
     {
       "name": "Sketchfab Free Models",
@@ -145,7 +160,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "required"
+      "signup": "required",
+      "description_ja": "CCライセンスでフィルタリング可能な無料モデルダウンロードサイト。"
     },
     {
       "name": "NASA 3D Resources",
@@ -157,7 +173,8 @@
       "contains_cc0": true,
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "NASAのパブリックドメイン3Dモデル、テクスチャ、画像。"
     },
     {
       "name": "CGTrader Free Models",
@@ -170,7 +187,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Clicking Free Download opens a login panel — an account is needed even for the free models.",
-      "notes_zh": "点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。"
+      "notes_zh": "点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。",
+      "description_ja": "主要3Dマーケットプレイスの無料モデルセクション。",
+      "notes_ja": "「Free Download」クリックでログインパネルが開く。無料モデルでもアカウント必須。"
     },
     {
       "name": "TurboSquid Free Models",
@@ -181,7 +200,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_ja": "TurboSquidの無料モデルセクション。"
     },
     {
       "name": "SketchUp 3D Warehouse",
@@ -192,7 +212,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_ja": "SketchUpコミュニティから提供される無料の3Dモデル。"
     },
     {
       "name": "Free3D",
@@ -203,7 +224,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "optional"
+      "signup": "optional",
+      "description_ja": "大規模な3Dマーケットプレイスの無料モデルセクション。"
     },
     {
       "name": "Quaternius",
@@ -214,7 +236,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ja": "スタイリッシュなCC0ローポリパック：動物、ダンジョン、SFなど。"
     },
     {
       "name": "CraftPix Freebies",
@@ -227,7 +250,9 @@
       "monetization": "allowed",
       "signup": "optional",
       "notes": "Free for commercial game projects; no reselling raw assets.",
-      "notes_zh": "可免费用于商业游戏项目；不得转售原始素材。"
+      "notes_zh": "可免费用于商业游戏项目；不得转售原始素材。",
+      "description_ja": "無料の2Dゲームアセット：スプライト、タイルセット、GUIキットなど。",
+      "notes_ja": "商用ゲームプロジェクト利用可。生アセットの転売は不可。"
     },
     {
       "name": "3D Textures.me",
@@ -240,7 +265,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Textures are downloaded one at a time from each post; a bulk folder is offered to supporters.",
-      "notes_zh": "纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。"
+      "notes_zh": "纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。",
+      "description_ja": "Blender、Unity、Unreal、Godot向けのシームレスPBR素材スキャン、すべてCC0。",
+      "notes_ja": "テクスチャは各投稿から1つずつダウンロード。バッチフォルダはサポーター向け。"
     },
     {
       "name": "Open HDRI",
@@ -253,7 +280,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "The site states the library is CC0 with no AI-generated content, no login and no ads.",
-      "notes_zh": "官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。"
+      "notes_zh": "官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。",
+      "description_ja": "CC0としてリリースされた実写HDRイ、未クリップの線形高解像度形式。",
+      "notes_ja": "サイトはCC0でAI生成なし、ログイン不要、広告なしと明記。"
     },
     {
       "name": "No Emotion HDRs",
@@ -266,7 +295,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "CC BY-ND: commercial use with credit is fine, but the HDRIs must not be modified or redistributed as derivatives.",
-      "notes_zh": "CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。"
+      "notes_zh": "CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。",
+      "description_ja": "照明や空の差し替え用の無料HDRスカイ、ロケーション撮影。",
+      "notes_ja": "CC BY-ND：クレジット付き商用利用可だが、改変や派生作品としての再配布不可。"
     },
     {
       "name": "Share Textures",
@@ -279,7 +310,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Custom CC0-based terms: no redistribution or hotlinking, and the licence covers only files downloaded from their own site.",
-      "notes_zh": "自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。"
+      "notes_zh": "自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。",
+      "description_ja": "独自CC0ベースライセンスのPBR素材と3Dモデル、最大4K解像度。",
+      "notes_ja": "再配布・ホットリンキング不可。ライセンスは同サイトからダウンロードしたファイルのみ。"
     },
     {
       "name": "NebulaKit Deep Field 11",
@@ -293,7 +326,9 @@
       "notes": "It's a free one-sky demo from a paid pack, usable in commercial projects. Don't resell or redistribute it as stock or in asset packs, and no AI training. It's free but not CC0.",
       "notes_zh": "这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。",
       "license_family": "mixed",
-      "submitted_by": "omrishragaxyz"
+      "submitted_by": "omrishragaxyz",
+      "description_ja": "Godot 4.5+向け無料HDRスカイ：2048x1024ハーフフロートEXRとシーン、インポートメモ付き。",
+      "notes_ja": "有料パックの無料デモ。商用利用可だが、転売・再配布・AI学習不可。CC0ではない。"
     },
     {
       "name": "cgbookcase",
@@ -306,7 +341,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Homepage states CC0; textures are free for commercial projects.",
-      "notes_zh": "首页声明 CC0，贴图可免费商用。"
+      "notes_zh": "首页声明 CC0，贴图可免费商用。",
+      "description_ja": "ゲームエンジン・3Dレンダリング向けのCC0 PBRテクスチャ、HDRイ、3Dアセット。",
+      "notes_ja": "トップページにCC0明記。テクスチャは商用プロジェクト利用可。"
     },
     {
       "name": "Sketchfab",
@@ -319,7 +356,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Downloads need a free account; always check the per-model license badge before shipping.",
-      "notes_zh": "下载需注册免费账号；使用前务必查看模型页的许可标签。"
+      "notes_zh": "下载需注册免费账号；使用前务必查看模型页的许可标签。",
+      "description_ja": "ライセンスフィルター付き3Dモデルプラットフォーム。CC0・CC-BYモデルは無料ダウンロード。",
+      "notes_ja": "ダウンロードには無料アカウント必要。出荷前に各モデルのライセンスバッジを確認。"
     },
     {
       "name": "Blendkit (formerly BlenderKit)",
@@ -332,7 +371,9 @@
       "monetization": "allowed",
       "signup": "required",
       "notes": "Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models.",
-      "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。"
+      "notes_zh": "需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。",
+      "description_ja": "Blenderアセットライブラリアドオン。無料枠に多数のモデル、素材、HDRイ。",
+      "notes_ja": "Blendkitアドオンと無料アカウント必要。各アセットページにライセンス明記。ロイヤリティフリーは転売不可。"
     },
     {
       "name": "Mint Free 3D Models",
@@ -348,7 +389,9 @@
       "notes_zh": "CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。",
       "submitted_by": "carrabre",
       "license_checked": "2026-12-06",
-      "license_source": "https://mint.gg/free-3d-models/catalog.json"
+      "license_source": "https://mint.gg/free-3d-models/catalog.json",
+      "description_ja": "Mintの無料コレクションからGLB形式のCC0 3Dモデルをダウンロード。アカウント不要。",
+      "notes_ja": "CC0は同コレクションのみ。ユーザー作成や有料生成サービスは対象外。Kenney CC0 Car Kitも含まれる。"
     }
   ]
 }
