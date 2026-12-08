@@ -508,7 +508,7 @@
       "notes": "Free files are CC BY unless stated otherwise; commercial use in web and mobile apps is explicitly permitted.",
       "notes_zh": "免费文件除另行说明外均为 CC BY；明确允许在网页与移动应用中商用。",
       "description_zh_tw": "免費的網頁與行動裝置動畫圖示，提供 Lottie JSON 與 React 組件。",
-      "notes_zh_tw": "檔案為 CC BY（除非另有說明）；網頁與行動應用程式商用明確允許；需署名；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "檔案為 CC BY（除非另有說明）；網頁與行動應用程式商用明確允許。"
     },
     {
       "name": "typicons.font",
@@ -523,7 +523,7 @@
       "notes": "Split licence: font files are SIL OFL 1.1 while the artwork is CC BY-SA, so credit is required.",
       "notes_zh": "双重许可：字体文件为 SIL OFL 1.1，图形为 CC BY-SA，因此需要署名。",
       "description_zh_tw": "開源介面圖示集，以網頁字體與 SVG 分發，採用混合授權。",
-      "notes_zh_tw": "字體檔案為 SIL OFL 1.1，圖形為 CC BY-SA，因此需署名；商用允許；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "字體檔案為 SIL OFL 1.1，圖形為 CC BY-SA，因此需署名。"
     },
     {
       "name": "illlustrations",
@@ -550,7 +550,7 @@
       "notes": "Attribution required; derivative emoji collections must keep the same CC BY-SA terms.",
       "notes_zh": "必须署名；改编后的 emoji 集合需以相同 CC BY-SA 条款共享。",
       "description_zh_tw": "開源表情符號集，超過 4,000 個圖示，提供 SVG 與 PNG；CC BY-SA 4.0。",
-      "notes_zh_tw": "需署名；衍生表情符號集必須保留相同 CC BY-SA 條款；商用允許；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "需署名；衍生表情符號集必須保留相同 CC BY-SA 條款。"
     },
     {
       "name": "Game-icons.net",
@@ -565,7 +565,7 @@
       "notes": "Attribution (link to game-icons.net) is required; icons are free for commercial projects.",
       "notes_zh": "必须署名（链接 game-icons.net）；可免费用于商业项目。",
       "description_zh_tw": "超過 4,000 個免費遊戲圖示，提供 SVG/PNG；CC BY 3.0；需署名。",
-      "notes_zh_tw": "需連結至 game-icons.net 進行署名；商用專案免費使用；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "需連結至 game-icons.net 進行署名；商用專案免費使用。"
     },
     {
       "name": "Noto Emoji",
@@ -580,7 +580,7 @@
       "notes": "GitHub LICENSE verified as OFL-1.1: free to use and embed including commercially; the font itself may not be sold standalone.",
       "notes_zh": "GitHub LICENSE 核实为 OFL-1.1：可免费用与嵌入（含商业）；字体本身不得单独售卖。",
       "description_zh_tw": "Google 開源表情符號集（Noto Emoji 字體與 PNG/SVG 圖形），採用 SIL OFL。",
-      "notes_zh_tw": "GitHub LICENSE 驗證為 OFL-1.1：免費使用與嵌入（含商用）；字體本身不得單獨販售；需署名；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "GitHub LICENSE 驗證為 OFL-1.1：免費使用與嵌入（含商用）；字體本身不得單獨販售。"
     },
     {
       "name": "Twemoji",
@@ -595,7 +595,7 @@
       "notes": "Community-maintained fork of Twitter's Twemoji. Artwork requires attribution; the code is MIT.",
       "notes_zh": "Twitter Twemoji 的社区维护分支；图形需署名，代码为 MIT。",
       "description_zh_tw": "開源表情符號圖形（SVG/PNG）與程式庫；圖形 CC BY 4.0，程式碼 MIT。",
-      "notes_zh_tw": "社群維護的 Twitter Twemoji 分支；圖形需署名；程式碼為 MIT；商用允許；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "社群維護的 Twitter Twemoji 分支；圖形需署名；程式碼為 MIT。"
     },
     {
       "name": "Eva Icons",
@@ -654,7 +654,7 @@
       "license_checked": "2026-10-18",
       "license_source": "https://systemuicons.com/",
       "description_zh_tw": "系統與產品圖示集，以 SVG 與網頁字體分發。",
-      "notes_zh_tw": "網站自訂條款而非明確授權名稱：「按您想的方式使用，無需署名」；商用允許；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "網站自訂條款而非明確授權名稱：「按您想的方式使用，無需署名」。"
     },
     {
       "name": "UXWing",
@@ -671,7 +671,7 @@
       "license_checked": "2026-10-18",
       "license_source": "https://uxwing.com/license/",
       "description_zh_tw": "圖示庫提供多種風格的 SVG 與 PNG 下載，並附帶 SVG 編輯器。",
-      "notes_zh_tw": "禁止轉售圖示；品牌標誌與圖示名稱遵循授權條款獨立章節；需署名；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "禁止轉售圖示；品牌標誌與圖示名稱遵循授權條款獨立章節。"
     },
     {
       "name": "Oreo Doodle Icons",
@@ -689,7 +689,7 @@
       "license_checked": "2026-10-25",
       "license_source": "https://raw.githubusercontent.com/oreo-design/doodle-icons/main/LICENSE",
       "description_zh_tw": "手繪 SVG 圖示，可自動繪製並搖曳，提供純 SVG 檔案或 React 組件。",
-      "notes_zh_tw": "免費圖示在 GitHub 與 npm 上為 MIT（@oreo-design/doodle-icons）；付費 Pro 集不屬於此條目；商用允許；可下載；無註冊要求；無內容 ID 聲索。"
+      "notes_zh_tw": "免費圖示在 GitHub 與 npm 上為 MIT（@oreo-design/doodle-icons）；付費 Pro 集不屬於此條目。"
     }
   ]
 }
