@@ -18,7 +18,8 @@
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/yeun/open-color/HEAD/LICENSE",
       "description_zh_tw": "13 步驟介面配色方案，提供 CSS、Sass、Less 與 JSON。",
-      "description_ja": "UI作業用の13段階カラーパレット。CSS、Sass、Less、JSONで提供。"
+      "description_ja": "UI作業用の13段階カラーパレット。CSS、Sass、Less、JSONで提供。",
+      "description_ko": "인터페이스 작업용 13 단계 컬러 스키ーム, CSS, Sass, Less, JSON으로 제공."
     },
     {
       "name": "Nord",
@@ -33,7 +34,8 @@
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/nordtheme/nord/HEAD/license",
       "description_zh_tw": "16 色極地配色，支援編輯器、終端機與設計工具。",
-      "description_ja": "エディタ、ターミナル、デザインツール向けの16色極寒パレット。"
+      "description_ja": "エディタ、ターミナル、デザインツール向けの16色極寒パレット。",
+      "description_ko": "에디터, 터미널, 디자인 툴용 16 컬러 북극 팔레트."
     },
     {
       "name": "Catppuccin",
@@ -48,7 +50,8 @@
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/catppuccin/catppuccin/HEAD/LICENSE",
       "description_zh_tw": "柔和色調四種風味，支援社群移植至應用程式、編輯器與終端機。",
-      "description_ja": "パステルカラーの4つのパレット。アプリ、エディタ、ターミナル向けのコミュニティポートあり。"
+      "description_ja": "パステルカラーの4つのパレット。アプリ、エディタ、ターミナル向けのコミュニティポートあり。",
+      "description_ko": "네 가지 테마의 파스텔 팔레트. 앱, 에디터, 터미널용 커뮤니티 포팅 버전 포함."
     },
     {
       "name": "Radix Colors",
@@ -63,7 +66,8 @@
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/radix-ui/colors/HEAD/LICENSE",
       "description_zh_tw": "12 步驟色階，含深色與透明變體，適合介面與圖表設計。",
-      "description_ja": "12段階のカラースケール。ダークとアルファ変種あり。UIやチャート向け。"
+      "description_ja": "12段階のカラースケール。ダークとアルファ変種あり。UIやチャート向け。",
+      "description_ko": "인터페이스와 차트에 최적화된 12 단계 색상 스케일. 다크 및 알파 변형 제공."
     },
     {
       "name": "WebGradients",
@@ -82,7 +86,9 @@
       "description_zh_tw": "180 種線性漸層以 CSS 提供，並附 Sketch 與 PSD 下載檔。",
       "notes_zh_tw": "網站宣稱可免費商用；儲存庫採用 MIT 授權條款。",
       "description_ja": "180種類の線形グラデーションをCSSで提供。SketchとPSDもダウンロード可能。",
-      "notes_ja": "サイトは商用利用を無料と明記。リポジトリはMITライセンス。"
+      "notes_ja": "サイトは商用利用を無料と明記。リポジトリはMITライセンス。",
+      "description_ko": "CSS로 구현된 180 개의 선형 그라데이션. Sketch 및 PSD 다운로드 포함.",
+      "notes_ko": "사이트는 무료 상업 이용을 명시하고 있으며, 저장소는 MIT 라이선스를 따름."
     },
     {
       "name": "uiGradients",
@@ -97,7 +103,8 @@
       "license_checked": "2026-10-17",
       "license_source": "https://raw.githubusercontent.com/ghosh/uiGradients/HEAD/LICENSE.md",
       "description_zh_tw": "漸層預設庫，每個預設提供可複製的 CSS 與 SVG 程式碼。",
-      "description_ja": "グラデーションライブラリ。各プリセットでコピー可能なCSSとSVGを提供。"
+      "description_ja": "グラデーションライブラリ。各プリセットでコピー可能なCSSとSVGを提供。",
+      "description_ko": "각 프리셋에 대해 복사 가능한 CSS 및 SVG를 제공하는 그라데이션 라이브러리."
     }
   ]
 }

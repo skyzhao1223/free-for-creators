@@ -16,7 +16,8 @@
       "monetization": "allowed",
       "signup": "required",
       "description_zh_tw": "來自知名色彩校正工作室的免費電影感 LUT。",
-      "description_ja": "著名カラーグレーディングショップの無料映画用LUT。"
+      "description_ja": "著名カラーグレーディングショップの無料映画用LUT。",
+      "description_ko": "유명 컬러 그레이딩 샵에서 제공하는 무료 영화용 LUT."
     },
     {
       "name": "FreshLuts",
@@ -33,7 +34,9 @@
       "description_zh_tw": "免費 LUT 分享與下載的社群網站。",
       "notes_zh_tw": "社群上傳：請檢查每個 LUT 的使用權。",
       "description_ja": "無料LUTの共有とダウンロードに特化したコミュニティサイト。",
-      "notes_ja": "コミュニティアップロードのため、各LUTの利用権限を確認。"
+      "notes_ja": "コミュニティアップロードのため、各LUTの利用権限を確認。",
+      "description_ko": "무료 LUT 공유 및 다운로드를 위한 커뮤니티 사이트.",
+      "notes_ko": "커뮤니티 업로드이므로 각 LUT의 이용 권리를 확인하세요."
     },
     {
       "name": "Fujifilm Camera Profiles",
@@ -52,7 +55,9 @@
       "description_zh_tw": "開放 DNG/DCP 檔案與 LUT，對應富士膠片模擬。",
       "notes_zh_tw": "檔案採 CC BY-NC-SA 4.0：需署名、分享相同授權、不可轉售。倉儲說明經其處理的照片為您作品，故授權涵蓋檔案而非您的輸出。",
       "description_ja": "富士フイルムフィルムシミュレーションに合わせたオープンDNG/DCPプロファイルとLUT。",
-      "notes_ja": "プロファイルはCC BY-NC-SA 4.0：クレジット、派生物の共有、再販売不可。リポジトリは、これらでグレーディングした写真はユーザーの作品とみなし、ライセンスはプロファイルのみをカバー。"
+      "notes_ja": "プロファイルはCC BY-NC-SA 4.0：クレジット、派生物の共有、再販売不可。リポジトリは、これらでグレーディングした写真はユーザーの作品とみなし、ライセンスはプロファイルのみをカバー。",
+      "description_ko": "Fujifilm 필름 시뮬레이션과 일치하는 오픈 DNG/DCP 프로필 및 LUT.",
+      "notes_ko": "프로필은 CC BY-NC-SA 4.0: 저작자 표시, 동일 조건으로 공유, 재판매 불가. 리포지토리는 이를 활용한 사진은 사용자의 작품이라 하며, 라이선스는 프로필만 적용됩니다."
     },
     {
       "name": "Mixkit Templates",
@@ -65,7 +70,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "description_zh_tw": "免費 After Effects、Premiere、DaVinci 與 Final Cut 範本與轉場。",
-      "description_ja": "無料After Effects、Premiere、DaVinci、Final Cutテンプレートとトランジション。"
+      "description_ja": "無料After Effects、Premiere、DaVinci、Final Cutテンプレートとトランジション。",
+      "description_ko": "무료 After Effects, Premiere, DaVinci, Final Cut 템플릿 및 전환 효과."
     },
     {
       "name": "Motion Array",
@@ -82,7 +88,9 @@
       "description_zh_tw": "高級市場中免費範本、LUT 與預設值區塊。",
       "notes_zh_tw": "免費資源需透過網站免費篩選器與免費帳號存取；免費方案限制每月下載次數。",
       "description_ja": "プレミアムマーケットプレイスの無料テンプレート、LUT、プリセットセクション。",
-      "notes_ja": "無料アセットはサイト内「Free」フィルターと無料アカウントが必要。無料プランには月間ダウンロード上限あり。"
+      "notes_ja": "無料アセットはサイト内「Free」フィルターと無料アカウントが必要。無料プランには月間ダウンロード上限あり。",
+      "description_ko": "프리미엄 마켓플레이스의 무료 템플릿, LUT 및 프리셋 섹션.",
+      "notes_ko": "무료 자산은 사이트 내 무료 필터와 무료 계정이 필요하며, 무료 플랜은 월 다운로드 수를 제한합니다."
     },
     {
       "name": "Velosofy",
@@ -97,7 +105,8 @@
       "license_checked": "2026-10-18",
       "license_source": "https://www.velosofy.com/terms",
       "description_zh_tw": "免費影片範本（AE、Premiere、Sony Vegas）的社群圖書館。",
-      "description_ja": "無料ビデオテンプレート（AE、Premiere、Sony Vegas）のコミュニティライブラリ。"
+      "description_ja": "無料ビデオテンプレート（AE、Premiere、Sony Vegas）のコミュニティライブラリ。",
+      "description_ko": "무료 비디오 템플릿(Adobe After Effects, Premiere, Sony Vegas) 커뮤니티 라이브러리."
     },
     {
       "name": "FootageCrate",
@@ -114,7 +123,9 @@
       "description_zh_tw": "ProductionCrew 免費 VFX 元素、覆蓋層與動作影片。",
       "notes_zh_tw": "免費層級：每日 5 次下載；在限制內允許商用。",
       "description_ja": "ProductionCrewの無料VFX要素、オーバーレイ、アクションフットage。",
-      "notes_ja": "無料プラン：1日5ダウンロード。制限内での商用利用可。"
+      "notes_ja": "無料プラン：1日5ダウンロード。制限内での商用利用可。",
+      "description_ko": "ProductionCrew에서 제공하는 무료 VFX 요소, 오버레이 및 액션 푸티지.",
+      "notes_ko": "무료 티어: 하루 5 다운로드; 제한 내에서 상업적 이용 허용."
     },
     {
       "name": "MotionElements",
@@ -131,7 +142,9 @@
       "description_zh_tw": "市場型平台，設有輪播免費區塊，提供範本、音效與影片。",
       "notes_zh_tw": "免費項目每週輪替；請依個別項目確認授權條款。",
       "description_ja": "テンプレート、SFX、動画を含む無料セクションが週替わりで更新されるマーケットプレイス。",
-      "notes_ja": "無料アイテムは週替わりで更新され、各アイテムのライセンスを確認してください。"
+      "notes_ja": "無料アイテムは週替わりで更新され、各アイテムのライセンスを確認してください。",
+      "description_ko": "템플릿, 사운드 이펙트, 영상 등 무료 섹션이 주기로 교체되는 마켓플레이스입니다.",
+      "notes_ko": "무료 항목은 매주 교체되며, 각 항목의 라이선스를 반드시 확인하세요."
     },
     {
       "name": "Envato Free Files",
@@ -148,7 +161,9 @@
       "description_zh_tw": "Envato Elements 每月輪播免費素材：範本、影片、音訊與字體。",
       "notes_zh_tw": "每月免費檔案採用 Envato 標準授權；請至下載頁面確認。",
       "description_ja": "Envato Elements から毎月更新される無料アセット：テンプレート、動画、音声、フォント。",
-      "notes_ja": "各月の無料ファイルは Envato 標準ライセンスが適用されます。ダウンロードページで確認してください。"
+      "notes_ja": "各月の無料ファイルは Envato 標準ライセンスが適用されます。ダウンロードページで確認してください。",
+      "description_ko": "Envato Elements에서 매월 제공되는 무료 템플릿, 영상, 오디오, 폰트 자산입니다.",
+      "notes_ko": "월간 무료 파일은 Envato 표준 라이선스를 따르며, 다운로드 페이지에서 확인하세요."
     },
     {
       "name": "LUTify.me Free LUTs",
@@ -167,7 +182,9 @@
       "description_zh_tw": "商業 LUT 製作者免費發布的場景參考 LUT，採用 CC BY-SA 4.0。",
       "notes_zh_tw": "CC BY-SA：需署名，且衍生作品須使用相同授權；下載需透過免費 fylm.ai Lite 帳號。",
       "description_ja": "商業 LUT メーカーによるシーン参照 LUT の無料配布。CC BY-SA 4.0 で公開。",
-      "notes_ja": "CC BY-SA：クレジット表記必須、派生作品も同一ライセンス。fylm.ai Lite アカウント経由でダウンロード。"
+      "notes_ja": "CC BY-SA：クレジット表記必須、派生作品も同一ライセンス。fylm.ai Lite アカウント経由でダウンロード。",
+      "description_ko": "상업적 LUT 제작사의 CC BY-SA 4.0 라이선스 하에 공개된 무료 장면 참조 LUT입니다.",
+      "notes_ko": "CC BY-SA: 저작자 표시 필수, 파생작품은 동일한 라이선스 적용. fylm.ai Lite 계정 가입 후 다운로드."
     }
   ]
 }

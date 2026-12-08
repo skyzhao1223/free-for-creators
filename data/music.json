@@ -21,7 +21,9 @@
       "description_zh_tw": "YouTube 提供的免費音樂與音效，可用於影片創作。",
       "notes_zh_tw": "部分曲目需按庫中所示方式精確署名。",
       "description_ja": "YouTube が提供し、動画制作に使える無料音楽と効果音。",
-      "notes_ja": "一部のトラックはライブラリに示された通り正確なクレジット表記が必須。"
+      "notes_ja": "一部のトラックはライブラリに示された通り正確なクレジット表記が必須。",
+      "description_ko": "YouTube에서 비디오 제작에 제공되는 무료 음악 및 사운드 효과입니다.",
+      "notes_ko": "일부 트랙은 라이브러리에서 제시된 대로 정확한 저작자 표시가 필요합니다."
     },
     {
       "name": "Pixabay Music",
@@ -34,7 +36,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "description_zh_tw": "規模龐大且持續成長的免版稅曲目與樂段庫。",
-      "description_ja": "大規模で成長中のロイヤリティフリートラックとループのライブラリ。"
+      "description_ja": "大規模で成長中のロイヤリティフリートラックとループのライブラリ。",
+      "description_ko": "대규모이며 지속적으로 성장하는 로열티 프리 트랙 및 루프 라이브러리입니다."
     },
     {
       "name": "Free Music Archive",
@@ -51,7 +54,9 @@
       "description_zh_tw": "自 WFMU 廣播時期起營運的 Creative Commons 音樂檔案庫。",
       "notes_zh_tw": "可篩選授權；部分曲目為 NonCommercial 或 NoDerivatives。",
       "description_ja": "WFMU ラジオ時代から運営されているクリエイティブ・コモンズ音楽アーカイブ。",
-      "notes_ja": "ライセンスでフィルタリング可能。一部は NonCommercial または NoDerivatives。"
+      "notes_ja": "ライセンスでフィルタリング可能。一部は NonCommercial または NoDerivatives。",
+      "description_ko": "WFMU 라디오 시대부터 운영 중인 크리에이티브 커먼즈 음악 아카이브입니다.",
+      "notes_ko": "라이선스로 필터링 가능하며 일부 트랙은 NonCommercial 또는 NoDerivatives 조건입니다."
     },
     {
       "name": "Incompetech",
@@ -68,7 +73,9 @@
       "description_zh_tw": "Kevin MacLeod 傳奇電影配樂風格音樂庫。",
       "notes_zh_tw": "需顯著署名：\"曲目名稱\" — Kevin MacLeod (incompetech.com)，CC BY 4.0。明確允許用於有收益影片。",
       "description_ja": "ケヴィン・マクローードの伝説的な映画音楽風楽曲ライブラリ。",
-      "notes_ja": "クレジット必須：「曲名」— Kevin MacLeod (incompetech.com)、CC BY 4.0。収益化も明確に許可。"
+      "notes_ja": "クレジット必須：「曲名」— Kevin MacLeod (incompetech.com)、CC BY 4.0。収益化も明確に許可。",
+      "description_ko": "Kevin MacLeod의 영화 음악 스타일 레전드 라이브러리",
+      "notes_ko": "가시적 크레딧 필수: \"Track Title\" — Kevin MacLeod (incompetech.com), CC BY 4.0. 수익화 영상 허용."
     },
     {
       "name": "Bensound",
@@ -85,7 +92,9 @@
       "description_zh_tw": "作曲家 Benjamin Tissot 的流行、原聲與電影感曲目。",
       "notes_zh_tw": "免費授權涵蓋帶署名的線上影片；部分曲目僅限 Pro 版本。",
       "description_ja": "作曲家 Benjamin Tissot のキャッチーなコーポレート・アコースティック・シネマティック楽曲。",
-      "notes_ja": "クレジット付きでオンライン動画利用可。一部楽曲は Pro 限定。"
+      "notes_ja": "クレジット付きでオンライン動画利用可。一部楽曲は Pro 限定。",
+      "description_ko": "Benjamin Tissot 작의 매력적인 기업/아쿠스틱/시네마틱 트랙",
+      "notes_ko": "크레딧 표기 시 온라인 영상 무료 라이선스 적용; 일부 트랙은 Pro 전용."
     },
     {
       "name": "Mixkit Music",
@@ -98,7 +107,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "description_zh_tw": "Envato 免費音樂，適用於影片、串流與播客。",
-      "description_ja": "Envato の無料動画・ストリーム・ポッドキャスト向け楽曲。"
+      "description_ja": "Envato の無料動画・ストリーム・ポッドキャスト向け楽曲。",
+      "description_ko": "Envato의 영상/스트림/팟캐스트용 무료 음악"
     },
     {
       "name": "Uppbeat",
@@ -115,7 +125,9 @@
       "description_zh_tw": "為創作者打造的現代免版稅音樂，含免費月度方案。",
       "notes_zh_tw": "免費帳號有月度下載上限，且需貼上署名連結。",
       "description_ja": "クリエイター向け現代的なロイヤリティフリー音楽、無料月間プランあり。",
-      "notes_ja": "無料アカウントは月間ダウンロード制限あり。クレジットリンク貼り付け必須。"
+      "notes_ja": "無料アカウントは月間ダウンロード制限あり。クレジットリンク貼り付け必須。",
+      "description_ko": "크리에이터를 위한 현대 로열티 프리 음악, 무료 월간 티어 제공",
+      "notes_ko": "무료 계정은 월 다운로드 제한 있으며 크레딧 링크 붙여넣기 필수."
     },
     {
       "name": "Scott Buckley",
@@ -132,7 +144,9 @@
       "description_zh_tw": "以 CC-BY 授權發布的電影級管弦與氛圍音樂庫。",
       "notes_zh_tw": "需在影片說明中署名 Scott Buckley；未署名曾引發 YouTube 版權申訴。",
       "description_ja": "CC-BY ライセンスの映画品質オーケストラ・アンビエントライブラリ。",
-      "notes_ja": "動画説明に Scott Buckley 表記必須。クレジット不足で YouTube 著作権主張が発生した例あり。"
+      "notes_ja": "動画説明に Scott Buckley 表記必須。クレジット不足で YouTube 著作権主張が発生した例あり。",
+      "description_ko": "CC-BY 라이선스의 영화급 오케스트라 및 앰비언트 라이브러리",
+      "notes_ko": "영상 설명에 Scott Buckley 크레딧 필수; 누락 시 YouTube 저작권 주장 발생."
     },
     {
       "name": "Audionautix",
@@ -149,7 +163,9 @@
       "description_zh_tw": "Jason Shaw 免費的搖滾、原聲與電子曲目。",
       "notes_zh_tw": "允許商用，但必須署名 Jason Shaw (audionautix.com)。",
       "description_ja": "Jason Shaw の無料ロック・アコースティック・エレクトロニック楽曲。",
-      "notes_ja": "クレジット（audionautix.com）付与すれば商用利用可。"
+      "notes_ja": "クレジット（audionautix.com）付与すれば商用利用可。",
+      "description_ko": "Jason Shaw의 무료 록/아쿠스틱/전자 트랙",
+      "notes_ko": "Jason Shaw (audionautix.com) 크레딧 제공 시 상업적 이용 허용."
     },
     {
       "name": "Mikael Hellman",
@@ -169,7 +185,9 @@
       "description_zh_tw": "單一作曲家創作的電影感與管弦器樂，CC BY 免費授權。",
       "notes_zh_tw": "每首曲目皆手動核對 YouTube Content ID，頁面標示狀態；已註冊曲目直接移除而非僅標記。部分曲目使用 AI 輔助，各曲目頁面均有說明。",
       "description_ja": "単一作曲家によるシネマティック・オーケストラ・インストゥルメンタル、CC BY 無料。",
-      "notes_ja": "各楽曲は YouTube Content ID で手動チェック済み、ページに明記。登録済み楽曲は削除。一部 AI 使用あり、各楽曲ページに注記。"
+      "notes_ja": "各楽曲は YouTube Content ID で手動チェック済み、ページに明記。登録済み楽曲は削除。一部 AI 使用あり、各楽曲ページに注記。",
+      "description_ko": "단일 작곡가의 시네마틱 오케스트라 인스트루멘탈, CC BY 무료",
+      "notes_ko": "각 트랙 YouTube Content ID 수동 검증 및 표시; 등록 시 제거. 일부 AI 활용, 트랙 페이지에 명시."
     },
     {
       "name": "FreePD",
@@ -182,7 +200,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "description_zh_tw": "跨多種類型的公有領域音樂，零限制。",
-      "description_ja": "多数のジャンルにわたるパブリックドメイン音楽、制限なし。"
+      "description_ja": "多数のジャンルにわたるパブリックドメイン音楽、制限なし。",
+      "description_ko": "다양한 장르 퍼블릭 도메인 음악, 제로 제한"
     },
     {
       "name": "Musopen",
@@ -200,7 +219,9 @@
       "description_zh_tw": "公有領域古典錄音、樂譜與音樂教科書。",
       "notes_zh_tw": "多數錄音為公有領域，但需逐項確認授權條款。",
       "description_ja": "パブリックドメインのクラシック録音・楽譜・音楽教科書。",
-      "notes_ja": "多くの録音がパブリックドメインだが、各項目のライセンスを確認。"
+      "notes_ja": "多くの録音がパブリックドメインだが、各項目のライセンスを確認。",
+      "description_ko": "퍼블릭 도메인 클래식 녹음, 악보 및 음악 교재",
+      "notes_ko": "대부분 녹음이 퍼블릭 도메인이나 항목별 라이선스 반드시 확인."
     },
     {
       "name": "ccMixter",
@@ -213,7 +234,8 @@
       "monetization": "varies",
       "signup": "not-required",
       "description_zh_tw": "以 Creative Commons 授權的社群混音網站。",
-      "description_ja": "クリエイティブ・コモンズライセンス楽曲のコミュニティリミックスサイト。"
+      "description_ja": "クリエイティブ・コモンズライセンス楽曲のコミュニティリミックスサイト。",
+      "description_ko": "Creative Commons 트랙을 활용한 커뮤니티 리믹스 사이트"
     },
     {
       "name": "NoCopyrightSounds (NCS)",
@@ -230,7 +252,9 @@
       "description_zh_tw": "標誌性電子音樂廠牌，創作者遵循使用政策即可免費使用。",
       "notes_zh_tw": "需署名曲目名稱、藝術家與 NCS 連結；政策涵蓋 YouTube 與 Twitch 的有收益內容。",
       "description_ja": "クリエイター向け無料の伝説的エレクトロニック音楽レーベル。",
-      "notes_ja": "曲名・アーティスト・NCS リンク表記必須。収益化 YouTube・Twitch も政策対象。"
+      "notes_ja": "曲名・アーティスト・NCS リンク表記必須。収益化 YouTube・Twitch も政策対象。",
+      "description_ko": "크리에이터가 사용 정책 따를 경우 무료인 이코닉 전자 음악 레이블",
+      "notes_ko": "트랙 제목/아티스트/NCS 링크 크레딧 필수; 수익화 YouTube/Twitch 포함."
     },
     {
       "name": "StreamBeats",
@@ -247,7 +271,9 @@
       "description_zh_tw": "Harris Heller 為串流主量身打造的版權安全音樂庫。",
       "notes_zh_tw": "上架各大串流平台，專為符合 DMCA 安全標準而設計。",
       "description_ja": "ストリーマー向けに特化設計された Harris Heller の著作権安全音楽ライブラリ。",
-      "notes_ja": "主要ストリーミングプラットフォーム対応。DMCA 安全設計。"
+      "notes_ja": "主要ストリーミングプラットフォーム対応。DMCA 安全設計。",
+      "description_ko": "스트리머 전용으로 구축된 Harris Heller 저작권 안전 라이브러리",
+      "notes_ko": "주요 스트리밍 플랫폼 제공; DMCA 안전 설계."
     },
     {
       "name": "Pretzel Rocks",
@@ -265,7 +291,9 @@
       "description_zh_tw": "具備免費方案的串流主專用 DMCA 安全音樂播放器。",
       "notes_zh_tw": "免費方案需在直播時署名；付費方案可移除此要求。",
       "description_ja": "ストリーマー向け DMCA 安全音楽プレイヤー、無料プランあり。",
-      "notes_ja": "無料プランは配信時クレジット必須。有料プランで不要に。"
+      "notes_ja": "無料プランは配信時クレジット必須。有料プランで不要に。",
+      "description_ko": "스트리머용 DMCA 안전 음악 플레이어, 무료 티어 제공",
+      "notes_ko": "무료 티어는 방송 중 저작자 표시 필수; 유료 티어 제거."
     },
     {
       "name": "Purple Planet",
@@ -282,7 +310,9 @@
       "description_zh_tw": "針對小型創作者與非廣播用途的按心情分類免費曲目。",
       "notes_zh_tw": "帶署名即可免費用於 YouTube 與線上影片；其他用途需付費授權。",
       "description_ja": "小規模クリエイター・非放送用途向けのムード別無料楽曲。",
-      "notes_ja": "クレジット付きで YouTube・オンライン動画利用可。他用途は有料ライセンス必要。"
+      "notes_ja": "クレジット付きで YouTube・オンライン動画利用可。他用途は有料ライセンス必要。",
+      "description_ko": "작은 크리에이터와 비방송 용도의 분위기 기반 무료 트랙",
+      "notes_ko": "YouTube/온라인 영상 시 크레딧 제공 무료; 기타 용도는 유료 라이선스 필요."
     },
     {
       "name": "Chosic",
@@ -295,7 +325,8 @@
       "monetization": "varies",
       "signup": "not-required",
       "description_zh_tw": "免費與 CC 音樂聚合平台，提供便捷的授權篩選。",
-      "description_ja": "無料・CC 音楽を集約し、ライセンスフィルター付きの便利なポータル。"
+      "description_ja": "無料・CC 音楽を集約し、ライセンスフィルター付きの便利なポータル。",
+      "description_ko": "무료 및 CC 음악 집계 사이트, 편리한 라이선스 필터 제공"
     },
     {
       "name": "Thematic",
@@ -312,7 +343,9 @@
       "description_zh_tw": "免費歌曲供創作者使用，只需提供簡單的署名連結。",
       "notes_zh_tw": "每首使用的曲目都需在描述中附上署名連結。",
       "description_ja": "クリエイター向け無料楽曲。クレジットリンクの提示を条件に提供。",
-      "notes_ja": "各楽曲使用時に、説明欄にクレジットリンクを記載する必要があります。"
+      "notes_ja": "各楽曲使用時に、説明欄にクレジットリンクを記載する必要があります。",
+      "description_ko": "창작자를 위한 무료 곡. 간단한 저작자 표시 링크만 제공하면 사용 가능.",
+      "notes_ko": "각 트랙 사용 시 설명란에 저작자 표시 링크를 포함해야 합니다."
     },
     {
       "name": "Soundimage.org",
@@ -329,7 +362,9 @@
       "description_zh_tw": "Eric Matyas 免費音樂軌道與紋理圖片；需署名。",
       "notes_zh_tw": "署名頁要求在遊戲/影片/播客描述中標註作者；軌道可免費用於商業專案。",
       "description_ja": "Eric Matyas による無料楽曲とテクスチャ画像。クレジット表記必須。",
-      "notes_ja": "ゲーム・動画・ポッドキャストの説明欄に作者を明記。商用プロジェクトでも利用可。"
+      "notes_ja": "ゲーム・動画・ポッドキャストの説明欄に作者を明記。商用プロジェクトでも利用可。",
+      "description_ko": "Eric Matyas의 무료 음악 트랙과 텍스처 이미지. 저작자 표시 필수.",
+      "notes_ko": "게임/비디오/팟캐스트 설명란에 저자 명기 필요. 상업 프로젝트에도 무료 사용 가능."
     },
     {
       "name": "Ende (formerly Filmmusic.io)",
@@ -346,7 +381,9 @@
       "description_zh_tw": "Sascha Ende 免版稅製作音樂，CC BY 4.0，含商業用途。",
       "notes_zh_tw": "由 filmmusic.io 更名。CC BY 4.0 允許商業使用；下載會開啟「授權票據」步驟，帳號需求未確認。",
       "description_ja": "Sascha Ende によるロイヤリティフリー制作音楽。CC BY 4.0、商用利用可。",
-      "notes_ja": "旧 filmmusic.io。商用利用許可だが、ダウンロード時にライセンス確認ステップあり。登録要否未確認。"
+      "notes_ja": "旧 filmmusic.io。商用利用許可だが、ダウンロード時にライセンス確認ステップあり。登録要否未確認。",
+      "description_ko": "Sascha Ende의 CC BY 4.0 로열티 프리 제작 음악. 상업 이용 포함.",
+      "notes_ko": "filmmusic.io에서 이름 변경. 상업 이용 허용. 다운로드 시 '라이선스 티켓' 단계 발생. 가입 필요 여부 불명확."
     },
     {
       "name": "Tunetank",
@@ -363,7 +400,9 @@
       "description_zh_tw": "免版稅音樂與音效，專為影片創作者；免費層級支援商業專案。",
       "notes_zh_tw": "授權頁允許免費商業使用；請檢查每首軌道的條款，並留意頻道可能需要白名單以避免版權申索。",
       "description_ja": "動画クリエイター向けロイヤリティフリー音楽・効果音。無料プランで商用利用可。",
-      "notes_ja": "ライセンスページで商用利用可と明記。各楽曲の条件を確認し、チャンネルによってはホワイトリスト化が必要。"
+      "notes_ja": "ライセンスページで商用利用可と明記。各楽曲の条件を確認し、チャンネルによってはホワイトリスト化が必要。",
+      "description_ko": "비디오 제작자를 위한 로열티 프리 음악 및 사운드 효과. 무료 계층으로 상업 프로젝트 사용 가능.",
+      "notes_ko": "라이선스 페이지에서 무료 상업 이용 허용. 각 트랙 조건 확인 필요. 채널이 화이트리스트에 등록되지 않으면 저작권 주장이 발생할 수 있음."
     },
     {
       "name": "OVERTURE: A Free Game Music Sampler",
@@ -383,7 +422,9 @@
       "description_zh_tw": "68 首遊戲音樂軌道，Ogg 與可編輯 MIDI，67 首含循環標籤，永久免版稅授權。",
       "notes_zh_tw": "不需署名；適合商業遊戲、影片、串流與應用程式。勿將檔案轉售為素材或註冊至 Content ID。授權：維護者公開倉庫（itch.io 無法存取）。",
       "description_ja": "68 曲のゲーム音楽。Ogg・編集可能 MIDI、67 曲にループタグ付き。永久ロイヤリティフリー。",
-      "notes_ja": "クレジット不要。商用ゲーム・動画・配信・アプリ可。転売禁止、Content ID 登録不可。ライセンスは維持者の公開リポジトリ（itch.io 不可）。"
+      "notes_ja": "クレジット不要。商用ゲーム・動画・配信・アプリ可。転売禁止、Content ID 登録不可。ライセンスは維持者の公開リポジトリ（itch.io 不可）。",
+      "description_ko": "68 개의 게임 음악 트랙. Ogg 및 편집 가능한 MIDI 형식. 67 개는 루프 태그 포함. 영구 로열티 프리 라이선스.",
+      "notes_ko": "저작자 표시 불필요. 상업 게임/비디오/스트리밍/앱에 적합. 파일 자체를 자산으로 재판매하거나 Content ID 에 등록 금지. 라이선스: 유지자의 공개 저장소 (itch.io 접속 불가)."
     },
     {
       "name": "No Kings Music",
@@ -403,7 +444,9 @@
       "description_zh_tw": "免版稅軌道供已完成專案使用；免費選集需透過免費帳號下載。",
       "notes_zh_tw": "僅免費軌道：以免費帳號下載並為完成專案署名。軌道頁面可能增列條款。商業與客戶專案無妨；禁止轉售原始檔案或用於 AI 訓練。",
       "description_ja": "完成プロジェクト向けロイヤリティフリー楽曲。無料アカウントで無料選定をダウンロード。",
-      "notes_ja": "無料楽曲のみ。ダウンロード時にサイトクレジット必須。各楽曲ページに追加条件あり。商用・クライアント利用可。転売・AI 学習不可。"
+      "notes_ja": "無料楽曲のみ。ダウンロード時にサイトクレジット必須。各楽曲ページに追加条件あり。商用・クライアント利用可。転売・AI 学習不可。",
+      "description_ko": "완성된 프로젝트용 로열티 프리 트랙. 무료 계정으로 다운로드 가능한 무료 선택 항목.",
+      "notes_ko": "무료 트랙만 제공. 완료된 프로젝트에서 사이트 저작자 표시 필수. 트랙 페이지별 추가 조건 확인 필요. 상업 및 클라이언트 작업 허용. 원본 파일 재판매 및 AI 학습 불가."
     }
   ]
 }
