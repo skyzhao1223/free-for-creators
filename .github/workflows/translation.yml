@@ -71,7 +71,7 @@ jobs:
               "- This issue is regenerated weekly; it closes itself when the language reaches " +
               "full coverage (the workflow updates it, so please do not edit the numbers by hand)." +
               glossary;
-            const complete = /^Every entry is translated into/.test(report.trim());
+            const complete = report.includes("Every entry is translated into");
             const { data: open } = await github.rest.issues.listForRepo({
               owner, repo, state: "open", per_page: 100,
             });
