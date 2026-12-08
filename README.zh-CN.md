@@ -12,16 +12,16 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-228-blue" alt="228 resources">
+  <img src="https://img.shields.io/badge/resources-229-blue" alt="229 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *链接最近校验于 2026-12-07：183 正常 · 44 需人工确认 · 0 死链。*
 
-> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、228 个资源。
+> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、229 个资源。
 
-**一眼看数据**：168 条 💚 可直接用于货币化内容 · 143 条 ➖ 无需署名 · 181 条 🔓 无需注册 · 37 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：169 条 💚 可直接用于货币化内容 · 144 条 ➖ 无需署名 · 181 条 🔓 无需注册 · 37 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -50,7 +50,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 
 - [音乐](#音乐) — 24 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
 - [音效](#音效) — 17 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
-- [视频素材](#视频素材) — 18 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
+- [视频素材](#视频素材) — 19 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
 - [图片素材](#图片素材) — 33 个资源 · 免费摄影图片，从现代图库到博物馆级公有领域档案。
 - [字体](#字体) — 21 个资源 · 可免费商用的字体，含中日韩字体家族。
 - [图形与图标](#图形与图标) — 50 个资源 · 用于封面、网站、幻灯片与品牌的插画、图标、矢量图与剪贴画。
@@ -143,6 +143,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [DVIDS](https://www.dvidshub.net/) | 美军全球防务行动的公有领域视频与图片。 _含可识别人物时，不得暗示其为你背书。_ | Public Domain (US Government works) | — | 💚 可商用 | — |
 | [Beachfront B-Roll](https://www.beachfrontbroll.com/) | 电影人 Dustin Beckstrand 的免费高清/4K B-roll 片段。 _欢迎署名但不强制；不得作为图库转售。_ | Free (custom) | — | 💚 可商用 | — |
 | [CreatorStock](https://creatorstock.io/) <sup>[@AmxnCode](https://github.com/AmxnCode)</sup> | 创作者拍摄的竖屏视频与图片；免费内容可商用，无需署名。 _免费内容可商用、无需署名；含可识别人物、商标或第三方作品的内容不在授权内，也不能汇编成同类素材服务。下载需注册免费账号。_ | License for Free Content (CreatorStock Terms & Conditions) | — | 💚 可商用 | 🔑 需注册 |
+| [Edgeloop](https://edgeloop.studio/free-hero-video-backgrounds) <sup>[@zacharagones](https://github.com/zacharagones)</sup> | 三段 8 秒无缝 3D 循环视频，适用于网站首屏，提供桌面与手机版本。 _免费样本在加入等候名单后通过邮件发送（只需邮箱，无账号密码）。可署名但非必需；商业与客户项目数量不限。不得转售、分享、放入模板或素材包、用于商标、训练 AI 或发行 NFT。_ | Edgeloop free sample loops licence | — | 💚 可商用 | 🔑 需注册 |
 
 ## 图片素材
 
@@ -392,6 +393,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [@vfseanm](https://github.com/vfseanm)
 - [@jaydenhertz](https://github.com/jaydenhertz)
 - [@AmxnCode](https://github.com/AmxnCode)
+- [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
