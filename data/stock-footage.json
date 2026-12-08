@@ -257,6 +257,24 @@
       "license_source": "https://creatorstock.io/terms",
       "description_zh_tw": "創作者拍攝的垂直影片與照片；免費內容可商用且免署名。",
       "notes_zh_tw": "僅限免費內容：可商用免署名，但排除可辨識人物、商標與第三方藝術；不得彙編競爭素材庫；下載需免費註冊帳號。"
+    },
+    {
+      "name": "Edgeloop",
+      "url": "https://edgeloop.studio/free-hero-video-backgrounds",
+      "description": "Three seamless 8-second 3D video loops for website hero sections, in desktop and phone formats.",
+      "description_zh": "三段 8 秒无缝 3D 循环视频，适用于网站首屏，提供桌面与手机版本。",
+      "license": "Edgeloop free sample loops licence",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "required",
+      "notes": "Free loops are emailed via the free waitlist (email only, no password). Credit optional; unlimited commercial and client work. No resale, sharing, templates, logos, AI training or NFTs.",
+      "notes_zh": "免费样本在加入等候名单后通过邮件发送（只需邮箱，无账号密码）。可署名但非必需；商业与客户项目数量不限。不得转售、分享、放入模板或素材包、用于商标、训练 AI 或发行 NFT。",
+      "submitted_by": "zacharagones",
+      "license_checked": "2026-12-08",
+      "license_source": "https://edgeloop.studio/terms",
+      "description_zh_tw": "三段 8 秒無縫 3D 循環影片，適用於網站首屏，提供桌面與手機版本。",
+      "notes_zh_tw": "免費樣本在加入等候名單後透過郵件寄送（只需電子郵件，無帳號密碼）。可署名但非強制；商業與客戶專案數量不限。不得轉售、分享、放入範本或素材包、用於商標、訓練 AI 或發行 NFT。"
     }
   ]
 }
