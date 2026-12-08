@@ -16,7 +16,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Cannot sell unaltered copies or compile a competing stock service.",
-      "notes_zh": "不得出售未经修改的副本，或搭建竞争性图库服务。"
+      "notes_zh": "不得出售未经修改的副本，或搭建竞争性图库服务。",
+      "description_zh_tw": "Unsplash 授權下的免費高解析度照片庫。",
+      "notes_zh_tw": "不得銷售未修改複製品，亦不得彙編競爭性素材服務。"
     },
     {
       "name": "Pexels",
@@ -27,7 +29,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "免費素材照片，授權條款極為寬鬆。"
     },
     {
       "name": "Pixabay",
@@ -38,7 +41,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "照片、插圖與向量圖，採用單一簡易內容授權。"
     },
     {
       "name": "Burst by Shopify",
@@ -50,7 +54,8 @@
       "contains_cc0": true,
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "面向商業與電子商務的免費攝影作品。"
     },
     {
       "name": "StockSnap.io",
@@ -61,7 +66,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "每週新增 CC0 照片，支援搜尋。"
     },
     {
       "name": "Gratisography",
@@ -74,7 +80,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "No redistribution as stock.",
-      "notes_zh": "不得作为图库二次分发。"
+      "notes_zh": "不得作为图库二次分发。",
+      "description_zh_tw": "Ryan McGuire 拍攝的怪趣免費照片。",
+      "notes_zh_tw": "禁止作為素材庫重新分發。"
     },
     {
       "name": "Kaboompics",
@@ -85,7 +93,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "生活方式與室內攝影，配色風格一致。"
     },
     {
       "name": "Reshot",
@@ -96,7 +105,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "免費照片、圖示與插圖，無需署名。"
     },
     {
       "name": "ISO Republic",
@@ -107,7 +117,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "免費照片與影片，採用簡易自訂授權。"
     },
     {
       "name": "FoodiesFeed",
@@ -118,7 +129,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "免費高解析度食物攝影。"
     },
     {
       "name": "Smithsonian Open Access",
@@ -129,7 +141,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "史密森尼博物館與檔案館的 CC0 圖片。"
     },
     {
       "name": "The Met Open Access",
@@ -140,7 +153,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "大都會藝術博物館的公有領域藝術作品。"
     },
     {
       "name": "Art Institute of Chicago",
@@ -151,7 +165,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "公有領域藝術作品，包含知名印象派名作。"
     },
     {
       "name": "Library of Congress: Free to Use",
@@ -162,7 +177,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "美國歷史與文化主題的公有領域照片集。"
     },
     {
       "name": "British Library on Flickr",
@@ -173,7 +189,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "公有領域書籍插圖、地圖與照片。"
     },
     {
       "name": "rawpixel Public Domain",
@@ -187,7 +204,9 @@
       "monetization": "allowed",
       "signup": "optional",
       "notes": "Free account has a monthly download limit.",
-      "notes_zh": "免费账户每月下载有限额。"
+      "notes_zh": "免费账户每月下载有限额。",
+      "description_zh_tw": "數位化復古藝術、海報與書籍插圖。",
+      "notes_zh_tw": "免費帳號有每月下載限制；商用前請確認個別檔案授權。"
     },
     {
       "name": "Old Book Illustrations",
@@ -198,7 +217,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "公有領域掃描的舊書插圖。"
     },
     {
       "name": "NYPL Digital Collections",
@@ -211,7 +231,8 @@
       "attribution": "varies",
       "monetization": "varies",
       "signup": "not-required",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_zh_tw": "紐約公共圖書館檔案館；可篩選公有領域項目。"
     },
     {
       "name": "Picjumbo",
@@ -222,7 +243,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "Viktor Hanacek 提供的可個人與商用之免費照片。"
     },
     {
       "name": "Negative Space",
@@ -233,7 +255,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "美觀的 CC0 照片，支援搜尋，每週上新。"
     },
     {
       "name": "Skitterphoto",
@@ -244,7 +267,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_zh_tw": "攝影師每日上傳的公有領域照片，全部 CC0。"
     },
     {
       "name": "Life of Pix",
@@ -257,7 +281,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "No mass redistribution as stock.",
-      "notes_zh": "不得批量二次分发为图库。"
+      "notes_zh": "不得批量二次分发为图库。",
+      "description_zh_tw": "Leeroy 廣告公司提供的免費高解析度藝術照片。",
+      "notes_zh_tw": "可商用，但禁止大規模重新分發作為素材庫。"
     },
     {
       "name": "Public Domain Pictures",
@@ -270,7 +296,9 @@
       "monetization": "allowed",
       "signup": "optional",
       "notes": "Some downloads need a free account; no redistributing as stock.",
-      "notes_zh": "部分下载需免费账号；不得作为图库二次分发。"
+      "notes_zh": "部分下载需免费账号；不得作为图库二次分发。",
+      "description_zh_tw": "免費公有領域風格照片庫，另提供高解析度付費層級。",
+      "notes_zh_tw": "部分下載需免費帳號；禁止重新分發作為素材庫。"
     },
     {
       "name": "Cleveland Museum of Art Open Access",
@@ -283,7 +311,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "High-resolution images and the JSON API are both reachable with no account.",
-      "notes_zh": "高分辨率图像与 JSON API 均无需账号即可访问。"
+      "notes_zh": "高分辨率图像与 JSON API 均无需账号即可访问。",
+      "description_zh_tw": "克利夫蘭藝術博物館的藏品圖片與元資料，以 CC0 授權並提供公開 API。",
+      "notes_zh_tw": "高解析度圖片與 JSON API 皆可無需帳號取得。"
     },
     {
       "name": "Rijksmuseum (Amsterdam)",
@@ -297,7 +327,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Rights are stated per object; the museum also waives its own photographic rights over public-domain works.",
-      "notes_zh": "每个作品单独标注权利；博物馆对公有领域作品的翻拍也一并放弃权利。"
+      "notes_zh": "每个作品单独标注权利；博物馆对公有领域作品的翻拍也一并放弃权利。",
+      "description_zh_tw": "荷蘭國家美術館數位化藏品；多數為公有領域，部分為 CC-BY。",
+      "notes_zh_tw": "每件作品權利獨立標示；博物館亦放棄公有領域作品的攝影權。"
     },
     {
       "name": "SMK Open (National Gallery of Denmark)",
@@ -311,7 +343,9 @@
       "monetization": "varies",
       "signup": "not-required",
       "notes": "Only the public-domain works are free; SMK waives its own photographic rights, so those images carry no restrictions.",
-      "notes_zh": "仅公有领域作品可自由使用；SMK 放弃自身翻拍权利，这些图像不受任何限制。"
+      "notes_zh": "仅公有领域作品可自由使用；SMK 放弃自身翻拍权利，这些图像不受任何限制。",
+      "description_zh_tw": "丹麥國家美術館開放存取計畫；約三分之二藏品為公有領域。",
+      "notes_zh_tw": "僅公有領域作品免費；SMK放棄自身攝影權，故這些圖片無限制。"
     },
     {
       "name": "Neurascapes",
@@ -324,7 +358,9 @@
       "monetization": "allowed",
       "signup": "unknown",
       "notes": "Free for commercial use without attribution; you may not resell photos unmodified or compile them into a competing service.",
-      "notes_zh": "可免费商用且无需署名；但不得原样转售照片，也不得汇编成竞争性服务。"
+      "notes_zh": "可免费商用且无需署名；但不得原样转售照片，也不得汇编成竞争性服务。",
+      "description_zh_tw": "免費自然、太空與抽象主題庫存照片，可商用無需許可。",
+      "notes_zh_tw": "商用免署名；不可轉售未修改照片或彙編成競爭服務。"
     },
     {
       "name": "Paris Musees Collections",
@@ -337,7 +373,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Filter results by CC0 (sans restriction) when browsing.",
-      "notes_zh": "检索时可筛选标注 CC0（sans restriction）的作品。"
+      "notes_zh": "检索时可筛选标注 CC0（sans restriction）的作品。",
+      "description_zh_tw": "巴黎博物館線上收藏，公有領域藝術品以 CC0 釋出。",
+      "notes_zh_tw": "瀏覽時可篩選 CC0（無限制）結果。"
     },
     {
       "name": "Getty Open Content Program",
@@ -350,7 +388,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Getty places no restrictions on use and requests only an optional credit line.",
-      "notes_zh": "官方不限制使用，署名非必需（欢迎但非强制）。"
+      "notes_zh": "官方不限制使用，署名非必需（欢迎但非强制）。",
+      "description_zh_tw": "蓋蒂博物館開放存取：高解析公有領域藝術品圖像，無限制。",
+      "notes_zh_tw": "蓋蒂對使用無限制，僅建議提供選填署名。"
     },
     {
       "name": "Pixnio",
@@ -363,7 +403,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Site states images are public domain and free to use.",
-      "notes_zh": "站点声明图片为公有领域，可自由使用。"
+      "notes_zh": "站点声明图片为公有领域，可自由使用。",
+      "description_zh_tw": "公有領域免費照片；無需署名。",
+      "notes_zh_tw": "網站聲稱圖片為公有領域且免費使用。"
     },
     {
       "name": "Magdeleine",
@@ -378,7 +420,9 @@
       "notes": "The site's own summary is \"Free high resolution stock images CC0 and Public Domain\"; its CC0 browse path filters out the rest.",
       "notes_zh": "站点自述为「CC0 与公有领域的高分辨率免费图库」；CC0 浏览路径可筛掉其余。",
       "license_checked": "2026-10-18",
-      "license_source": "https://magdeleine.co/"
+      "license_source": "https://magdeleine.co/",
+      "description_zh_tw": "免費庫存攝影，瀏覽路徑僅顯示 CC0 與公有領域圖片。",
+      "notes_zh_tw": "網站自述為「免費高解析庫存圖片 CC0 與公有領域」；其 CC0 路徑過濾其他。"
     },
     {
       "name": "New Old Stock",
@@ -393,7 +437,9 @@
       "notes": "The site says \"free of known copyright restrictions\" rather than asserting CC0 — accurate for archival photographs whose provenance is not always documented.",
       "notes_zh": "站点的措辞是「不存在已知版权限制」而非 CC0，对档案照片而言这是更准确的表述。",
       "license_checked": "2026-10-18",
-      "license_source": "https://nos.twnsnd.co/"
+      "license_source": "https://nos.twnsnd.co/",
+      "description_zh_tw": "來自公共檔案館的復古照片，免於已知版權限制。",
+      "notes_zh_tw": "網站稱「免於已知版權限制」而非斷言 CC0；對來源未全記錄的檔案照準確。"
     },
     {
       "name": "Picography",
@@ -408,7 +454,9 @@
       "notes": "The site states no attribution is needed and that the photos can be used for any project.",
       "notes_zh": "站点声明无需署名，且可用于任何项目。",
       "license_checked": "2026-10-18",
-      "license_source": "https://picography.co/"
+      "license_source": "https://picography.co/",
+      "description_zh_tw": "CC0 庫存攝影，適用於任何專案。",
+      "notes_zh_tw": "網站說明無需署名，且照片可用於任何專案。"
     }
   ]
 }
