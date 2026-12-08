@@ -14,7 +14,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "required"
+      "signup": "required",
+      "description_ko": "유명 컬러 그레이딩 샵에서 제공하는 무료 영화용 LUT."
     },
     {
       "name": "FreshLuts",
@@ -27,7 +28,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Community uploads: check the usage rights of each LUT.",
-      "notes_zh": "社区上传：请逐个核对使用权限。"
+      "notes_zh": "社区上传：请逐个核对使用权限。",
+      "description_ko": "무료 LUT 공유 및 다운로드를 위한 커뮤니티 사이트.",
+      "notes_ko": "커뮤니티 업로드이므로 각 LUT의 이용 권리를 확인하세요."
     },
     {
       "name": "Fujifilm Camera Profiles",
@@ -42,7 +45,9 @@
       "license_checked": "2026-10-18",
       "license_source": "https://github.com/abpy/FujifilmCameraProfiles",
       "notes": "CC BY-NC-SA 4.0 on the profiles: credit, share derivatives alike, no resale. The repository states photos graded with them are your own work, so the licence covers the profiles, not your output.",
-      "notes_zh": "配置本身为 CC BY-NC-SA 4.0：需署名、演绎作品沿用同一许可、不得转售。仓库说明用它调色产出的照片完全属于你自己，因此该许可约束的是配置文件而非你的成片。"
+      "notes_zh": "配置本身为 CC BY-NC-SA 4.0：需署名、演绎作品沿用同一许可、不得转售。仓库说明用它调色产出的照片完全属于你自己，因此该许可约束的是配置文件而非你的成片。",
+      "description_ko": "Fujifilm 필름 시뮬레이션과 일치하는 오픈 DNG/DCP 프로필 및 LUT.",
+      "notes_ko": "프로필은 CC BY-NC-SA 4.0: 저작자 표시, 동일 조건으로 공유, 재판매 불가. 리포지토리는 이를 활용한 사진은 사용자의 작품이라 하며, 라이선스는 프로필만 적용됩니다."
     },
     {
       "name": "Mixkit Templates",
@@ -53,7 +58,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "무료 After Effects, Premiere, DaVinci, Final Cut 템플릿 및 전환 효과."
     },
     {
       "name": "Motion Array",
@@ -66,7 +72,9 @@
       "monetization": "allowed",
       "signup": "required",
       "notes": "Free assets sit behind the on-site Free filter plus a free account; the free plan caps monthly downloads.",
-      "notes_zh": "免费素材需通过站内 Free 筛选并登录免费账号获取；免费版每月下载有额度上限。"
+      "notes_zh": "免费素材需通过站内 Free 筛选并登录免费账号获取；免费版每月下载有额度上限。",
+      "description_ko": "프리미엄 마켓플레이스의 무료 템플릿, LUT 및 프리셋 섹션.",
+      "notes_ko": "무료 자산은 사이트 내 무료 필터와 무료 계정이 필요하며, 무료 플랜은 월 다운로드 수를 제한합니다."
     },
     {
       "name": "Velosofy",
@@ -79,7 +87,8 @@
       "monetization": "varies",
       "signup": "optional",
       "license_checked": "2026-10-18",
-      "license_source": "https://www.velosofy.com/terms"
+      "license_source": "https://www.velosofy.com/terms",
+      "description_ko": "무료 비디오 템플릿(Adobe After Effects, Premiere, Sony Vegas) 커뮤니티 라이브러리."
     },
     {
       "name": "FootageCrate",
@@ -92,7 +101,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free tier: 5 downloads/day; commercial use allowed within limits.",
-      "notes_zh": "免费档每日 5 次下载；限额内可商用。"
+      "notes_zh": "免费档每日 5 次下载；限额内可商用。",
+      "description_ko": "ProductionCrew에서 제공하는 무료 VFX 요소, 오버레이 및 액션 푸티지.",
+      "notes_ko": "무료 티어: 하루 5 다운로드; 제한 내에서 상업적 이용 허용."
     },
     {
       "name": "MotionElements",
@@ -105,7 +116,9 @@
       "monetization": "varies",
       "signup": "required",
       "notes": "Free items rotate weekly; check the license per item.",
-      "notes_zh": "免费条目每周轮换，逐项核对许可。"
+      "notes_zh": "免费条目每周轮换，逐项核对许可。",
+      "description_ko": "템플릿, 사운드 이펙트, 영상 등 무료 섹션이 주기로 교체되는 마켓플레이스입니다.",
+      "notes_ko": "무료 항목은 매주 교체되며, 각 항목의 라이선스를 반드시 확인하세요."
     },
     {
       "name": "Envato Free Files",
@@ -118,7 +131,9 @@
       "monetization": "allowed",
       "signup": "required",
       "notes": "Each month's free files carry the standard Envato license; check the download page.",
-      "notes_zh": "每月免费文件采用 Envato 标准许可；以下载页为准。"
+      "notes_zh": "每月免费文件采用 Envato 标准许可；以下载页为准。",
+      "description_ko": "Envato Elements에서 매월 제공되는 무료 템플릿, 영상, 오디오, 폰트 자산입니다.",
+      "notes_ko": "월간 무료 파일은 Envato 표준 라이선스를 따르며, 다운로드 페이지에서 확인하세요."
     },
     {
       "name": "LUTify.me Free LUTs",
@@ -133,7 +148,9 @@
       "notes": "CC BY-SA: credit is required and derivatives must carry the same licence. Downloads go through a free fylm.ai Lite account.",
       "notes_zh": "CC BY-SA：需署名，且演绎作品须沿用同一许可。下载需注册免费的 fylm.ai Lite 账号。",
       "license_checked": "2026-10-18",
-      "license_source": "https://lutify.me/free-luts/license"
+      "license_source": "https://lutify.me/free-luts/license",
+      "description_ko": "상업적 LUT 제작사의 CC BY-SA 4.0 라이선스 하에 공개된 무료 장면 참조 LUT입니다.",
+      "notes_ko": "CC BY-SA: 저작자 표시 필수, 파생작품은 동일한 라이선스 적용. fylm.ai Lite 계정 가입 후 다운로드."
     }
   ]
 }

@@ -14,7 +14,8 @@
       "license_family": "site-free",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "프로젝트별 색상 커스터마이징이 가능한 오픈소스 일러스트레이션."
     },
     {
       "name": "Storyset by Freepik",
@@ -27,7 +28,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Always credit Storyset when using the free illustrations; a Flaticon Premium license removes that requirement.",
-      "notes_zh": "使用免费插画时必须署名 Storyset；持有 Flaticon Premium 可免署名。"
+      "notes_zh": "使用免费插画时必须署名 Storyset；持有 Flaticon Premium 可免署名。",
+      "description_ko": "브라우저에서 리스타일 가능한 편집 및 애니메이션 일러스트레이션.",
+      "notes_ko": "무료 일러스트 사용 시 항상 Storyset 크레딧 필수; Flaticon Premium 라이선스면 제외."
     },
     {
       "name": "Humaaans",
@@ -38,7 +41,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "Pablo Stanley 의 인물 중심 믹스앤매치 일러스트레이션 라이브러리."
     },
     {
       "name": "Open Peeps",
@@ -51,7 +55,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://www.openpeeps.com/"
+      "license_source": "https://www.openpeeps.com/",
+      "description_ko": "손으로 그린 인물 일러스트를 장면으로 조립할 수 있는 자료."
     },
     {
       "name": "Open Doodles",
@@ -62,7 +67,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "Pablo Stanley 의 무료 스케치 스타일 도돌 일러스트레이션."
     },
     {
       "name": "DrawKit",
@@ -73,7 +79,8 @@
       "license_family": "mixed",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "제품 및 마케팅을 위한 무료 및 프리미엄 일러스트레이션 팩."
     },
     {
       "name": "ManyPixels Illustration Gallery",
@@ -86,7 +93,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Cannot be resold or redistributed as stock.",
-      "notes_zh": "不得转售或作为图库分发。"
+      "notes_zh": "不得转售或作为图库分发。",
+      "description_ko": "색상 커스터마이징이 가능한 2,000 개 이상의 로열티 프리 일러스트레이션.",
+      "notes_ko": "재판매나 스톡으로의 재배포는 불가."
     },
     {
       "name": "IRA Design",
@@ -97,7 +106,8 @@
       "license_family": "site-free",
       "attribution": "varies",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "자신만의 그라데이션 캐릭터와 배경 일러스트를 직접 제작하세요."
     },
     {
       "name": "Absurd Design",
@@ -110,7 +120,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Check the current license terms for attribution rules.",
-      "notes_zh": "署名要求以当前许可条款为准。"
+      "notes_zh": "署名要求以当前许可条款为准。",
+      "description_ko": "랜딩 페이지용 초현실적 손그림 일러스트레이션 팩.",
+      "notes_ko": "저작자 표시 규칙은 최신 라이선스 약관을 확인하세요."
     },
     {
       "name": "Blush",
@@ -123,7 +135,9 @@
       "monetization": "allowed",
       "signup": "required",
       "notes": "No credit needed. Not allowed: reselling or redistributing the art, or using it as the basis for merchandise.",
-      "notes_zh": "无需署名。但不得转售或再分发插画本身，也不得以其为基础制作周边商品（如直接印在 T 恤上售卖）。"
+      "notes_zh": "无需署名。但不得转售或再分发插画本身，也不得以其为基础制作周边商品（如直接印在 T 恤上售卖）。",
+      "description_ko": "예술가가 만든 일러스트레이션과 무료 컬렉션이 있는 마켓플레이스.",
+      "notes_ko": "크레딧 불필요. 재판매, 재배포, 상품 제작 기반 사용 불가."
     },
     {
       "name": "SVG Repo",
@@ -134,7 +148,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "라이선스 필터가 적용된 50 만 개 이상의 오픈 라이선스 벡터 및 아이콘."
     },
     {
       "name": "Iconify",
@@ -145,7 +160,8 @@
       "license_family": "mixed",
       "attribution": "varies",
       "monetization": "varies",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "100 개 이상의 오픈소스 세트에서 20 만 개 이상의 아이콘을 한곳에서 검색."
     },
     {
       "name": "Feather Icons",
@@ -156,7 +172,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "간결하고 일관된 오픈소스 아이콘 세트."
     },
     {
       "name": "Tabler Icons",
@@ -169,7 +186,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/tabler/tabler-icons/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/tabler/tabler-icons/HEAD/LICENSE",
+      "description_ko": "웹 및 인쇄용으로 5,900 개 이상의 MIT 라이선스 SVG 아이콘."
     },
     {
       "name": "Lucide",
@@ -182,7 +200,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/lucide-icons/lucide/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/lucide-icons/lucide/HEAD/LICENSE",
+      "description_ko": "Feather 의 커뮤니티 유지 포크로, 활발한 개발이 진행 중."
     },
     {
       "name": "Bootstrap Icons",
@@ -193,7 +212,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "프레임워크와 무관하게 사용할 수 있는 무료 SVG 아이콘 라이브러리."
     },
     {
       "name": "bioicons",
@@ -206,7 +226,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Mixed CC0 / CC BY / CC BY-SA / MIT — the BY and BY-SA subsets need credit; each icon's license is listed on site.",
-      "notes_zh": "混合 CC0 / CC BY / CC BY-SA / MIT——其中 BY 与 BY-SA 子集需要署名；站内会标注每个图标的许可。"
+      "notes_zh": "混合 CC0 / CC BY / CC BY-SA / MIT——其中 BY 与 BY-SA 子集需要署名；站内会标注每个图标的许可。",
+      "description_ko": "과학 및 생물학 일러스트용 무료 오픈 라이선스 아이콘 갤러리.",
+      "notes_ko": "CC0/CC BY/CC BY-SA/MIT 혼합. CC BY 및 CC BY-SA는 크레딧 필요. 각 아이콘의 라이선스는 사이트에 명시됨."
     },
     {
       "name": "Flaticon",
@@ -219,7 +241,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free downloads need attribution; Premium removes it and lifts the free-user cap on edited icons per collection.",
-      "notes_zh": "免费下载需署名；Premium 可免署名，并解除免费用户每个合集的可编辑图标上限。"
+      "notes_zh": "免费下载需署名；Premium 可免署名，并解除免费用户每个合集的可编辑图标上限。",
+      "description_ko": "무료 플랜에서 저작자 표시가 필수인 아이콘 카탈로그.",
+      "notes_ko": "무료 다운로드 시 저작자 표시 필수. 프리미엄은 표시 의무 제거 및 수정된 아이콘 수 제한 해제."
     },
     {
       "name": "The Noun Project",
@@ -232,7 +256,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Free-account downloads require attribution; attribution-free downloads are a Noun Pro benefit.",
-      "notes_zh": "免费账号下载需署名；免署名下载属 Noun Pro 付费权益。"
+      "notes_zh": "免费账号下载需署名；免署名下载属 Noun Pro 付费权益。",
+      "description_ko": "모든 아이디어에 맞는 아이콘. 무료 다운로드 시 저작자 표시 필요.",
+      "notes_ko": "무료 계정 다운로드 시 저작자 표시 필수. 저작자 표시가 필요 없는 다운로드는 Noun Pro 구독 혜택."
     },
     {
       "name": "Icons8",
@@ -245,7 +271,9 @@
       "monetization": "conditional",
       "signup": "not-required",
       "notes": "Free tier needs a visible link to icons8.com wherever the asset appears — footer, app About/Settings, game credits or the listing.",
-      "notes_zh": "免费档需在使用处放置可见的 icons8.com 链接——页脚、App 的关于/设置、游戏 Credits 或商品详情页均可。"
+      "notes_zh": "免费档需在使用处放置可见的 icons8.com 链接——页脚、App 的关于/设置、游戏 Credits 或商品详情页均可。",
+      "description_ko": "일관된 아이콘, 일러스트 및 음악 패밀리. 무료 티어는 링크 표시 필요.",
+      "notes_ko": "무료 티어는 자산이 등장하는 모든 곳(푸터, 앱 정보/설정, 게임 크레딧, 리스팅 등)에 icons8.com 링크를 명시해야 함."
     },
     {
       "name": "Heroicons",
@@ -258,7 +286,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/tailwindlabs/heroicons/HEAD/LICENSE",
+      "description_ko": "Tailwind CSS 제작진이 만든 아름다운 손으로 제작한 SVG 아이콘입니다."
     },
     {
       "name": "Phosphor Icons",
@@ -271,7 +300,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/phosphor-icons/phosphor-icons/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/phosphor-icons/phosphor-icons/HEAD/LICENSE",
+      "description_ko": "6 가지 가중치를 가진 유연한 오픈소스 아이콘 패밀리입니다."
     },
     {
       "name": "Iconoir",
@@ -282,7 +312,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "1,600 개 이상의 오픈소스 아이콘 모음입니다."
     },
     {
       "name": "Remix Icon",
@@ -293,7 +324,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "중립 스타일의 오픈소스 시스템 심볼 아이콘입니다."
     },
     {
       "name": "Material Symbols",
@@ -305,7 +337,8 @@
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
-      "linkcheck_js": true
+      "linkcheck_js": true,
+      "description_ko": "Material Icons 의 후속작인 구글의 가변 아이콘 패밀리입니다."
     },
     {
       "name": "Magnific (formerly Freepik)",
@@ -318,7 +351,9 @@
       "monetization": "conditional",
       "signup": "required",
       "notes": "Renamed from Freepik (2026). Free tier needs a visible 'Designed by Freepik' credit link, 10 stock downloads/day; the pricing page also calls the free plan personal-use-only.",
-      "notes_zh": "2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。"
+      "notes_zh": "2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。",
+      "description_ko": "무료 벡터, PSD 및 사진 카탈로그; 무료 플랜은 저작자 표시 필수입니다.",
+      "notes_ko": "2026 년 Freepik 으로 개명. 무료 계정은 'Designed by Freepik' 링크 표시 필수, 일일 10 개 스톡 다운로드 제한, 개인 이용 전용."
     },
     {
       "name": "Vecteezy",
@@ -329,7 +364,8 @@
       "license_family": "site-free",
       "attribution": "required",
       "monetization": "conditional",
-      "signup": "required"
+      "signup": "required",
+      "description_ko": "무료 벡터 및 사진; 무료 플랜은 저작자 표시 필수입니다."
     },
     {
       "name": "3dicons",
@@ -340,7 +376,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "5,000 개 이상의 렌더링된 아이콘을 포함한 오픈소스 3D 아이콘 라이브러리입니다."
     },
     {
       "name": "Openclipart",
@@ -351,7 +388,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "오랜 역사를 가진 커뮤니티 클립아트 라이브러리로, 모든 항목이 CC0 입니다."
     },
     {
       "name": "Simple Icons",
@@ -362,7 +400,8 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "유명 브랜드 및 서비스용 SVG 아이콘; 24px 그리드로 일관된 오픈 데이터셋입니다."
     },
     {
       "name": "Octicons",
@@ -373,7 +412,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "GitHub 의 자체 인터페이스 아이콘; Primer 디자인 시스템 내 SVG 로 공개."
     },
     {
       "name": "Devicon",
@@ -384,7 +424,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "프로그래밍 언어, 프레임워크 및 개발자 도구를 위한 아이콘; 평면 및 워드마크 변형 제공."
     },
     {
       "name": "Boxicons",
@@ -397,7 +438,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "The icons are CC BY 4.0 but the author waives credit: \"Attribution is not required but is appreciated.\" Font files are OFL 1.1, code MIT.",
-      "notes_zh": "图标为 CC BY 4.0，但作者明确免署名：「Attribution is not required but is appreciated」。字体文件为 OFL 1.1，代码 MIT。"
+      "notes_zh": "图标为 CC BY 4.0，但作者明确免署名：「Attribution is not required but is appreciated」。字体文件为 OFL 1.1，代码 MIT。",
+      "description_ko": "일반, 솔리드, 로고 스타일의 오픈소스 웹 아이콘; SVG 및 아이콘 폰트로 제공.",
+      "notes_ko": "CC BY 4.0 이나 저작자 표시 면제. 폰트 파일은 OFL 1.1, 코드는 MIT."
     },
     {
       "name": "Material Design Icons (Pictogrammers)",
@@ -410,7 +453,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/Templarian/MaterialDesign/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/Templarian/MaterialDesign/HEAD/LICENSE",
+      "description_ko": "구글 Material 아이콘의 커뮤니티 유지 확장판; SVG 및 아이콘 폰트로 배포."
     },
     {
       "name": "Font Awesome Free",
@@ -423,7 +467,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Free-tier icons are CC BY 4.0, so credit Font Awesome with a link; the code and fonts are MIT/OFL.",
-      "notes_zh": "免费档图标为 CC BY 4.0，需以链接形式署名 Font Awesome；代码与字体为 MIT/OFL。"
+      "notes_zh": "免费档图标为 CC BY 4.0，需以链接形式署名 Font Awesome；代码与字体为 MIT/OFL。",
+      "description_ko": "오랜 역사를 가진 아이콘 세트; 무료 계정은 솔리드, 일반, 브랜드 스타일 SVG 및 웹폰트 제공.",
+      "notes_ko": "CC BY 4.0 이므로 Font Awesome 링크로 크레딧 필수. 코드 및 폰트는 MIT/OFL."
     },
     {
       "name": "Lucide Animated",
@@ -434,7 +480,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "Lucide 아이콘 세트의 애니메이션 버전. React 컴포넌트와 CSS로 즉시 사용 가능."
     },
     {
       "name": "SVGL",
@@ -445,7 +492,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "커뮤니티가 유지하는 브랜드 및 기술 로고 라이브러리. 깔끔한 복사/붙여넣기 SVG 형식."
     },
     {
       "name": "Use Animations",
@@ -458,7 +506,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Free files are CC BY unless stated otherwise; commercial use in web and mobile apps is explicitly permitted.",
-      "notes_zh": "免费文件除另行说明外均为 CC BY；明确允许在网页与移动应用中商用。"
+      "notes_zh": "免费文件除另行说明外均为 CC BY；明确允许在网页与移动应用中商用。",
+      "description_ko": "웹 및 모바일을 위한 무료 애니메이션 아이콘. Lottie JSON과 React 컴포넌트로 제공.",
+      "notes_ko": "기본적으로 CC BY 라이선스이며, 웹 및 모바일 앱의 상업적 이용이 명시적으로 허용됩니다."
     },
     {
       "name": "typicons.font",
@@ -471,7 +521,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Split licence: font files are SIL OFL 1.1 while the artwork is CC BY-SA, so credit is required.",
-      "notes_zh": "双重许可：字体文件为 SIL OFL 1.1，图形为 CC BY-SA，因此需要署名。"
+      "notes_zh": "双重许可：字体文件为 SIL OFL 1.1，图形为 CC BY-SA，因此需要署名。",
+      "description_ko": "오픈소스 인터페이스 아이콘 세트. 웹폰트와 SVG로 제공되며 분할 라이선스를 따릅니다.",
+      "notes_ko": "폰트는 SIL OFL 1.1, 그래픽은 CC BY-SA로 저작자 표시가 필수입니다."
     },
     {
       "name": "illlustrations",
@@ -482,7 +534,8 @@
       "license_family": "permissive",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required"
+      "signup": "not-required",
+      "description_ko": "일상적인 인간 상황을 묘사한 오픈소스 일러스트레이션 세트. PNG 및 Figma 형식."
     },
     {
       "name": "OpenMoji",
@@ -495,7 +548,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Attribution required; derivative emoji collections must keep the same CC BY-SA terms.",
-      "notes_zh": "必须署名；改编后的 emoji 集合需以相同 CC BY-SA 条款共享。"
+      "notes_zh": "必须署名；改编后的 emoji 集合需以相同 CC BY-SA 条款共享。",
+      "description_ko": "4,000 개 이상의 오픈소스 이모지. SVG 및 PNG 제공, CC BY-SA 4.0 라이선스.",
+      "notes_ko": "저작자 표시 필수이며, 파생 이모지 컬렉션도 동일한 CC BY-SA 조건을 유지해야 합니다."
     },
     {
       "name": "Game-icons.net",
@@ -508,7 +563,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Attribution (link to game-icons.net) is required; icons are free for commercial projects.",
-      "notes_zh": "必须署名（链接 game-icons.net）；可免费用于商业项目。"
+      "notes_zh": "必须署名（链接 game-icons.net）；可免费用于商业项目。",
+      "description_ko": "4,000 개 이상의 무료 게임 아이콘. SVG/PNG 제공, CC BY 3.0 라이선스.",
+      "notes_ko": "game-icons.net 링크를 통한 저작자 표시 필수이며, 상업 프로젝트에서도 무료 사용 가능."
     },
     {
       "name": "Noto Emoji",
@@ -521,7 +578,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "GitHub LICENSE verified as OFL-1.1: free to use and embed including commercially; the font itself may not be sold standalone.",
-      "notes_zh": "GitHub LICENSE 核实为 OFL-1.1：可免费用与嵌入（含商业）；字体本身不得单独售卖。"
+      "notes_zh": "GitHub LICENSE 核实为 OFL-1.1：可免费用与嵌入（含商业）；字体本身不得单独售卖。",
+      "description_ko": "구글의 오픈 이모지 세트. Noto Emoji 폰트와 PNG/SVG 그래픽, SIL OFL 라이선스.",
+      "notes_ko": "상업적 포함 사용 무료이며 폰트 자체는 단독 판매 불가."
     },
     {
       "name": "Twemoji",
@@ -534,7 +593,9 @@
       "monetization": "allowed",
       "signup": "not-required",
       "notes": "Community-maintained fork of Twitter's Twemoji. Artwork requires attribution; the code is MIT.",
-      "notes_zh": "Twitter Twemoji 的社区维护分支；图形需署名，代码为 MIT。"
+      "notes_zh": "Twitter Twemoji 的社区维护分支；图形需署名，代码为 MIT。",
+      "description_ko": "오픈소스 이모지 그래픽 및 라이브러리. CC BY 4.0 그래픽, MIT 코드.",
+      "notes_ko": "Twitter Twemoji의 커뮤니티 포크. 그래픽은 저작자 표시 필요, 코드는 MIT 라이선스."
     },
     {
       "name": "Eva Icons",
@@ -547,7 +608,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/akveo/eva-icons/HEAD/LICENSE.txt"
+      "license_source": "https://raw.githubusercontent.com/akveo/eva-icons/HEAD/LICENSE.txt",
+      "description_ko": "아웃라인 및 필 스타일의 오픈소스 아이콘 세트. SVG, 웹폰트 및 프레임워크 빌드 포함."
     },
     {
       "name": "Ionicons",
@@ -560,7 +622,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/ionic-team/ionicons/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/ionic-team/ionicons/HEAD/LICENSE",
+      "description_ko": "iOS 및 Material 스타일의 아이콘 세트. SVG, 웹폰트 및 프레임워크 컴포넌트로 제공."
     },
     {
       "name": "Radix Icons",
@@ -573,7 +636,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/radix-ui/icons/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/radix-ui/icons/HEAD/LICENSE",
+      "description_ko": "일관된 그리드로 제작된 15x15 아이콘 세트. React 컴포넌트와 SVG 제공."
     },
     {
       "name": "System UIcons",
@@ -588,7 +652,9 @@
       "notes": "The site states its own terms rather than naming a licence: \"Use how you want, without attribution.\"",
       "notes_zh": "站点未指名许可证，而是声明自己的条款：「随意使用，无需署名」。",
       "license_checked": "2026-10-18",
-      "license_source": "https://systemuicons.com/"
+      "license_source": "https://systemuicons.com/",
+      "description_ko": "시스템 및 제품용 아이콘 세트. SVG와 웹폰트로 배포.",
+      "notes_ko": "명시적 라이선스 대신 \"원하는 대로 사용, 저작자 표시 불필요\"라고 명시."
     },
     {
       "name": "UXWing",
@@ -603,7 +669,9 @@
       "notes": "Reselling the icons is not permitted; brand logos and icon names follow a separate section of the licence.",
       "notes_zh": "不允许转售图标；品牌 logo 与图标名称适用许可中的单独条款。",
       "license_checked": "2026-10-18",
-      "license_source": "https://uxwing.com/license/"
+      "license_source": "https://uxwing.com/license/",
+      "description_ko": "여러 스타일의 SVG 및 PNG 다운로드 아이콘 라이브러리와 SVG 에디터 제공.",
+      "notes_ko": "아이콘 재판매 불가이며, 브랜드 로고 및 아이콘 이름은 별도 라이선스 조항 적용."
     },
     {
       "name": "Oreo Doodle Icons",
@@ -619,7 +687,9 @@
       "notes_zh": "免费图标在 GitHub 与 npm（@oreo-design/doodle-icons）上以 MIT 发布；另售的 Pro 图标不在这个条目里。",
       "submitted_by": "nicoletangnan",
       "license_checked": "2026-10-25",
-      "license_source": "https://raw.githubusercontent.com/oreo-design/doodle-icons/main/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/oreo-design/doodle-icons/main/LICENSE",
+      "description_ko": "자신을 그리고 흔들리는 손그림 스타일 SVG 아이콘. 평면 SVG 또는 React 컴포넌트.",
+      "notes_ko": "GitHub 및 npm(@oreo-design/doodle-icons)에서 MIT 라이선스 제공. 유료 Pro 세트는 제외."
     }
   ]
 }

@@ -16,7 +16,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/yeun/open-color/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/yeun/open-color/HEAD/LICENSE",
+      "description_ko": "인터페이스 작업용 13 단계 컬러 스키ーム, CSS, Sass, Less, JSON으로 제공."
     },
     {
       "name": "Nord",
@@ -29,7 +30,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/nordtheme/nord/HEAD/license"
+      "license_source": "https://raw.githubusercontent.com/nordtheme/nord/HEAD/license",
+      "description_ko": "에디터, 터미널, 디자인 툴용 16 컬러 북극 팔레트."
     },
     {
       "name": "Catppuccin",
@@ -42,7 +44,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/catppuccin/catppuccin/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/catppuccin/catppuccin/HEAD/LICENSE",
+      "description_ko": "네 가지 테마의 파스텔 팔레트. 앱, 에디터, 터미널용 커뮤니티 포팅 버전 포함."
     },
     {
       "name": "Radix Colors",
@@ -55,7 +58,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/radix-ui/colors/HEAD/LICENSE"
+      "license_source": "https://raw.githubusercontent.com/radix-ui/colors/HEAD/LICENSE",
+      "description_ko": "인터페이스와 차트에 최적화된 12 단계 색상 스케일. 다크 및 알파 변형 제공."
     },
     {
       "name": "WebGradients",
@@ -70,7 +74,9 @@
       "notes": "The site states free commercial use; the repository carries an MIT licence.",
       "notes_zh": "站点声明可免费商用；代码仓库采用 MIT 许可。",
       "license_checked": "2026-10-17",
-      "license_source": "https://webgradients.com/"
+      "license_source": "https://webgradients.com/",
+      "description_ko": "CSS로 구현된 180 개의 선형 그라데이션. Sketch 및 PSD 다운로드 포함.",
+      "notes_ko": "사이트는 무료 상업 이용을 명시하고 있으며, 저장소는 MIT 라이선스를 따름."
     },
     {
       "name": "uiGradients",
@@ -83,7 +89,8 @@
       "monetization": "allowed",
       "signup": "not-required",
       "license_checked": "2026-10-17",
-      "license_source": "https://raw.githubusercontent.com/ghosh/uiGradients/HEAD/LICENSE.md"
+      "license_source": "https://raw.githubusercontent.com/ghosh/uiGradients/HEAD/LICENSE.md",
+      "description_ko": "각 프리셋에 대해 복사 가능한 CSS 및 SVG를 제공하는 그라데이션 라이브러리."
     }
   ]
 }
