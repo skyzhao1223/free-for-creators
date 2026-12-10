@@ -860,6 +860,28 @@
       "notes_ja": "GitHub・npm（@oreo-design/doodle-icons）は MIT。別途有料の Pro セットは含まれない。",
       "description_ko": "자신을 그리고 흔들리는 손그림 스타일 SVG 아이콘. 평면 SVG 또는 React 컴포넌트.",
       "notes_ko": "GitHub 및 npm(@oreo-design/doodle-icons)에서 MIT 라이선스 제공. 유료 Pro 세트는 제외."
+    },
+    {
+      "name": "FREPNG",
+      "url": "https://frepng.com/",
+      "description": "Free transparent PNG graphics, including Bengali calligraphy, Bangla typography and cultural-event artwork.",
+      "description_zh": "免费透明背景 PNG 图形，含孟加拉书法、孟加拉文排版与节庆主题素材。",
+      "license": "FREPNG Standard Image License",
+      "license_family": "site-free",
+      "attribution": "varies",
+      "monetization": "conditional",
+      "signup": "not-required",
+      "notes": "Credit if image page says so; commercial finished designs free. No resale or standalone redistribution; merchandise, print-on-demand and extractable template assets need written permission.",
+      "notes_zh": "仅当图片页面注明时才需署名；商业成品设计可免费使用。不得转售或单独再分发 PNG；周边商品、按需印刷及可提取的模板素材需书面许可。",
+      "submitted_by": "Moly230",
+      "license_checked": "2026-12-10",
+      "license_source": "https://frepng.com/license/",
+      "description_zh_tw": "免費透明背景 PNG 圖形，含孟加拉書法、孟加拉文排版與節慶主題素材。",
+      "notes_zh_tw": "僅當圖片頁面註明時才需署名；商業成品設計可免費使用。不得轉售或單獨再分發 PNG；周邊商品、隨選列印及可擷取的範本素材需書面許可。",
+      "description_ja": "透明背景のPNGグラフィック。ベンガル書道、ベンガル文字タイポグラフィ、行事向けアートを含む。",
+      "notes_ja": "クレジットは画像ページに指定がある場合のみ必要。商用の完成デザインは無料。PNG単体の転売・再配布は不可。グッズ、プリントオンデマンド、抽出可能なテンプレート素材には書面許可が必要。",
+      "description_ko": "투명 배경 PNG 그래픽. 벵골 서예, 벵골 타이포그래피, 행사용 아트를 제공합니다.",
+      "notes_ko": "이미지 페이지에 명시된 경우에만 출처 표기가 필요하며 상업적 완성물은 무료입니다. PNG 단독 재판매·재배포 금지. 굿즈, 주문제작 인쇄, 추출 가능한 템플릿 자산은 서면 허가가 필요합니다."
     }
   ]
 }
