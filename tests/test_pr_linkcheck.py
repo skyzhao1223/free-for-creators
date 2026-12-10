@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
 
@@ -64,6 +65,39 @@ class HeadPinTests(unittest.TestCase):
     def test_a_local_run_without_the_pin_is_allowed_but_warned(self):
         os.environ["BASE_REF"] = self.sha
         self.assertEqual(pr_linkcheck.assert_head_is_pinned("HEAD"), self.sha)
+
+
+class StrictPublicPRTests(unittest.TestCase):
+    def test_real_checker_rejects_unsafe_url_and_writes_failing_report(self):
+        # Mock only PR object discovery; execute the real checker and URL policy.
+        unsafe = "https://169.254.169.254/latest/meta-data/"
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.dict(os.environ, {"BASE_REF": "base", "PR_REF": "head",
+                                          "PR_REPORT": os.path.join(tmp, "report.md"),
+                                          "GITHUB_OUTPUT": os.path.join(tmp, "output")}), \
+             mock.patch.object(pr_linkcheck, "assert_head_is_pinned"), \
+             mock.patch.object(pr_linkcheck, "urls_at", side_effect=[{}, {unsafe: ("fonts", "Unsafe", False)}]), \
+             mock.patch("linkcheck.socket.getaddrinfo") as dns, \
+             mock.patch("linkcheck.socket.socket") as sock:
+            self.assertEqual(pr_linkcheck.main(), 1)
+            with open(os.path.join(tmp, "report.md"), encoding="utf-8") as f:
+                report = f.read()
+            self.assertIn("1 broken", report)
+            self.assertIn("unsafe URL", report)
+            self.assertIn("non-public", report)
+            dns.assert_not_called()
+            sock.assert_not_called()
+
+    def test_policy_crash_fails_closed_and_is_reported(self):
+        with mock.patch.dict(os.environ, {"BASE_REF": "base", "PR_REF": "head"}), \
+             mock.patch.object(pr_linkcheck, "assert_head_is_pinned"), \
+             mock.patch.object(pr_linkcheck, "urls_at", side_effect=[{}, {"https://example.com/": ("fonts", "Example", False)}]), \
+             mock.patch.object(pr_linkcheck, "check_one", side_effect=RuntimeError("policy failure")) as check, \
+             mock.patch.object(pr_linkcheck, "write_report") as report, \
+             mock.patch.object(pr_linkcheck, "set_output"):
+            self.assertEqual(pr_linkcheck.main(), 1)
+            check.assert_called_once_with("https://example.com/", False, strict_public=True)
+            self.assertIn("cannot establish URL safety", report.call_args.args[0])
 
 
 if __name__ == "__main__":

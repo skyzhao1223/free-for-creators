@@ -75,6 +75,25 @@ class StatsAndDescriptionTests(unittest.TestCase):
         self.assertEqual(stats["open"], 1)
         self.assertEqual(stats["open_mixed"], 1)
 
+    def test_provenance_counts_require_both_date_and_source(self):
+        cats = [category(entries=[
+            dict(GOOD_ENTRY),
+            dict(GOOD_ENTRY, license_checked="2026-10-17"),
+            dict(GOOD_ENTRY, license_checked="2026-10-17", license_source="https://example.com/terms"),
+        ])]
+        stats = build_readme.compute_stats(cats)
+        self.assertEqual(stats["license_recorded"], 1)
+        self.assertEqual(stats["license_unrecorded"], 2)
+        for lang in ("en", "zh"):
+            text = build_readme.T[lang]["provenance"].format(**stats)
+            self.assertIn("1", text)
+            self.assertIn("2", text)
+
+    def test_description_does_not_claim_blanket_verification_or_zero_broken(self):
+        desc = build_readme.repo_description(221)
+        self.assertNotIn("License-verified", desc)
+        self.assertNotIn("0 dead links", desc)
+
     def test_repo_description_carries_the_count_and_fits_github(self):
         desc = build_readme.repo_description(205)
         self.assertIn("205", desc)

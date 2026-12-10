@@ -50,9 +50,9 @@ PAGES_URL = "https://skyzhao1223.github.io/free-for-creators/"
 # advertised 158 while the READMEs said 172). Generated from the same source of truth;
 # the sync-description job in ci.yml PATCHes it back on push to main. Limit: 350 chars.
 REPO_DESCRIPTION = (
-    "🎁 License-verified free assets for creators — {total} resources for music, SFX, "
+    "🎁 License-documented free assets for creators — {total} resources for music, SFX, "
     "footage, photos, fonts, icons, palettes, LUTs, mockups & 3D, each tagged with attribution and "
-    "monetization rules. Weekly CI link-check, 0 dead links. "
+    "monetization rules. Weekly CI link-check. "
     "许可透明的创作者免费素材清单（中英双语）。"
 )
 
@@ -162,6 +162,7 @@ T = {
         "title": "# \U0001f381 Free for Creators",
         "tagline": "> \"Free\" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. {total} resources in {ncat} categories.",
         "glance": "**At a glance:** {monetizable} entries are 💚 safe for monetized content · {no_attribution} need ➖ no attribution · {no_signup} need 🔓 no account · {open} are entirely CC0 / public domain · {open_mixed} more mix in CC0 items (filter per asset).",
+        "provenance": "**Licence provenance:** {license_recorded} entries have a recorded check date and source; {license_unrecorded} do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.",
         "questions_intro": "Every entry answers three questions that decide whether a free asset is actually usable:",
         "q1": "1. **What is the license?** \u2192 the *License* column",
         "q2": "2. **Do I have to credit anyone?** \u2192 the *Attribution* column",
@@ -189,7 +190,7 @@ T = {
             "- [public-apis](https://github.com/public-apis/public-apis) \u2014 free APIs for software projects",
             "- [free-for-dev](https://github.com/ripienaar/free-for-dev) \u2014 free SaaS/PaaS/IaaS tiers for developers",
             "- [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) \u2014 classic stock photo/video collection",
-            "- [GameDev-Resources](https://github.com/Kavex/GameDev-Resources) \u2014 game development resources",
+            "- [magictools](https://github.com/ellisonleao/magictools) \u2014 game development resources; the maintained list GameDev-Resources forked from",
             "- [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) \u2014 design resources for developers",
         ],
         "notes_title": "## Creator field notes",
@@ -214,6 +215,7 @@ T = {
         "title": "# \U0001f381 Free for Creators \u00b7 \u521b\u4f5c\u8005\u514d\u8d39\u7d20\u6750\u6e05\u5355",
         "tagline": "> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。{ncat} 个分类、{total} 个资源。",
         "glance": "**一眼看数据**：{monetizable} 条 💚 可直接用于货币化内容 · {no_attribution} 条 ➖ 无需署名 · {no_signup} 条 🔓 无需注册 · {open} 条整站属 CC0 / 公有领域 · 另有 {open_mixed} 条含 CC0 素材（需逐项筛选）。",
+        "provenance": "**许可核验记录**：{license_recorded} 条有核验日期与来源，{license_unrecorded} 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。",
         "questions_intro": "\u6bcf\u6761\u8d44\u6e90\u90fd\u56de\u7b54\u4e86\u51b3\u5b9a\u300c\u514d\u8d39\u300d\u7d20\u6750\u80fd\u5426\u653e\u5fc3\u7528\u7684\u4e09\u4e2a\u95ee\u9898\uff1a",
         "q1": "1. **\u8bb8\u53ef\u534f\u8bae\u662f\u4ec0\u4e48\uff1f** \u2192 \u770b\u300c\u8bb8\u53ef\u300d\u5217",
         "q2": "2. **\u662f\u5426\u9700\u8981\u7f72\u540d\uff1f** \u2192 \u770b\u300c\u7f72\u540d\u300d\u5217",
@@ -241,7 +243,7 @@ T = {
             "- [public-apis](https://github.com/public-apis/public-apis) \u2014 \u8f6f\u4ef6\u9879\u76ee\u53ef\u7528\u7684\u514d\u8d39 API",
             "- [free-for-dev](https://github.com/ripienaar/free-for-dev) \u2014 \u9762\u5411\u5f00\u53d1\u8005\u7684\u514d\u8d39 SaaS/PaaS/IaaS \u989d\u5ea6",
             "- [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) \u2014 \u7ecf\u5178\u56fe\u5e93/\u89c6\u9891\u7d20\u6750\u5408\u96c6",
-            "- [GameDev-Resources](https://github.com/Kavex/GameDev-Resources) \u2014 \u6e38\u620f\u5f00\u53d1\u8d44\u6e90",
+            "- [magictools](https://github.com/ellisonleao/magictools) \u2014 \u6e38\u620f\u5f00\u53d1\u8d44\u6e90\uff1bGameDev-Resources \u7684\u4e0a\u6e38\uff0c\u4ecd\u5728\u7ef4\u62a4",
             "- [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) \u2014 \u9762\u5411\u5f00\u53d1\u8005\u7684\u8bbe\u8ba1\u8d44\u6e90",
         ],
         "notes_title": "## 创作者使用经历",
@@ -346,16 +348,22 @@ def load_categories():
             if submitted_by is not None and not re.match(r"^[A-Za-z0-9][A-Za-z0-9-]*$", str(submitted_by)):
                 errors.append("%s: submitted_by '%s' is not a bare GitHub username" % (where, submitted_by))
             if e.get("contains_cc0") and e.get("license_family") != "mixed":
-                warnings.append("%s: contains_cc0 is only meaningful with license_family 'mixed' (got '%s')"
-                                % (where, e.get("license_family")))
-            # Cross-field coherence: the family must agree with the monetization column.
+                errors.append("%s: contains_cc0 is true but license_family is %r; a site that "
+                              "mixes CC0 items in with others is 'mixed' by definition"
+                              % (where, e.get("license_family")))
+            # Cross-field coherence: the family must agree with the monetization column. Each
+            # rule here is also an if/then in schema/entry.schema.json (see check_entry.py's
+            # check_coherence, which enforces the same set).
             fam, mon = e.get("license_family"), e.get("monetization")
             if fam == "noncommercial" and mon != "not-allowed":
-                warnings.append("%s: license_family 'noncommercial' but monetization '%s'" % (where, mon))
+                errors.append("%s: license_family is 'noncommercial' but monetization is %r; "
+                              "a non-commercial licence cannot permit commercial use" % (where, mon))
             if mon == "not-allowed" and fam != "noncommercial":
-                warnings.append("%s: monetization 'not-allowed' but license_family '%s'" % (where, fam))
+                errors.append("%s: monetization is 'not-allowed' but license_family is %r; "
+                              "only a non-commercial licence forbids monetized use" % (where, fam))
             if fam == "cc0" and e.get("attribution") == "required":
-                warnings.append("%s: license_family 'cc0' but attribution 'required'" % where)
+                errors.append("%s: license_family is 'cc0' but attribution is 'required'; CC0 "
+                              "waives attribution, so one of the two is wrong" % where)
             url = e.get("url", "")
             if url:
                 if not url.startswith("https://"):
@@ -402,7 +410,10 @@ def load_categories():
 def compute_stats(categories):
     """Aggregate counts for the 'At a glance' README line."""
     entries = [e for c in categories for e in c["entries"]]
+    recorded = sum(bool(e.get("license_checked") and e.get("license_source")) for e in entries)
     return {
+        "license_recorded": recorded,
+        "license_unrecorded": len(entries) - recorded,
         "monetizable": sum(1 for e in entries if e["monetization"] == "allowed"),
         "no_attribution": sum(1 for e in entries if e["attribution"] == "not-required"),
         "no_signup": sum(1 for e in entries if e.get("signup") == "not-required"),
@@ -439,7 +450,7 @@ def cat_desc(c, lang):
     return c["description"]
 
 
-LINKCHECK_STATUS_PATH = Path("linkcheck-status.json")
+LINKCHECK_STATUS_PATH = ROOT / "linkcheck-status.json"
 
 
 def linkcheck_status():
@@ -547,7 +558,10 @@ def render(categories, lang):
         a("")
     a(t["tagline"].format(total=total, ncat=len(categories)))
     a("")
-    a(t["glance"].format(**compute_stats(categories)))
+    stats = compute_stats(categories)
+    a(t["glance"].format(**stats))
+    a("")
+    a(t["provenance"].format(**stats))
     a("")
     a(t["questions_intro"])
     a("")

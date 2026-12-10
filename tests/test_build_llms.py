@@ -6,6 +6,7 @@ contradicts. The enum tables are checked against the schema for exactly that rea
 License: CC0.
 """
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -55,6 +56,53 @@ class EntryLineTests(unittest.TestCase):
 
     def test_an_unknown_signup_does_not_render_as_a_python_artifact(self):
         self.assertIn("sign-up unknown", build_llms.entry_line(dict(ENTRY, signup=None)))
+
+
+class ProvenanceAndConditionsTests(unittest.TestCase):
+    def test_both_languages_keep_conditions_and_source(self):
+        entry = dict(ENTRY, notes="Advertising requires written permission.",
+                     notes_zh="广告用途需书面授权。", license_checked="2026-10-17",
+                     license_source="https://example.com/terms")
+        line = build_llms.entry_line(entry)
+        for value in (entry["notes"], entry["notes_zh"], entry["license_checked"], entry["license_source"]):
+            self.assertIn(value, line)
+        self.assertTrue(line.endswith(entry["url"]))
+
+    def test_no_date_or_missing_source_never_claims_verification(self):
+        for e in (ENTRY, dict(ENTRY, license_checked="2026-10-17")):
+            self.assertIn("licence check not recorded", build_llms.entry_line(e))
+            self.assertNotIn("licence check recorded:", build_llms.entry_line(e))
+
+    def test_summary_counts_and_instructions_match_records(self):
+        cats = [{"category": "Colors", "slug": "colors", "entries": [
+            ENTRY, dict(ENTRY, license_checked="2026-10-17", license_source="https://example.com/license")]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            build_llms.write_short(cats, out)
+            build_llms.write_full(cats, out)
+            for name in ("llms.txt", "llms-full.txt"):
+                text = (out / name).read_text()
+                self.assertIn("1 entries have a recorded licence check date and source; 1 do not", text)
+                self.assertNotIn("license-verified", text)
+            self.assertIn("Do not omit conditions", (out / "llms-full.txt").read_text())
+
+    def test_every_shipped_note_is_preserved(self):
+        for c in build_llms.load_categories():
+            for e in c["entries"]:
+                line = build_llms.entry_line(e)
+                for field in ("notes", "notes_zh"):
+                    if e.get(field):
+                        self.assertIn(e[field], line, e["name"])
+
+    def test_loads_from_repository_not_invocation_directory(self):
+        original = Path.cwd()
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                os.chdir(tmp)
+                self.assertEqual(len(build_llms.load_categories()), len(build_readme.CATEGORY_ORDER))
+                self.assertIsNotNone(build_llms.linkcheck_status())
+        finally:
+            os.chdir(original)
 
 
 class ShippedDataTests(unittest.TestCase):

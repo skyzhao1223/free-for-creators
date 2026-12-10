@@ -26,6 +26,7 @@ jobs:
       - uses: actions/checkout@v7 # base branch only; full history for merge-base
         with:
           fetch-depth: 0
+          persist-credentials: false # untrusted URLs must not gain access to checkout credentials
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

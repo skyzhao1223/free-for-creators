@@ -89,7 +89,17 @@ jobs:
       # throwaway directory proves the Pages payload still assembles, and fails if
       # site/index.html's CAT_COLORS drifts from CATEGORY_ORDER.
       - name: Build site payload
-        run: python scripts/build_site.py --out "${{ runner.temp }}/site-data"
+        run: |
+          python scripts/build_site.py --out site/data
+          python scripts/build_llms.py
+      - name: Share the built site with the browser check
+        if: steps.changes.outputs.responsive_needed != 'false'
+        uses: actions/upload-artifact@v4
+        with:
+          name: responsive-site
+          path: site/
+          if-no-files-found: error
+          retention-days: 1
 
   # Nothing in the build can see this class of bug, and the diff cannot either: a static
   # page is only wrong at a width nobody happened to open. Two shipped. site/all.html's
@@ -114,12 +124,13 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      # Build into site/ itself, the way pages.yml does — not into a throwaway directory.
-      # The interactive page fetches site/data/all.json, and a missing payload renders an
-      # empty state, which cannot overflow: this check would then pass exactly when the
-      # payload was broken. check_responsive.py also refuses to run without it.
-      - name: Build the site payload
-        run: python3 scripts/build_site.py
+      # Missing payloads must fail, not render an empty directory that cannot overflow.
+      # Download only this run's artifact; never select one from another commit/run.
+      - name: Reuse the site payload from the build gate
+        uses: actions/download-artifact@v4
+        with:
+          name: responsive-site
+          path: site/
       - name: Locate a Chrome binary
         id: chrome
         run: |

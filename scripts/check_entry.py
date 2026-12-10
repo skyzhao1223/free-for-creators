@@ -23,9 +23,10 @@ Three modes:
     python3 scripts/check_entry.py --license-audit    which entries' licence wording is
                                                       unverified, or older than a year
 
-The licence audit fails only on entries that *carry* a check date older than the budget.
-Entries with no date are reported as a backlog rather than a failure: they predate the
-field, and inventing a date for them would be worse than admitting there is none.
+The licence audit fails on stale recorded checks (exit 1) or malformed provenance
+(exit 2). Entries with neither date nor source are reported as a backlog, not a failure:
+they predate the field, and inventing a date would be worse than admitting there is none.
+--license-audit --json emits the complete queues for automation.
 
 Candidate file format (a JSON array):
 
@@ -96,6 +97,17 @@ TEXT_FIELDS = ("description", "description_zh", "notes", "notes_zh",
                "description_zh_tw", "notes_zh_tw",
                "description_ja", "notes_ja",
                "description_ko", "notes_ko", "name")
+SIGNUP_UNCERTAINTY = re.compile(
+    # "account unverified" can describe email verification, not download policy.
+    # Require an explicit requirements/need context for that noun.
+    r"\b(?:account\s+(?:requirements?|needs?)|(?:sign[ -]?up|registration)"
+    r"(?:\s+requirements?)?)\s+(?:(?:is|are)\s+)?"
+    r"(?:unverified|unknown|not\s+(?:confirmed|verified)|"
+    r"(?:has|have)\s+not\s+been\s+(?:confirmed|verified))\b"
+    r"|(?:是否需要(?:注册|账号|账户)|(?:注册|账号|账户)(?:要求|需求))"
+    r"(?:尚未|未|无法)(?:验证|确认|核实)",
+    re.IGNORECASE,
+)
 
 
 def check_length_and_chars(entry, where, errors, warnings):
@@ -138,7 +150,9 @@ def check_voice(entry, where, errors):
 
 
 def check_coherence(entry, where, errors, warnings, strict_zh=False):
-    """Cross-field rules the schema cannot express."""
+    """Cross-field rules; each is also an if/then in schema/entry.schema.json so an editor
+    flags it at write time. Enforced here and in build_readme.py because CI runs Python,
+    not a JSON Schema validator."""
     fam = entry.get("license_family")
     mon = entry.get("monetization")
     attr = entry.get("attribution")
@@ -165,9 +179,20 @@ def check_coherence(entry, where, errors, warnings, strict_zh=False):
     if fam == "cc0" and attr == "required":
         errors.append("%s: license_family is 'cc0' but attribution is 'required'; CC0 waives "
                       "attribution, so one of the two is wrong" % where)
+    if mon == "not-allowed" and fam != "noncommercial":
+        errors.append("%s: monetization is 'not-allowed' but license_family is %r; "
+                      "only a non-commercial licence forbids monetized use" % (where, fam))
     if fam == "cc0" and mon not in ("allowed", None):
         warnings.append("%s: license_family is 'cc0' but monetization is %r — worth a second "
                         "look" % (where, mon))
+    # Only explicit uncertainty about registration is checked — "unknown licence" or
+    # another caveat must not change the account verdict. Omitted signup already renders
+    # as unknown; a definite enum contradicting this wording needs a human correction.
+    signup_notes = " ".join(str(entry.get(k) or "") for k in ("notes", "notes_zh"))
+    if entry.get("signup") not in (None, "unknown") and SIGNUP_UNCERTAINTY.search(signup_notes):
+        errors.append("%s: signup=%r contradicts notes saying the account requirement is "
+                      "unverified; record signup='unknown' until it is established"
+                      % (where, entry.get("signup")))
     # Translation gaps are warnings by default and errors under --strict-zh. The default
     # keeps a contributor who cannot write Chinese mergeable; CI opts into strict mode
     # because the shipped data is fully translated and a silent fallback would be a regression.
@@ -317,40 +342,73 @@ def licence_risk(entry):
     return score, ", ".join(reasons) or "no strong claim"
 
 
-def license_audit(max_age_days):
-    """Return (total, checked, missing, stale) for the licence check dates in data/.
+def _license_audit(max_age_days):
+    """Separate absent records, valid historical checks and malformed provenance.
 
-    `missing` is the honest backlog: entries that predate the field, whose licence wording
-    nobody has recorded reading. It is ordered by licence_risk, so the first thing printed is
-    the claim that would hurt most if it were wrong. `stale` is the actionable set — a date
-    that has aged past the budget, which means somebody claimed to have read the source and
-    that claim is now old enough that the source may have changed under it.
+    Checked includes valid stale records: it means a reading was recorded, not that the
+    claim is fresh. Invalid dates/sources cannot make an entry count as checked.
     """
     existing, _, _ = load_existing()
     today = datetime.date.today()
-    checked, missing, stale = 0, [], []
+    checked, missing, stale, invalid = 0, [], [], []
     for entry in existing:
         where = "%s/%s" % (entry.get("_file", "?"), entry.get("name", "?"))
         raw = entry.get("license_checked")
-        if not raw:
+        if not raw and not entry.get("license_source"):
             score, reason = licence_risk(entry)
             missing.append((score, where, reason))
             continue
-        try:
-            when = datetime.date.fromisoformat(str(raw))
-        except ValueError:
-            stale.append((where, str(raw), "unreadable date"))
+        errors = []
+        check_provenance(entry, where, errors)
+        if errors:
+            invalid.append((where, str(raw or ""), "; ".join(errors)))
             continue
+        when = datetime.date.fromisoformat(str(raw))
         checked += 1
         age = (today - when).days
         if age > max_age_days:
             stale.append((where, str(raw), "%d days old" % age))
     missing.sort(key=lambda row: (-row[0], row[1]))
-    return len(existing), checked, missing, stale
+    return len(existing), checked, missing, stale, invalid
 
 
-def report_license_audit(max_age_days, show_all=False):
-    total, checked, missing, stale = license_audit(max_age_days)
+def license_audit(max_age_days):
+    """Legacy four-tuple API; malformed records stay in its failure rows.
+
+    JSON/text reports use the richer scan to distinguish invalid from genuinely stale.
+    """
+    total, checked, missing, stale, invalid = _license_audit(max_age_days)
+    return total, checked, missing, stale + invalid
+
+
+def license_audit_report(max_age_days):
+    """Machine-readable audit, independent of CI's exit-code policy.
+
+    Keep the complete risk-ordered backlog here: consumers can display the first twelve
+    without making the remaining queue disappear. A missing date never claims a check.
+    """
+    total, checked, missing, stale, invalid = _license_audit(max_age_days)
+    return {
+        "total": total,
+        "checked": checked,
+        "unverified_count": len(missing),
+        "stale_count": len(stale),
+        "invalid_count": len(invalid),
+        "invalid": [{"entry": where, "checked": when, "reason": reason}
+                    for where, when, reason in invalid],
+        "unverified": [{"risk": risk, "entry": where, "reason": reason}
+                       for risk, where, reason in missing],
+        "stale": [{"entry": where, "checked": when, "reason": reason}
+                  for where, when, reason in stale],
+    }
+
+
+def report_license_audit(max_age_days, show_all=False, as_json=False):
+    if as_json:
+        report = license_audit_report(max_age_days)
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        return 2 if report["invalid_count"] else 1 if report["stale_count"] else 0
+    total, checked, missing, stale, invalid = _license_audit(max_age_days)
     print("Licence provenance: %d of %d entries carry a check date; %d are an unverified "
           "backlog." % (checked, total, len(missing)))
     if stale:
@@ -372,8 +430,12 @@ def report_license_audit(max_age_days, show_all=False):
             print("  … and %d more, in the same order (add --all-unverified to print every one)"
                   % (len(missing) - 12))
     print("")
-    print("%d stale, %d unverified." % (len(stale), len(missing)))
-    return 1 if stale else 0
+    if invalid:
+        print("Invalid provenance — correct these records before trusting the audit:")
+        for where, when, reason in invalid:
+            print("  %s: %s" % (where, reason))
+    print("%d stale, %d unverified, %d invalid." % (len(stale), len(missing), len(invalid)))
+    return 2 if invalid else 1 if stale else 0
 
 
 def audit_all(offline, strict_zh=False):
@@ -447,10 +509,16 @@ def main():
     ap.add_argument("--all-unverified", action="store_true",
                     help="with --license-audit, print every entry that lacks a check date "
                          "instead of the twelve highest-stakes ones")
+    ap.add_argument("--json", action="store_true",
+                    help="with --license-audit, emit counts and complete queues as JSON")
     args = ap.parse_args()
+    if args.max_age_days < 0:
+        ap.error("--max-age-days must be non-negative")
+    if args.json and not args.license_audit:
+        ap.error("--json requires --license-audit")
 
     if args.license_audit:
-        return report_license_audit(args.max_age_days, args.all_unverified)
+        return report_license_audit(args.max_age_days, args.all_unverified, args.json)
 
     if not args.all and not args.candidates:
         args.all = True

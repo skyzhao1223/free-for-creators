@@ -112,15 +112,16 @@ def main():
         return 0
     set_output("skip", "false")
 
-    print("Checking %d new URL(s)..." % len(added))
+    print("Checking %d new URL(s) (public HTTPS only; proxies disabled)..." % len(added))
     results = []
     with ThreadPoolExecutor(max_workers=6) as ex:
-        futures = [(ex.submit(check_one, url, js), slug, name, url) for slug, name, url, js in added]
+        futures = [(ex.submit(check_one, url, js, strict_public=True), slug, name, url)
+                   for slug, name, url, js in added]
         for fut, slug, name, url in futures:
             try:
                 status, detail = fut.result()
-            except Exception as e:  # never crash the bot
-                status, detail = "blocked", "check crashed: %s" % e
+            except Exception as e:  # fail closed; a policy/transport crash must not pass CI
+                status, detail = "broken", "check crashed (cannot establish URL safety): %s" % e
             results.append((status, slug, name, url, detail))
             print("  [%-7s] %s (%s)" % (status, name, detail), flush=True)
 

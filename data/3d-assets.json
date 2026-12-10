@@ -17,7 +17,11 @@
       "signup": "not-required",
       "description_zh_tw": "100% CC0 HDRIs、PBR 貼圖與 3D 模型。",
       "description_ja": "100% CC0のHDR環境、PBRテクスチャ、3Dモデル。",
-      "description_ko": "100% CC0 HDR 환경, PBR 텍스처 및 3D 모델."
+      "description_ko": "100% CC0 HDR 환경, PBR 텍스처 및 3D 모델.",
+"license_source": "https://polyhaven.com/license",
+      "notes": "Public assets are CC0; sponsor-only Vaults offer temporary early access. Logos, example renders and site text are not included in the asset licence.",
+      "notes_zh": "公开素材为 CC0；赞助者 Vaults 提供暂时的提前访问。网站标志、示例渲染图和文字不属于素材许可范围。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "ambientCG",
@@ -31,7 +35,11 @@
       "signup": "not-required",
       "description_zh_tw": "超過 2,000 種 CC0 PBR 材質，適用於任何遊戲引擎或渲染器。",
       "description_ja": "2,000以上のCC0 PBRマテリアル。あらゆるエンジン・レンダラー対応。",
-      "description_ko": "엔진이나 렌더러에 무관한 2,000 개 이상의 CC0 PBR 소재."
+      "description_ko": "엔진이나 렌더러에 무관한 2,000 개 이상의 CC0 PBR 소재.",
+"license_source": "https://docs.ambientcg.com/license/",
+      "notes": "Public assets are CC0. Patreon offers early access and batch-download conveniences; these paid services are separate from the freely downloadable public assets.",
+      "notes_zh": "公开素材为 CC0。Patreon 提供提前访问和批量下载便利服务，与公开素材的免费下载分开。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "FreePBR",
@@ -116,7 +124,11 @@
       "signup": "not-required",
       "description_zh_tw": "CC0 2D/3D 遊戲資產、UI 套件與音效。",
       "description_ja": "CC0の2D/3Dゲームアセット、UIパック、音声。",
-      "description_ko": "CC0 2D/3D 게임 자산, UI 팩 및 오디오."
+      "description_ko": "CC0 2D/3D 게임 자산, UI 팩 및 오디오.",
+"license_source": "https://kenney.nl/support",
+      "notes": "CC0 applies to game assets on the asset pages, not every tool or product. Free asset packs can be downloaded without donating or creating an account.",
+      "notes_zh": "CC0 适用于素材页面上的游戏素材，不泛指全部工具或产品。免费素材包可跳过捐赠并免注册下载。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "OpenGameArt",
@@ -169,9 +181,9 @@
     },
     {
       "name": "KayKit",
-      "url": "https://kaylousberg.itch.io/",
-      "description": "Themed CC0 asset packs (dungeon, city, nature) for games.",
-      "description_zh": "游戏用主题 CC0 素材包（地牢、城市、自然）。",
+      "url": "https://kaylousberg.com/game-assets/dungeon-remastered",
+      "description": "KayKit Dungeon Remastered's free tier: low-poly dungeon scenery and props for game engines.",
+      "description_zh": "KayKit Dungeon Remastered 免费层：面向游戏引擎的低多边形地牢场景与道具。",
       "license": "CC0",
       "license_family": "cc0",
       "attribution": "not-required",
@@ -179,7 +191,12 @@
       "signup": "not-required",
       "description_zh_tw": "主題式 CC0 遊戲資產包（地牢、城市、自然）。",
       "description_ja": "ゲーム向けCC0アセットパック（ダンジョン、都市、自然など）。",
-      "description_ko": "게임용 테마별 CC0 자산 팩(지하, 도시, 자연)."
+      "description_ko": "게임용 테마별 CC0 자산 팩(지하, 도시, 자연).",
+"signup": "unknown",
+      "license_source": "https://kaylousberg.com/game-assets/dungeon-remastered",
+      "notes": "Only this pack's free tier is listed; other packs and paid extras or collections are outside this entry. Download account requirement unverified.",
+      "notes_zh": "仅收录此素材包的免费层；其他素材包、付费扩展或合集不在本条目范围内。下载是否需要账号尚未核实。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Sketchfab Free Models",
@@ -274,16 +291,22 @@
     {
       "name": "Quaternius",
       "url": "https://quaternius.com/",
-      "description": "Stylish CC0 low-poly packs: animals, dungeons, sci-fi and more.",
-      "description_zh": "风格化 CC0 低多边形素材包：动物、地牢、科幻等。",
-      "license": "CC0",
-      "license_family": "cc0",
+      "description": "Low-poly game asset packs under CC0 or the Quaternius Asset License, depending on the pack.",
+      "description_zh": "低多边形游戏素材包，按包采用 CC0 或 Quaternius Asset License。",
+      "license": "CC0 / Quaternius Asset License (per pack)",
+      "license_family": "mixed",
       "attribution": "not-required",
       "monetization": "allowed",
       "signup": "not-required",
       "description_zh_tw": "風格化 CC0 低多邊形素材包：動物、地牢、科幻等。",
       "description_ja": "スタイリッシュなCC0ローポリパック：動物、ダンジョン、SFなど。",
-      "description_ko": "동물, 던전, SF 등 다양한 주제의 스타일리시 CC0 로우폴리 팩."
+      "description_ko": "동물, 던전, SF 등 다양한 주제의 스타일리시 CC0 로우폴리 팩.",
+"signup": "unknown",
+      "license_source": "https://quaternius.com/license.html",
+      "contains_cc0": true,
+      "notes": "Check each pack: CC0 or QAL. QAL allows commercial projects but forbids standalone asset redistribution. Free Standard tiers differ from paid Source/Pro extras; account requirement unverified.",
+      "notes_zh": "逐包核对 CC0 或 QAL；QAL 允许商用项目，但禁止单独再分发资产。免费 Standard 层与付费 Source/Pro 不同；下载账号要求尚未核实。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "CraftPix Freebies",
@@ -321,7 +344,12 @@
       "description_ja": "Blender、Unity、Unreal、Godot向けのシームレスPBR素材スキャン、すべてCC0。",
       "notes_ja": "テクスチャは各投稿から1つずつダウンロード。バッチフォルダはサポーター向け。",
       "description_ko": "Blender, Unity, Unreal, Godot용 시ーム리스 PBR 마티리얼 스캔, 모두 CC0.",
-      "notes_ko": "텍스처는 각 게시물에서 하나씩 다운로드되며, 후원자에게는 번들 폴더 제공."
+      "notes_ko": "텍스처는 각 게시물에서 하나씩 다운로드되며, 후원자에게는 번들 폴더 제공.",
+"signup": "unknown",
+      "notes": "Free textures download individually; paid supporters get the bulk library and higher-resolution/source files. Download account requirement unverified.",
+      "notes_zh": "免费贴图逐个下载；付费赞助者可获取整库及高分辨率／源文件。下载是否需要账号尚未核实。",
+      "license_source": "https://3dtextures.me/about/",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Open HDRI",
@@ -340,7 +368,11 @@
       "description_ja": "CC0としてリリースされた実写HDRイ、未クリップの線形高解像度形式。",
       "notes_ja": "サイトはCC0でAI生成なし、ログイン不要、広告なしと明記。",
       "description_ko": "실제 촬영된 CC0 HDRIs, 언클립드 선형 고해상도 형식.",
-      "notes_ko": "사이트는 CC0, AI 생성물 없음, 로그인 불필요, 광고 없음을 명시합니다."
+      "notes_ko": "사이트는 CC0, AI 생성물 없음, 로그인 불필요, 광고 없음을 명시합니다.",
+"notes": "The licence states CC0 and no required credit, but also asks acknowledgement in portfolios/redistribution and forbids claiming authorship; read both statements for those uses.",
+      "notes_zh": "许可页声明 CC0、无需署名，但也要求在作品集／再分发场景承认来源，并禁止冒称原创；涉及这些用途请核对两处表述。",
+      "license_source": "https://openhdri.org/license",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "No Emotion HDRs",
@@ -403,8 +435,8 @@
     {
       "name": "cgbookcase",
       "url": "https://www.cgbookcase.com/",
-      "description": "CC0 PBR textures, HDRIs and 3D assets for game engines and 3D rendering.",
-      "description_zh": "CC0 授权的 PBR 贴图、HDRI 与 3D 资源，适用于游戏引擎与渲染。",
+      "description": "CC0 PBR textures for game engines and 3D rendering.",
+      "description_zh": "CC0 授权的 PBR 贴图，适用于游戏引擎与 3D 渲染。",
       "license": "CC0 1.0",
       "license_family": "cc0",
       "attribution": "not-required",
@@ -417,7 +449,12 @@
       "description_ja": "ゲームエンジン・3Dレンダリング向けのCC0 PBRテクスチャ、HDRイ、3Dアセット。",
       "notes_ja": "トップページにCC0明記。テクスチャは商用プロジェクト利用可。",
       "description_ko": "게임 엔진과 3D 렌더링용 CC0 PBR 텍스처, HDRIs 및 3D 자산.",
-      "notes_ko": "홈페이지는 CC0를 명시하며, 텍스처는 상업적 프로젝트에 무료 사용 가능."
+      "notes_ko": "홈페이지는 CC0를 명시하며, 텍스처는 상업적 프로젝트에 무료 사용 가능.",
+"signup": "unknown",
+      "notes": "Textures are CC0; individual downloads and Patreon bulk access are separate. Anonymous ZIP fetch was blocked; account requirement unverified.",
+      "notes_zh": "贴图为 CC0，单个下载与 Patreon 整库访问分开。匿名 ZIP 请求被拒绝；下载是否需要账号尚未核实。",
+      "license_source": "https://www.cgbookcase.com/textures",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Sketchfab",

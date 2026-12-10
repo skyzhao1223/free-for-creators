@@ -61,7 +61,7 @@ from experiences import DISCUSSIONS, ISSUE_FORM, load_notes  # noqa: E402
 # The entry-level diff of data/ between two refs is shared with the PR contract check on
 # purpose: "what changed" must mean the same thing to the changelog and to the gate that
 # allows one entry per pull request, or the changelog would announce edits the gate never saw.
-from check_pr import categories_at, describe_changes  # noqa: E402
+from check_pr import describe_changes  # noqa: E402
 
 ALL_HTML = SITE_DIR / "all.html"
 ALL_HTML_ZH = SITE_DIR / "all.zh-CN.html"
@@ -105,10 +105,10 @@ LABELS = {
     "alt_label": "简体中文版（无 JS）",
     "alt_href": "all.zh-CN.html",
     "last_change": "last data change: ",
-    "meta_desc": ("All %d license-verified free resources for creators in one static, crawlable "
-                  "table: license, attribution, monetization and sign-up per entry."),
-    "og_alt": ("Free for Creators — license-verified free assets for video creators, streamers, "
-               "podcasters, game devs and designers"),
+    "meta_desc": ("All %d free resources for creators in one static, crawlable table: recorded "
+                  "licence claims, provenance, attribution, monetization and sign-up per entry."),
+    "og_alt": ("Free for Creators — free assets with recorded licence claims for video creators, "
+               "streamers, podcasters, game devs and designers"),
     "skip": "Skip to the table",
 }
 
@@ -176,6 +176,7 @@ th { background: #f4f5fa; font-size: 11.5px; text-transform: uppercase; letter-s
 tr:last-child td { border-bottom: 0; }
 td.about { color: #3d4152; }
 td.about em { color: #6b7080; }
+.provenance { display: block; font-size: 12px; margin-top: 4px; overflow-wrap: anywhere; }
 a { color: #5b21b6; }
 a:hover { text-decoration: none; }
 footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e4e6ef;
@@ -293,8 +294,8 @@ def jsonld(categories, total, lastmod):
             {
                 "@type": "ItemList",
                 "name": "Free for Creators — all resources",
-                "description": "License-verified directory of free assets for video creators, "
-                               "streamers, podcasters, game developers, musicians and designers.",
+                "description": "Directory of free assets with recorded licence claims and provenance "
+                               "for video creators, streamers, podcasters, game developers, musicians and designers.",
                 "numberOfItems": total,
                 "itemListElement": items,
             },
@@ -357,6 +358,16 @@ def render_notes_section(categories, notes, lang="en"):
       % (esc(ISSUE_FORM), esc(labels["notes_share"]), esc(DISCUSSIONS), esc(labels["notes_discuss"])))
     a("</section>")
     return out
+
+
+def licence_provenance(entry):
+    """An explicit dated source record, or an honest absence — never a blanket verdict."""
+    checked, source = entry.get("license_checked"), entry.get("license_source")
+    if not checked or not source:
+        return '<span class="provenance">No licence verification record</span>'
+    return ('<span class="provenance">Licence check recorded: <time datetime="%s">%s</time>'
+            ' · <a href="%s" rel="noopener">Source</a></span>'
+            % (esc(checked), esc(checked), esc(source)))
 
 
 def render_all_html(categories, total, lastmod, notes=(), lang="en"):
@@ -429,6 +440,7 @@ def render_all_html(categories, total, lastmod, notes=(), lang="en"):
             note = (e.get("notes_zh") or e.get("notes")) if lang == "zh" else e.get("notes")
             if note:
                 about += " <em>%s</em>" % esc(note)
+            about += licence_provenance(e)
             a("<tr>")
             a('<th scope="row"><a href="%s" rel="noopener">%s</a></th>' % (esc(e["url"]), esc(e["name"])))
             a('<td class="about">%s</td>' % about)
@@ -493,6 +505,77 @@ def feed_entry_title(changes):
     return "%d entry changes in %s" % (len(changes), tail)
 
 
+def git_objects(specs):
+    """Read objects in one process: {spec: (kind, payload, oid_bytes) or None}.
+
+    cat-file frames blobs by byte length, not lines: JSON and binary tree entries may
+    contain newlines. Missing parent/directory objects are normal for early history.
+    """
+    specs = list(dict.fromkeys(specs))
+    if not specs:
+        return {}
+    proc = subprocess.run(
+        ["git", "cat-file", "--batch"], cwd=str(ROOT),
+        input=("\n".join(specs) + "\n").encode("ascii"),
+        capture_output=True, timeout=20, check=True,
+    )
+    data, cursor, objects = proc.stdout, 0, {}
+    for spec in specs:
+        end = data.index(b"\n", cursor)
+        header = data[cursor:end].split()
+        cursor = end + 1
+        if header[-1] == b"missing":
+            objects[spec] = None
+            continue
+        oid, kind, raw_size = header
+        size = int(raw_size)
+        payload = data[cursor:cursor + size]
+        if len(payload) != size or data[cursor + size:cursor + size + 1] != b"\n":
+            raise ValueError("Truncated git object: " + spec)
+        objects[spec] = (kind.decode("ascii"), payload, len(oid) // 2)
+        cursor += size + 1
+    return objects
+
+
+def category_trees(refs):
+    """Read data/ snapshots with two batched Git calls and one decode per blob.
+
+    A raw tree is 'mode name\\0<binary oid>' repeated; directories (such as field
+    notes) stay outside the category store, exactly as in check_pr.categories_at().
+    Hash length comes from each batch header, so SHA-256 repositories work too.
+    """
+    refs = list(dict.fromkeys(refs))
+    trees = git_objects(ref + ":data" for ref in refs)
+    files_by_ref = {}
+    for ref in refs:
+        tree = trees[ref + ":data"]
+        if tree is None or tree[0] != "tree":
+            files_by_ref[ref] = {}
+            continue
+        _, raw, oid_bytes = tree
+        cursor, files = 0, {}
+        while cursor < len(raw):
+            end = raw.index(b"\0", cursor)
+            mode, name = raw[cursor:end].split(b" ", 1)
+            oid = raw[end + 1:end + 1 + oid_bytes]
+            if len(oid) != oid_bytes:
+                raise ValueError("Truncated git tree: " + ref)
+            cursor = end + 1 + oid_bytes
+            if mode != b"40000" and name.endswith(b".json"):
+                files["data/" + name.decode("utf-8")] = oid.hex()
+        files_by_ref[ref] = files
+    blobs = git_objects(oid for files in files_by_ref.values() for oid in files.values())
+    decoded = {}
+    for oid, blob in blobs.items():
+        if blob is not None and blob[0] == "blob":
+            try:
+                decoded[oid] = json.loads(blob[1])
+            except (ValueError, UnicodeError):
+                continue  # malformed historical JSON is not a category snapshot
+    return {ref: {name: decoded[oid] for name, oid in files.items() if oid in decoded}
+            for ref, files in files_by_ref.items()}
+
+
 def data_history(limit=HISTORY_COMMITS):
     """Newest-first [{sha, date, subject, changes}] for commits that touched data/.
 
@@ -503,23 +586,29 @@ def data_history(limit=HISTORY_COMMITS):
     how GitHub will merge it.
     """
     try:
-        log = git("log", "--format=%H%x1f%cs%x1f%s", "-n", str(limit), "--", "data/")
+        log = git("log", "--format=%H%x1f%cs%x1f%s%x1f%P", "-n", str(limit), "--", "data/")
     except Exception:
         return []
     if log.returncode != 0:
         return []
-    commits = []
+    commits, parents = [], {}
     for line in log.stdout.splitlines():
         parts = line.split("\x1f")
-        if len(parts) != 3:
+        if len(parts) != 4:
             continue
         commits.append({"sha": parts[0], "date": parts[1], "subject": parts[2], "changes": []})
+        parents[parts[0]] = parts[3].split()[0] if parts[3] else None
+    try:
+        snapshots = category_trees([ref for c in commits
+                                    for ref in (c["sha"], parents[c["sha"]]) if ref])
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return []
     for commit in commits:
-        try:
-            head_docs = categories_at(commit["sha"])
-            base_docs = categories_at(commit["sha"] + "^")
-        except Exception:
+        parent = parents[commit["sha"]]
+        if parent is None:
             continue  # the root commit has no parent to diff against
+        head_docs = snapshots[commit["sha"]]
+        base_docs = snapshots[parent]
         changes = describe_changes(base_docs, head_docs)
         # To the gate, a brand-new category file is one change and a maintainer's business.
         # To a reader it is however many resources it brings, so the changelog expands it —
@@ -552,7 +641,7 @@ def render_feed(commits, lastmod):
     a('<?xml version="1.0" encoding="utf-8"?>')
     a('<feed xmlns="http://www.w3.org/2005/Atom">')
     a("  <title>Free for Creators — new resources</title>")
-    a("  <subtitle>License-verified free assets added to the directory, with the licence, "
+    a("  <subtitle>Free assets added to the directory, with recorded licence claims, "
       "attribution and monetization terms each one carries.</subtitle>")
     a('  <link rel="alternate" type="text/html" href="%s"/>' % PAGES_URL)
     a('  <link rel="self" type="application/atom+xml" href="%sfeed.xml"/>' % PAGES_URL)

@@ -18,18 +18,20 @@ You can either open an issue with the [Suggest a resource](../../issues/new/choo
    python3 scripts/build_site.py     # site/all.html, site/all.zh-CN.html, site/sitemap.xml, site/data/
    ```
 
-4. Commit the JSON and the regenerated files, then open a PR. CI validates the data against `schema/entry.schema.json`, checks that the READMEs / `site/all.html` / banner counts are all in sync, and a bot link-checks the URLs your PR adds and comments the results on the PR (❌ broken links block the merge; ⚠️ *blocked* means the site refused our bot or needs a human in a browser — verify those once).
+4. Commit the JSON, the two generated READMEs and any changed banner-count HTML, then open a PR. The generated `site/` payload is gitignored and rebuilt by CI/publication — do not force-add it. CI validates the data against `schema/entry.schema.json`, checks the READMEs / banner counts are in sync, builds the website, and a bot link-checks the URLs your PR adds and comments the results on the PR (❌ broken links block the merge; ⚠️ *blocked* means the site refused our bot or needs a human in a browser — verify those once).
 
 ### What CI checks on your PR
 
 Two bots judge a submission, and they judge different things:
+
+The PR new-link checker treats fork-provided URLs as untrusted data. It executes only base-branch code, accepts only public HTTPS destinations on port 443, and revalidates every redirect and actual connection. DNS answers are checked before connecting directly to a validated numeric address, while retaining hostname-based TLS/SNI. Environment/system proxies are disabled for this restricted PR mode; ordinary weekly checks keep their documented proxy behavior. Unsafe destinations fail the PR check rather than being counted as a bot wall.
 
 | Check | Workflow | Enforces |
 | --- | --- | --- |
 | Submission contract | [`pr-contract.yml`](.github/workflows/pr-contract.yml) | **One** entry per PR; a title of the form `[Resource name] -> [Category]` that matches that entry; a body carrying `Link: <the entry's URL>`, an answer to `Is this your product? Yes / No`, and — for an addition or a change to a licence claim — the **verbatim licence wording** and the **page it was read at**, which must match the entry's `license_source`; every checklist box ticked; and a file list limited to `data/**`, the two generated READMEs and `assets/social-preview.html` |
 | New-link check | [`pr-linkcheck.yml`](.github/workflows/pr-linkcheck.yml) | Every URL the PR adds resolves. ❌ broken blocks the merge; ⚠️ *blocked* is a bot wall (403/429/timeout) and needs one human look in a browser |
 
-Then [`ci.yml`](.github/workflows/ci.yml) re-validates the data, re-audits entry quality, checks the READMEs are in sync and rebuilds the site payload. Changes that can affect pages also run the complete headless Chrome breakpoint check. README hand edits still reach the sync gate; only known unrelated documentation is filtered out. Unknown changes, failed diffs and manual dispatches retain full browser coverage.
+Then [`ci.yml`](.github/workflows/ci.yml) re-validates the data, re-audits entry quality, checks the READMEs are in sync and builds the complete site payload once. Changes that can affect pages also run the complete headless Chrome breakpoint check against that same run's uploaded artifact, not a second history build. README hand edits still reach the sync gate; only known unrelated documentation is filtered out. Unknown changes, failed diffs and manual dispatches retain full browser coverage.
 
 **Maintainers and bot accounts are exempt from the contract check**, because a category addition, a `CONTRIBUTING.md` edit and the weekly link-check commit are all legitimate PRs that are not resource submissions. If the file you need to change is outside that list, say so in the PR and a maintainer can merge it.
 
@@ -139,7 +141,7 @@ Single source of truth: `schema/entry.schema.json`. `scripts/build_readme.py` re
 | `license_checked` | optional² | `YYYY-MM-DD` | The date this entry's licence wording was last read at its source. The weekly link check proves a URL resolves; only a human reading the page proves the licence still says what the entry claims. **Required on a new entry** |
 | `license_source` | optional² | `https://…` | The page the wording was read at — the site's terms page, or a repository `LICENSE` file. Must be set whenever `license_checked` is, so every date traces back to what was read |
 
-¹ Not enforced by the validator, but every current entry sets it — please fill it in. `unknown` renders as ❓ on the website, so use it only when you genuinely could not tell.
+¹ Not enforced as required by the validator, but every current entry sets it — please fill it in. `unknown` renders as ❓ on the website, so use it when you genuinely could not tell. Explicit notes such as “account requirement unverified” must pair with `signup: unknown`; the entry gate rejects a definite account verdict contradicting that wording.
 
 ² The two travel together: `scripts/check_entry.py` rejects either one alone, and `--license-audit` splits the rest into *stale* (a date older than the budget — actionable, fails the run) and *unverified* (no date yet — a backlog that is reported, not failed, because entries predating the field have no honest date to carry):
 
@@ -153,7 +155,18 @@ sorts them by what a wrong claim would cost: `[risk 4]` is an entry promising mo
 attribution and CC0 — a claim a reader has no reason to check for themselves — while one marked
 *conditional, credit me* has already sent them to the source. `--all-unverified` prints the
 whole list in that order, and the monthly [`license-audit.yml`](.github/workflows/license-audit.yml)
-run puts the top of it in an issue.
+run puts the top of it in an issue. The audit has a machine-readable mode:
+
+```bash
+python3 scripts/check_entry.py --license-audit --max-age-days 365 --json
+```
+
+It emits the complete risk-ordered queue and separate `stale_count`, `unverified_count`
+and `invalid_count`. `checked` counts valid date/source records, including those now stale.
+Any non-zero queue creates or updates the tracking issue. Backlog alone remains successful;
+stale dates return exit 1, malformed/unpaired/future provenance returns exit 2 and also fails
+the job. A clean report closes the bot's own issue. A crashed or malformed audit report is a
+workflow error, not evidence that the queue is empty. No automation invents check dates.
 
 Entries whose terms cannot be read **stay listed and stay counted**. A bot wall, a licence page
 that only renders in a browser, or no published terms at all is a fact about the *source*, not a
@@ -171,6 +184,19 @@ Semantics we use consistently:
 - `attribution: varies` — some items need credit, some don't.
 - `license_family` — classify the *license*, not the site's marketing: `cc0` = everything is CC0/public domain with no conditions; `permissive` = OSS licenses (MIT/Apache/OFL/ISC/UFL); `cc-by` = Creative Commons attribution/share-alike; `site-free` = the site's own free license (the `attribution` column says whether credit is needed); `mixed` = terms differ per item, or are not uniformly known; `noncommercial` = not free for commercial use (must pair with `monetization: not-allowed`).
 - A `mixed` entry must not claim a blanket `monetization: allowed` unless every license in the mix permits commercial use (e.g. Google Fonts: OFL/Apache/UFL only). If some items are NC or unknown, use `varies`.
+
+## Changing the schema
+
+`schema/entry.schema.json` and `schema/experience.schema.json` are contracts, not editor notes. Several scripts read or restate them, so a schema edit that misses one consumer ships a silent divergence — `tests/test_schema_contract.py` locks the two in agreement and turns that divergence into a red CI run. A schema change is complete only when every item here holds:
+
+- [ ] the schema is edited first, and it is the one place the rule is defined
+- [ ] no field list, enum or length limit is re-hardcoded in `scripts/build_readme.py` or `scripts/check_entry.py` after the edit
+- [ ] `scripts/experiences.py` constants (langs, title/body/tag bounds, required/optional fields, slug/handle/date patterns) still match `schema/experience.schema.json`
+- [ ] every enum value has a label in `ATTR_DISPLAY` / `MON_DISPLAY` / `SIGNUP_DISPLAY` (`scripts/build_readme.py`, both languages) and in `ATTRIBUTION` / `MONETIZATION` / `SIGNUP` (`scripts/build_llms.py`)
+- [ ] every cross-field rule is an `if`/`then` in `schema/entry.schema.json` and remains an error in both `scripts/build_readme.py` and `scripts/check_entry.py` — CI runs Python, not a JSON Schema validator
+- [ ] `python3 -m unittest discover -s tests -t .` and `python3 scripts/build_readme.py --validate-only` both pass
+
+[Adding a category](#adding-a-category) is the same checklist plus a slot in `CATEGORY_ORDER` and a colour in `CAT_COLORS`.
 
 ## Credits
 
@@ -296,11 +322,13 @@ All seven outputs are **gitignored** and regenerated by the [Pages workflow](.gi
 - `site/all.html` — a fully static, no-JavaScript mirror of every entry, because `index.html` renders client-side and a crawler that does not run JavaScript would otherwise see an empty directory. It carries the `ItemList`/`Dataset` JSON-LD with live counts. `site/all.zh-CN.html` is the same mirror rendered from the `*_zh` fields, with its own canonical URL and reciprocal `hreflang` links.
 - `site/sitemap.xml` — both URLs, with `<lastmod>` taken from the last commit that touched `data/`.
 - `site/llms.txt` — the [llmstxt.org](https://llmstxt.org) summary: what the directory is, the derived counts, the last link-check date, where the JSON lives, and how to cite an entry (name the license and attribution rule, link the resource — not us).
-- `site/llms-full.txt` — every entry in one file as `license | attribution | monetized | sign-up | URL`, so a model can quote a column without fetching anything. `build_llms.py` imports `build_readme`, so the counts cannot drift from the READMEs.
+- `site/llms-full.txt` — every entry in one file as `license | attribution | monetized | sign-up | conditions (en/zh, when supplied) | recorded licence check / source | URL`. Limits such as paid advertising permission or platform restrictions are preserved, not reduced to “conditional”. Missing provenance is explicit. `build_llms.py` uses the same validated category loader as `build_readme`, so the counts cannot drift from the READMEs.
 - `site/changelog.html` — every entry added, corrected or removed, newest first, derived from the commits that touched `data/`. It reuses the PR contract's entry diff (`scripts/check_pr.py`), so "what changed" means the same thing to the changelog and to the gate.
 - `site/feed.xml` — the same history as an Atom feed, capped at the last 50 changes, for anyone who would rather subscribe to a directory that grows a few entries a week than re-read it.
 
 These are deliberately *not* committed: `all.html` and `sitemap.xml` embed that `lastmod`, and the commit which regenerates them is itself a commit touching `data/` — a checked-in copy could never agree with what CI computes, so every data change would fail its own sync check. The `llms*.txt` pair embeds today's counts for the same reason. Only `index.html`, `404.html` and `robots.txt` are hand-maintained, and `robots.txt` points crawlers at the llms pair.
+
+The table view exposes licence conditions through keyboard/touch-operable disclosure controls, not hover-only tooltips. Both table and card views link the recorded licence source and date; absent provenance is labelled as unrecorded. The README and text exports distinguish recorded licence checks from automated link checks. A recorded date is historical evidence, not a promise that today's terms are unchanged. Failed directory loads keep an explicit error across view/language/theme changes, with a retry and the static-table fallback.
 
 Run `python3 scripts/build_site.py --check` any time to find out whether your local `site/` preview has gone stale. The script also fails if `CAT_COLORS` in `site/index.html` does not cover every slug in `CATEGORY_ORDER` — that map is the one site-side constant you must update by hand when adding a category.
 

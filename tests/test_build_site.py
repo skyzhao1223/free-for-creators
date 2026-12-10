@@ -8,7 +8,10 @@ License: CC0.
 """
 import json
 import sys
+import subprocess
+import tempfile
 import unittest
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -191,6 +194,111 @@ class ShippedDataIntegrationTests(unittest.TestCase):
 
     def test_social_preview_png_size_is_read_from_the_file(self):
         self.assertEqual(build_site.png_size(build_site.SOCIAL_PNG_SRC), (1280, 640))
+
+
+class BatchedHistoryTests(unittest.TestCase):
+    def test_real_history_uses_at_most_three_git_processes(self):
+        original = subprocess.run
+        calls = []
+        def tracked(*args, **kwargs):
+            calls.append(args[0])
+            return original(*args, **kwargs)
+        with patch.object(subprocess, "run", tracked):
+            commits = build_site.data_history(limit=25)
+        self.assertTrue(commits)
+        self.assertLessEqual(len(calls), 3, calls)
+        self.assertEqual(sum(c[1] == "cat-file" for c in calls), 2)
+
+    def test_snapshots_match_the_original_category_reader(self):
+        import check_pr
+        refs = build_site.git("log", "-2", "--format=%H", "--", "data/").stdout.splitlines()
+        refs = [ref for sha in refs for ref in (sha, sha + "^")]
+        got = build_site.category_trees(refs)
+        for ref in refs:
+            self.assertEqual(got[ref], check_pr.categories_at(ref))
+
+    def test_batch_decode_respects_binary_lengths_and_missing_objects(self):
+        blob = b'{"multiline":\n "value"}\n'
+        raw = b"a" * 40 + b" blob " + str(len(blob)).encode() + b"\n" + blob + b"\n"
+        raw += b"missing:data missing\n"
+        result = subprocess.CompletedProcess([], 0, stdout=raw, stderr=b"")
+        with patch.object(subprocess, "run", return_value=result) as run:
+            objects = build_site.git_objects(["a" * 40, "missing:data", "a" * 40])
+        self.assertEqual(objects["a" * 40], ("blob", blob, 20))
+        self.assertIsNone(objects["missing:data"])
+        self.assertEqual(run.call_args.kwargs["input"].count(b"\n"), 2)
+
+    def test_truncated_batch_output_is_rejected(self):
+        result = subprocess.CompletedProcess([], 0, stdout=b"a blob 100\nshort\n", stderr=b"")
+        with patch.object(subprocess, "run", return_value=result):
+            with self.assertRaises(ValueError):
+                build_site.git_objects(["a"])
+
+    def test_temp_history_preserves_add_correct_remove_and_ignores_field_notes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.run(["git", *args], cwd=root, check=True,
+                                      capture_output=True, text=True).stdout.strip()
+            git("init", "-q")
+            git("config", "user.name", "test")
+            git("config", "user.email", "test@example.com")
+            git("config", "commit.gpgsign", "false")
+            (root / "initial").write_text("root has no data")
+            git("add", ".")
+            git("commit", "-qm", "root")
+            data = root / "data"
+            data.mkdir()
+            doc = {"category": "Fonts", "entries": [{"name": "A", "url": "https://a/"}]}
+            (data / "fonts.json").write_text(json.dumps(doc))
+            git("add", ".")
+            git("commit", "-qm", "add category")
+            doc["entries"][0]["notes"] = "Credit required"
+            (data / "fonts.json").write_text(json.dumps(doc))
+            git("add", ".")
+            git("commit", "-qm", "correct licence")
+            (data / "experiences").mkdir()
+            (data / "experiences/notes.json").write_text('{"notes":[]}')
+            git("add", ".")
+            git("commit", "-qm", "field notes only")
+            (data / "fonts.json").unlink()
+            git("add", "-u")
+            git("commit", "-qm", "remove category")
+            with patch.object(build_site, "ROOT", root):
+                commits = build_site.data_history()
+            self.assertEqual([c["subject"] for c in commits],
+                             ["remove category", "correct licence", "add category"])
+            self.assertEqual([c["changes"][0]["kind"] for c in commits],
+                             ["removed", "corrected", "added"])
+            self.assertTrue(all(c["changes"][0]["category"] == "Fonts" for c in commits))
+
+
+class LicenceProvenanceTests(unittest.TestCase):
+    def test_missing_or_partial_record_is_not_described_as_verified(self):
+        for entry in ({}, {"license_checked": "2026-01-01"},
+                      {"license_source": "https://example.com/license"}):
+            html = build_site.licence_provenance(entry)
+            self.assertIn("No licence verification record", html)
+            self.assertNotIn("<time", html)
+
+    def test_record_displays_the_actual_date_and_escaped_source(self):
+        html = build_site.licence_provenance({"license_checked": "2026-01-01",
+                                             "license_source": 'https://example.com/?x=1&y="2"'})
+        self.assertIn('<time datetime="2026-01-01">2026-01-01</time>', html)
+        self.assertIn('href="https://example.com/?x=1&amp;y=&quot;2&quot;"', html)
+        self.assertIn("Licence check recorded", html)
+
+    def test_static_page_and_jsonld_do_not_claim_blanket_verification(self):
+        cats = build_site.load_categories()
+        total = sum(len(c["entries"]) for c in cats)
+        html = build_site.render_all_html(cats, total, "2026-01-01")
+        entries = [e for c in cats for e in c["entries"]]
+        recorded = sum(bool(e.get("license_checked") and e.get("license_source")) for e in entries)
+        self.assertEqual(html.count("Licence check recorded:"), recorded)
+        self.assertEqual(html.count("No licence verification record"), total - recorded)
+        self.assertNotIn("license-verified", html.lower())
+        self.assertNotIn("license-verified", json.dumps(build_site.jsonld(cats, total, "2026-01-01")).lower())
+        self.assertNotIn("license-verified", build_site.render_feed(COMMITS, "2026-01-01").lower())
 
 
 if __name__ == "__main__":

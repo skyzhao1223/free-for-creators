@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6fb">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#07070f">
-<title>Free for Creators — license-verified free assets for creators</title>
+<title>Free for Creators — free assets with license details for creators</title>
 <meta name="description" content="Interactive directory of free resources for video creators, streamers, podcasters, game devs and designers — filter by license, attribution and monetization. 许可透明的创作者免费素材清单。">
 <link rel="canonical" href="https://skyzhao1223.github.io/free-for-creators/">
 <link rel="alternate" type="application/atom+xml" title="New resources" data-i18n-title="atom_title" href="feed.xml">
@@ -15,10 +15,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Free for Creators","alternateName":"创作者免费素材清单","url":"https://skyzhao1223.github.io/free-for-creators/","inLanguage":["en","zh-CN"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://skyzhao1223.github.io/free-for-creators/#q={search_term_string}"},"query-input":"required name=search_term_string"}},
-{"@type":"Dataset","name":"Free for Creators","description":"License-verified directory of free assets for video creators, streamers, podcasters, game developers, musicians and designers. Each entry records license, attribution, monetization and sign-up facts.","url":"https://skyzhao1223.github.io/free-for-creators/all.html","license":"https://creativecommons.org/publicdomain/zero/1.0/","keywords":"free assets, CC0, public domain, stock footage, stock photos, music, sound effects, fonts, icons, 3D, mockups, LUTs","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://skyzhao1223.github.io/free-for-creators/data/all.json"}}
+{"@type":"Dataset","name":"Free for Creators","description":"Directory with recorded license details of free assets for video creators, streamers, podcasters, game developers, musicians and designers. Each entry records license, attribution, monetization and sign-up facts.","url":"https://skyzhao1223.github.io/free-for-creators/all.html","license":"https://creativecommons.org/publicdomain/zero/1.0/","keywords":"free assets, CC0, public domain, stock footage, stock photos, music, sound effects, fonts, icons, 3D, mockups, LUTs","distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://skyzhao1223.github.io/free-for-creators/data/all.json"}}
 ]}
 </script>
-<meta property="og:title" content="Free for Creators — license-verified free assets">
+<meta property="og:title" content="Free for Creators — free assets with license details">
 <meta property="og:description" content="Interactive directory of free resources for creators — filter every entry by license, attribution and monetization. 许可透明的创作者免费素材清单。">
 <!-- og:image is served from the Pages domain, not raw.githubusercontent.com: some
      social crawlers (Twitter/X in particular) fetch raw URLs unreliably. The file is
@@ -27,12 +27,12 @@
 <meta property="og:image" content="https://skyzhao1223.github.io/free-for-creators/social-preview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="Free for Creators — license-verified free assets for video creators, streamers, podcasters, game devs and designers">
+<meta property="og:image:alt" content="Free for Creators — free assets with license details for video creators, streamers, podcasters, game devs and designers">
 <meta property="og:url" content="https://skyzhao1223.github.io/free-for-creators/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://skyzhao1223.github.io/free-for-creators/social-preview.png">
-<meta name="twitter:image:alt" content="Free for Creators — license-verified free assets for video creators, streamers, podcasters, game devs and designers">
+<meta name="twitter:image:alt" content="Free for Creators — free assets with license details for video creators, streamers, podcasters, game devs and designers">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="0.9em" font-size="90">🎁</text></svg>'>
 <script>
   // Dark is the signature look; explicit user choice (toggle) is persisted.
@@ -299,7 +299,12 @@ table.tbl { width: 100%; border-collapse: collapse; min-width: 900px; }
 .c-name { max-width: 300px; }
 .c-name a { font-weight: 650; color: var(--fg); text-decoration: none; font-size: 12.5px; vertical-align: middle; margin-left: 8px; }
 .c-name a:hover { color: var(--accent); }
-.c-note { cursor: help; color: var(--muted); font-size: 10px; margin-left: 6px; border-bottom: 1px dotted var(--muted); vertical-align: middle; }
+.entry-details { margin-top: 4px; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.entry-details summary { cursor: pointer; }
+.entry-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.entry-details p { margin-top: 4px; }
+.license-audit { display: block; font-size: 10.5px; color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
+.c-name .license-audit a { font-size: inherit; color: var(--accent); margin-left: 0; }
 .c-cat { font-size: 11px; color: var(--muted); white-space: nowrap; }
 .c-lic { max-width: 210px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 11px var(--mono); color: var(--muted); }
 .c-st { font: 600 11px var(--mono); white-space: nowrap; }
@@ -636,8 +641,8 @@ const CAT_COLORS_LIGHT = {
 
 const I18N = {
   en: {
-    tagline: "License-verified free assets for creators — music, footage, photos, fonts, icons, palettes, LUTs, mockups, 3D.",
-    stat_mono: (n, c) => n + " resources · " + c + " categories · <b>CI-verified weekly</b>",
+    tagline: "Free assets with license details for creators — music, footage, photos, fonts, icons, palettes, LUTs, mockups, 3D.",
+    stat_mono: (n, c) => n + " resources · " + c + " categories · <b>links checked weekly</b>",
     search_ph: "Search resources, licenses, notes…",
     all: "All",
     f_mon: "💚 commercial ok",
@@ -662,6 +667,12 @@ const I18N = {
     empty_btn: "Clear all filters",
     loading: "loading directory…",
     loaderr: "Failed to load data: ",
+    load_retry: "Retry loading",
+    load_static: "Open the full static directory",
+    entry_details: "License conditions / notes",
+    license_checked: "License checked: ",
+    license_unrecorded: "License check not recorded",
+    license_source: "license source",
     footer: 'plain html/css/js · data: <a href="https://github.com/' + REPO + '/tree/main/data">data/*.json</a> (<a href="data/all.json">all.json</a>) · <a href="all.html">no-JS static table</a> · <a href="changelog.html">what&#39;s new</a> (<a href="feed.xml">atom</a>) · content <a href="https://creativecommons.org/publicdomain/zero/1.0/">cc0</a> · licenses change — verify at source · not legal advice',
     lang_btn: "中文",
     lang_aria: "Switch language",
@@ -718,7 +729,7 @@ const I18N = {
   },
   zh: {
     tagline: "许可透明的创作者免费素材目录——音乐、视频、图片、字体、图标、LUT、样机、3D。",
-    stat_mono: (n, c) => n + " 资源 · " + c + " 分类 · <b>CI 每周核验</b>",
+    stat_mono: (n, c) => n + " 资源 · " + c + " 分类 · <b>每周检查链接</b>",
     search_ph: "搜索资源、许可证、备注…",
     all: "全部",
     f_mon: "💚 可商用",
@@ -743,6 +754,12 @@ const I18N = {
     empty_btn: "清除全部筛选",
     loading: "正在加载目录…",
     loaderr: "数据加载失败：",
+    load_retry: "重新加载",
+    load_static: "打开完整静态目录",
+    entry_details: "许可条件 / 备注",
+    license_checked: "许可核验日期：",
+    license_unrecorded: "未记录许可核验",
+    license_source: "许可来源",
     footer: '纯 html/css/js · 数据源：<a href="https://github.com/' + REPO + '/tree/main/data">data/*.json</a>（<a href="data/all.json">all.json</a>）· <a href="all.html">无 JS 静态表</a> · <a href="changelog.html">更新记录</a>（<a href="feed.xml">Atom</a>）· 内容 <a href="https://creativecommons.org/publicdomain/zero/1.0/">cc0</a> · 许可会变，发布前请到源站核对 · 不构成法律建议',
     lang_btn: "EN",
     lang_aria: "切换语言",
@@ -806,6 +823,9 @@ try {
 } catch (e) {}
 
 let CATS = [];
+let loadState = "loading";
+let loadError = "";
+let searchTimer = null;
 /* Field notes: published creator write-ups, loaded from data/experiences.json. */
 let NOTES = [];
 let NOTE_COUNT = {};
@@ -835,7 +855,7 @@ function focusKeyOf(el) {
   if (!el || el === document.body) return null;
   const zone = el.closest("#chips") ? "#chips" : el.closest("#bento") ? "#bento" : el.closest("#results") ? "#results" : null;
   if (!zone || !el.dataset) return null;
-  const id = el.dataset.slug !== undefined ? "[data-slug='" + el.dataset.slug + "']"
+  const id = el.dataset.fav ? "[data-fav='1']" : el.dataset.slug !== undefined ? "[data-slug='" + el.dataset.slug + "']"
     : el.dataset.url ? "[data-url='" + String(el.dataset.url).replace(/'/g, "\\'") + "']" : null;
   return id ? zone + " " + id : null;
 }
@@ -905,6 +925,8 @@ function writeHash() {
 /* Reset every piece of *shared* (hash) state to its default. `viewMode` is excluded
    on purpose: it is a persisted user preference with a mobile default, not share state. */
 function resetFilters() {
+  clearTimeout(searchTimer);
+  searchTimer = null;
   q = ""; $("search").value = "";
   activeSlug = null;
   favOnly = false;
@@ -985,6 +1007,19 @@ const monT = (v) => (v === "allowed" ? "t-ok" : v === "conditional" ? "t-warn" :
 const attrT = (v) => (v === "required" ? "t-warn" : v === "not-required" ? "t-ok" : "t-mut");
 
 /* ---------- renderers ---------- */
+function licenseAuditHtml(e) {
+  const date = e.license_checked;
+  const recorded = typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)
+    && typeof e.license_source === "string" && /^https:\/\//.test(e.license_source);
+  const label = recorded ? esc(t("license_checked")) + '<time datetime="' + esc(date) + '">' + esc(date) + "</time>" : esc(t("license_unrecorded"));
+  const source = typeof e.license_source === "string" && /^https:\/\//.test(e.license_source)
+    ? ' · <a href="' + esc(e.license_source) + '" target="_blank" rel="noopener">' + esc(t("license_source")) + "</a>" : "";
+  return '<span class="license-audit">' + label + source + "</span>";
+}
+function entryDetailsHtml(e) {
+  const note = entryNotes(e);
+  return note ? '<details class="entry-details"><summary>' + esc(t("entry_details")) + '</summary><p>' + esc(note) + "</p></details>" : "";
+}
 function actionBtns(e) {
   const isFav = FAVS.has(e.url);
   let h = '<button class="act fav2' + (isFav ? " on" : "") + '" data-url="' + esc(e.url) + '" type="button" aria-pressed="' + isFav + '" title="' + t(isFav ? "fav_on" : "fav_off") + '">' + (isFav ? "★" : "☆") + "</button>";
@@ -1004,11 +1039,10 @@ function renderTable(groups, firstTime) {
   for (const g of groups) {
     html += '<tr class="grp"><td colspan="8"><i style="background:' + catColor(g.c.slug) + '"></i><span class="gl">' + esc(catName(g.c)) + '</span><span class="gn">' + g.list.length + "</span></td></tr>";
     for (const e of g.list) {
-      const note = entryNotes(e);
       html += '<tr class="erow">' +
         '<td class="c-dot">' + logoHtml(e, g.c.slug, "logo-sm") + "</td>" +
         '<td class="c-name"><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + hl(e.name) + "</a>" +
-        (note ? '<span class="c-note" title="' + esc(note) + '">note</span>' : "") + noteBadge(e.url, "c-notes") + "</td>" +
+        noteBadge(e.url, "c-notes") + licenseAuditHtml(e) + entryDetailsHtml(e) + "</td>" +
         '<td class="c-cat">' + esc(catName(g.c)) + "</td>" +
         '<td class="c-lic" title="' + esc(e.license) + '">' + esc(e.license) + "</td>" +
         '<td class="c-st ' + attrT(e.attribution) + '" title="' + t("attr_s")[e.attribution] + '">' + (MOBILE ? ATTR_ICON[e.attribution] : t("attr_s")[e.attribution]) + "</td>" +
@@ -1038,7 +1072,7 @@ function renderGrid(groups, firstTime) {
         '<span class="b ' + attrClass(e.attribution) + '">' + t("attr")[e.attribution] + "</span>" +
         (signupOf(e) !== "not-required" ? '<span class="b b-mut">' + t("signup")[signupOf(e)] + "</span>" : "") +
         (e.attribution === "required" ? '<button type="button" class="b b-mut b-credit" data-credit="' + esc(t("credit_tpl")(e.name, e.url, e.license)) + '" title="' + t("credit_title") + '">' + t("credit_btn") + "</button>" : "") +
-        '</div><div class="lic">📄 ' + esc(e.license) + "</div></div>";
+        '</div><div class="lic">📄 ' + esc(e.license) + licenseAuditHtml(e) + "</div></div>";
     }
     html += "</div></section>";
   }
@@ -1121,7 +1155,7 @@ document.addEventListener("click", (ev) => {
 function render() {
   const keepFocus = focusKeyOf(document.activeElement);
   document.documentElement.lang = LANG === "zh" ? "zh-CN" : "en";
-  document.title = LANG === "zh" ? "Free for Creators · 创作者免费素材清单" : "Free for Creators — license-verified free assets for creators";
+  document.title = LANG === "zh" ? "Free for Creators · 创作者免费素材清单" : "Free for Creators — free assets with license details for creators";
   $("tagline").textContent = t("tagline");
   $("search").placeholder = t("search_ph");
   $("lang-btn").textContent = t("lang_btn");
@@ -1144,12 +1178,17 @@ function render() {
   $("view-table").setAttribute("aria-pressed", String(viewMode === "table"));
   $("view-grid").setAttribute("aria-pressed", String(viewMode === "grid"));
 
-  if (!CATS.length) {
+  if (loadState !== "loaded") {
     $("stats").innerHTML = "";
     $("chips").innerHTML = "";
     $("bento").innerHTML = "";
     $("status").innerHTML = "";
-    $("results").innerHTML = '<div class="loading"><span class="spin">🎁</span>' + t("loading") + "</div>";
+    $("results").innerHTML = loadState === "error"
+      ? '<div class="empty" role="alert"><span class="big">⚠️</span>' + esc(t("loaderr")) + esc(loadError) +
+        '<br><br><button class="chip" id="load-retry" type="button">' + esc(t("load_retry")) + '</button> · <a href="all.html">' + esc(t("load_static")) + "</a></div>"
+      : '<div class="loading"><span class="spin">🎁</span>' + t("loading") + "</div>";
+    const retry = $("load-retry");
+    if (retry) retry.addEventListener("click", () => loadDirectory());
     writeHash();
     return;
   }
@@ -1171,7 +1210,7 @@ function render() {
   }).join("");
 
   /* chips (compact sticky nav) */
-  let chips = '<button class="chip ' + (favOnly ? "active" : "") + '" data-fav="1" type="button">⭐ ' + t("fav_chip") + '<span class="n">' + FAVS.size + "</span></button>";
+  let chips = '<button class="chip ' + (favOnly ? "active" : "") + '" data-fav="1" type="button" aria-pressed="' + favOnly + '">⭐ ' + t("fav_chip") + '<span class="n">' + FAVS.size + "</span></button>";
   chips += '<button class="chip ' + (activeSlug === null && !favOnly ? "active" : "") + '" data-slug="" type="button" aria-pressed="' + (activeSlug === null && !favOnly) + '">' + t("all") + '<span class="n">' + (countFilters ? CATS.reduce((n, c) => n + matchCount(c), 0) + "/" + total : total) + "</span></button>";
   for (const c of CATS) {
     chips += '<button class="chip ' + (activeSlug === c.slug ? "active" : "") + '" data-slug="' + c.slug + '" type="button" aria-pressed="' + (activeSlug === c.slug) + '">' +
@@ -1338,11 +1377,11 @@ const syncChipsVisibility = () => {
 };
 
 /* ---------- events ---------- */
-let searchTimer = null;
+$("clear").addEventListener("click", clearAll);
 $("search").addEventListener("input", (e) => {
   const v = e.target.value;
   clearTimeout(searchTimer);
-  searchTimer = setTimeout(() => { q = v.trim().toLowerCase(); render(); }, 150);
+  searchTimer = setTimeout(() => { searchTimer = null; q = v.trim().toLowerCase(); render(); }, 150);
 });
 $("chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip");
@@ -1463,10 +1502,6 @@ window.addEventListener("hashchange", () => { readHash(); render(); });
 /* ---------- boot ---------- */
 readHash();
 render();
-const loadFail = (err) => {
-  $("results").innerHTML = '<div class="empty"><span class="big">⚠️</span>' + t("loaderr") + esc(err) + "</div>";
-  $("status").textContent = "";
-};
 fetch("data/experiences.json")
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => {
@@ -1477,14 +1512,34 @@ fetch("data/experiences.json")
     if (CATS.length) render();
   })
   .catch(() => renderNotes());
-fetch("data/all.json")
-  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then((d) => { CATS = d.categories; render(); })
-  .catch(() => fetch("data/manifest.json")
-    .then((r) => { if (!r.ok) throw new Error("manifest " + r.status); return r.json(); })
-    .then((manifest) => Promise.all(manifest.map((m) => fetch("data/" + m.slug + ".json").then((r) => { if (!r.ok) throw new Error(m.slug + " " + r.status); return r.json(); }))))
-    .then((cats) => { CATS = cats; render(); })
-    .catch(loadFail));
+async function loadDirectory() {
+  loadState = "loading";
+  loadError = "";
+  render();
+  const readJson = async (path) => {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(path + " " + response.status);
+    return response.json();
+  };
+  try {
+    let cats;
+    try {
+      const data = await readJson("data/all.json");
+      if (!Array.isArray(data.categories)) throw new Error("Invalid directory payload");
+      cats = data.categories;
+    } catch (err) {
+      const manifest = await readJson("data/manifest.json");
+      cats = await Promise.all(manifest.map((m) => readJson("data/" + m.slug + ".json")));
+    }
+    CATS = cats;
+    loadState = "loaded";
+  } catch (err) {
+    loadState = "error";
+    loadError = String(err);
+  }
+  render();
+}
+loadDirectory();
 </script>
 </body>
 </html>

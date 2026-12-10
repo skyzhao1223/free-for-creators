@@ -1,3 +1,5 @@
+# WorkBuddy workspace data — local-only, never committed.
+.workbuddy/
 .DS_Store
 __pycache__/
 *.pyc

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "free-for-creators category file",
-  "description": "Schema for data/<slug>.json. Editor aid — authoritative validation lives in scripts/build_readme.py.",
+  "description": "Schema for data/<slug>.json. Single source of truth for the structural contract — the field list, enums and length limits, read by scripts/build_readme.py and scripts/check_entry.py. Semantic and cross-field rules that JSON Schema cannot express live in scripts/check_entry.py.",
   "type": "object",
   "required": ["category", "slug", "description", "entries"],
   "additionalProperties": false,
@@ -142,7 +142,33 @@
           "pattern": "^https://",
           "description": "The page the licence wording was read at — the site's terms page, or a repository LICENSE file. Required whenever license_checked is set, so every date can be traced back to what was read."
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "contains_cc0": { "const": true } }, "required": ["contains_cc0"] },
+          "then": { "properties": { "license_family": { "const": "mixed" } } }
+        },
+        {
+          "if": { "properties": { "license_family": { "const": "noncommercial" } } },
+          "then": { "properties": { "monetization": { "const": "not-allowed" } } }
+        },
+        {
+          "if": { "properties": { "monetization": { "const": "not-allowed" } } },
+          "then": { "properties": { "license_family": { "const": "noncommercial" } } }
+        },
+        {
+          "if": { "properties": { "license_family": { "const": "cc0" } } },
+          "then": { "properties": { "attribution": { "not": { "const": "required" } } } }
+        },
+        {
+          "if": { "required": ["license_checked"] },
+          "then": { "required": ["license_source"] }
+        },
+        {
+          "if": { "required": ["license_source"] },
+          "then": { "required": ["license_checked"] }
+        }
+      ]
     }
   }
 }

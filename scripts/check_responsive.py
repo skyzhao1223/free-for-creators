@@ -203,6 +203,7 @@ function frame(url, width) {
     f.setAttribute('height', '900');
     f.style.cssText = 'display:block;border:0;width:' + width + 'px;height:900px';
     var timer = setTimeout(function () {
+      f.remove();
       reject(new Error('iframe load timed out: ' + url + ' @' + width + 'px'));
     }, 20000);
     f.addEventListener('load', function () { clearTimeout(timer); resolve(f); }, { once: true });
@@ -236,21 +237,33 @@ function measure(win) {
 async function run() {
   var results = [];
   var bisects = 0;
+  var pageLoads = 0;
+  var f = null;
+  var loadedPage = null;
+  var loadedWidth = null;
   for (var i = 0; i < CASES.length; i++) {
     var c = CASES[i];
     var row = { page: c.page, view: c.view, width: c.width, expect: c.expect };
-    var f = null;
     try {
-      f = await frame('/' + c.page, c.width);
-      var win = f.contentWindow;
-      // The client-rendered pages need data/all.json. A missing payload renders a
-      // friendly empty state instead of an error, and an empty page cannot overflow:
-      // without this wait the check would pass precisely when the site was broken.
-      for (var k = 0; k < 120; k++) {
-        var n = counts(win);
-        if (n.rows > 0 || n.cards > 0) break;
-        await sleep(50);
+      // CASES groups views by (page,width). Keep that document alive for table/grid;
+      // reloading it would repeat the same fetch and 200-entry render for each view.
+      if (!f || loadedPage !== c.page || loadedWidth !== c.width) {
+        if (f) { f.remove(); f = null; }
+        pageLoads++;
+        f = await frame('/' + c.page, c.width);
+        loadedPage = c.page;
+        loadedWidth = c.width;
+        // Only payload pages must produce entries. Waiting on a 404 or an empty
+        // changelog spends six seconds of virtual time on content it never promises.
+        if (c.expect) {
+          for (var k = 0; k < 120; k++) {
+            var n = counts(f.contentWindow);
+            if (n.rows > 0 || n.cards > 0) break;
+            await sleep(50);
+          }
+        }
       }
+      var win = f.contentWindow;
       if (c.view) {
         var btn = win.document.getElementById(c.view === 'grid' ? 'view-grid' : 'view-table');
         // render() is synchronous, so layout is already up to date; the reads below
@@ -276,11 +289,11 @@ async function run() {
     } catch (e) {
       row.error = String((e && e.message) || e);
     }
-    if (f) { f.remove(); }
     results.push(row);
   }
+  if (f) { f.remove(); }
   document.getElementById('ffc-probe').textContent =
-    btoa(unescape(encodeURIComponent(JSON.stringify({ results: results }))));
+    btoa(unescape(encodeURIComponent(JSON.stringify({ results: results, pageLoads: pageLoads }))));
   document.title = 'PROBE-DONE';
 }
 
@@ -433,7 +446,9 @@ def main():
         for line in (proc.stderr or "").strip().splitlines()[-15:]:
             print("       " + line, file=sys.stderr)
         return 1
-    results = json.loads(base64.b64decode(match.group(1)).decode("utf-8"))["results"]
+    probe = json.loads(base64.b64decode(match.group(1)).decode("utf-8"))
+    results = probe["results"]
+    print("Measured %d cases using %d actual page loads." % (len(results), probe["pageLoads"]))
     if len(results) != len(all_cases):
         print("ERROR: the probe returned %d of %d results — it did not finish inside"
               " --virtual-time-budget=%dms. Raise --budget-ms." % (len(results), len(all_cases), args.budget_ms),

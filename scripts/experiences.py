@@ -44,20 +44,37 @@ REPO = "skyzhao1223/free-for-creators"
 ISSUE_FORM = "https://github.com/%s/issues/new?template=share-experience.yml" % REPO
 DISCUSSIONS = "https://github.com/%s/discussions" % REPO
 
-LANGS = ("en", "zh")
-MIN_TITLE, MAX_TITLE = 6, 90
-MIN_BODY, MAX_BODY = 80, 800
-MAX_TAGS, MIN_TAG, MAX_TAG = 3, 2, 16
-REQUIRED_FIELDS = ("id", "entry_url", "author", "lang", "date", "title", "body",
-                   "evidence", "reviewed_by", "reviewed_on")
-OPTIONAL_FIELDS = ("tags",)
-TOP_LEVEL_FIELDS = ("version", "notes")
+# The field list, enums, length bounds and patterns below are READ FROM
+# schema/experience.schema.json instead of being restated here, so the schema is the one
+# place a rule is defined. tests/test_schema_contract.py locks this copy to the file, so a
+# one-sided edit fails CI rather than drifting. REPO stays literal because it builds links
+# (ISSUE_FORM / DISCUSSIONS), not because it is part of the note contract.
+SCHEMA_PATH = ROOT / "schema" / "experience.schema.json"
 
-ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-HANDLE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
-DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
-EVIDENCE_RE = re.compile(
-    r"^https://github[.]com/%s/(?:issues|pull|discussions)/[0-9]+$" % re.escape(REPO))
+
+def _load_contract(path=SCHEMA_PATH):
+    schema = json.loads(Path(path).read_text(encoding="utf-8"))
+    note = schema["definitions"]["note"]
+    props = note["properties"]
+    required = tuple(note["required"])
+    optional = tuple(k for k in props if k not in required)
+    return schema, props, required, optional
+
+
+SCHEMA, NOTE_PROPS, REQUIRED_FIELDS, OPTIONAL_FIELDS = _load_contract()
+TOP_LEVEL_FIELDS = tuple(SCHEMA["properties"])
+VERSION = SCHEMA["properties"]["version"]["const"]
+
+LANGS = tuple(NOTE_PROPS["lang"]["enum"])
+MIN_TITLE, MAX_TITLE = NOTE_PROPS["title"]["minLength"], NOTE_PROPS["title"]["maxLength"]
+MIN_BODY, MAX_BODY = NOTE_PROPS["body"]["minLength"], NOTE_PROPS["body"]["maxLength"]
+MAX_TAGS = NOTE_PROPS["tags"]["maxItems"]
+MIN_TAG, MAX_TAG = NOTE_PROPS["tags"]["items"]["minLength"], NOTE_PROPS["tags"]["items"]["maxLength"]
+
+ID_RE = re.compile(NOTE_PROPS["id"]["pattern"])
+HANDLE_RE = re.compile(NOTE_PROPS["author"]["pattern"])
+DATE_RE = re.compile(NOTE_PROPS["date"]["pattern"])
+EVIDENCE_RE = re.compile(NOTE_PROPS["evidence"]["pattern"])
 
 
 def fail(errors):
@@ -98,8 +115,8 @@ def check_store(store, categories, today=None):
         return ["the store must be a JSON object"], warnings
     for key in sorted(set(store) - set(TOP_LEVEL_FIELDS)):
         errors.append("unknown top-level key '%s'" % key)
-    if store.get("version") != 1:
-        errors.append("version must be 1 (got %r)" % (store.get("version"),))
+    if store.get("version") != VERSION:
+        errors.append("version must be %d (got %r)" % (VERSION, store.get("version")))
     notes = store.get("notes")
     if not isinstance(notes, list):
         return errors + ["'notes' must be a list"], warnings
@@ -232,7 +249,7 @@ def main():
     categories = load_categories()
     notes = load_notes(categories)
     if args.json:
-        print(json.dumps({"version": 1, "notes": notes}, ensure_ascii=False, indent=2))
+        print(json.dumps({"version": VERSION, "notes": notes}, ensure_ascii=False, indent=2))
         return
     total = sum(len(c["entries"]) for c in categories)
     print("Validated %d field note(s) against %d resources." % (len(notes), total))

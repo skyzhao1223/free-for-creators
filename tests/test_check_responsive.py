@@ -4,6 +4,10 @@ The check's value is entirely in which (page, width, view) cases it drives: a br
 nobody probes is a page nobody opened, which is the bug class the whole file exists for.
 These tests pin the case list rather than the browser work. License: CC0.
 """
+import json
+import os
+import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -70,6 +74,77 @@ class PageCoverageTests(unittest.TestCase):
             self.assertIn(width_set, ("all", "static"), page)
             self.assertTrue(views, page)
             self.assertIsInstance(expects, bool, page)
+
+
+@unittest.skipUnless(shutil.which("node"), "Node is needed for offline probe execution")
+class ProbeReuseTests(unittest.TestCase):
+    def probe(self, missing_payload=False, missing_controls=False):
+        cases = check_responsive.probe_cases(check_responsive.frames_for(check_responsive.WIDTHS))
+        script = check_responsive.PROBE_HTML.split("<script>", 1)[1].split("</script>", 1)[0]
+        script = script.replace("__CASES__", json.dumps(cases)).replace("__TOLERANCE__", "2")
+        script = script.replace("run();", "")
+        harness = """
+        const pre = {textContent:''};
+        const document = {getElementById(){return pre},title:''};
+        SCRIPT
+        let loads = 0, removals = 0, sleeps = 0, clicks = 0;
+        frame = async function(url,width) {
+          loads++;
+          const hasEntries = (url === '/index.html' || url === '/all.html' || url === '/all.zh-CN.html') && !MISSING_PAYLOAD;
+          let view = 'table';
+          const win = {innerWidth:width,document:{
+            querySelectorAll(selector) {
+              if (!hasEntries) return [];
+              return ((selector === 'table tr' && view === 'table') ||
+                      (selector === '.card' && view === 'grid')) ? [{}] : [];
+            },
+            getElementById(id) {
+              if (MISSING_CONTROLS) return null;
+              return {click(){view = id === 'view-grid' ? 'grid' : 'table';clicks++}};
+            }
+          }};
+          return {contentWindow:win,remove(){removals++}};
+        };
+        sleep = async function(){sleeps++};
+        measure = function(win){return {maxX:0,docWidth:win.innerWidth,
+                                      clientWidth:win.innerWidth,innerWidth:win.innerWidth}};
+        run().then(()=>console.log(JSON.stringify({
+          probe:JSON.parse(Buffer.from(pre.textContent,'base64').toString()),
+          loads,removals,sleeps,clicks
+        }))).catch(e=>{console.error(e);process.exitCode=1});
+        """.replace("SCRIPT", script).replace("MISSING_PAYLOAD", json.dumps(missing_payload)) \
+            .replace("MISSING_CONTROLS", json.dumps(missing_controls))
+        proc = subprocess.run([shutil.which("node"), "-e", harness], capture_output=True, text=True)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        return json.loads(proc.stdout)
+
+    def test_views_share_one_frame_without_losing_cases_or_controls(self):
+        result = self.probe()
+        frames = check_responsive.frames_for(check_responsive.WIDTHS)
+        cases = check_responsive.probe_cases(frames)
+        self.assertEqual(result["loads"], len(frames))
+        self.assertEqual(result["probe"]["pageLoads"], len(frames))
+        self.assertEqual(result["removals"], len(frames))
+        self.assertEqual(len(result["probe"]["results"]), len(cases))
+        self.assertEqual(result["clicks"], 2 * len(check_responsive.WIDTHS))
+        for row in result["probe"]["results"]:
+            if row["page"] == "index.html":
+                self.assertTrue(row["viewApplied"])
+                self.assertTrue(row["rows"] if row["view"] == "table" else row["cards"])
+        self.assertEqual(result["sleeps"], 0, "static pages must not wait for nonexistent entries")
+
+    def test_missing_payload_still_waits_and_is_visible_to_failure_gate(self):
+        result = self.probe(missing_payload=True)
+        waiting = sum(1 for _, _, _, expects in check_responsive.PAGES if expects)
+        self.assertEqual(result["sleeps"], waiting * len(check_responsive.WIDTHS) * 120)
+        rows = [r for r in result["probe"]["results"] if r["expect"]]
+        self.assertTrue(rows)
+        self.assertTrue(all(not (r["rows"] or r["cards"]) for r in rows))
+
+    def test_missing_view_controls_remain_detectable(self):
+        result = self.probe(missing_controls=True)
+        rows = [r for r in result["probe"]["results"] if r["view"]]
+        self.assertTrue(all(not r["viewApplied"] for r in rows))
 
 
 if __name__ == "__main__":

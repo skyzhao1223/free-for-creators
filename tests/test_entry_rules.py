@@ -5,9 +5,14 @@ regresses silently: a widened FLUFF pattern or a dropped coherence rule changes 
 accepts without changing any output that a reviewer would look at. Stdlib only.
 License: CC0.
 """
+import contextlib
+import datetime
+import io
+import json
 import os
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
 
@@ -159,6 +164,38 @@ class CoherenceTests(unittest.TestCase):
         self.assertTrue(any("notes_zh" in x for x in errors), errors)
 
 
+class SignupConsistencyTests(unittest.TestCase):
+    def test_explicit_unverified_account_notes_reject_definite_signup(self):
+        phrases = ["Account requirement unverified.", "Account requirements are unknown.",
+                   "Sign-up requirement is unknown.", "Sign-up requirement has not been verified.",
+                   "Registration is not confirmed.", "是否需要账号未验证。", "注册要求尚未确认。",
+                   "是否需要注册尚未核实。"]
+        for phrase in phrases:
+            for signup in ("required", "not-required", "optional"):
+                with self.subTest(phrase=phrase, signup=signup):
+                    errors, warnings = [], []
+                    check_entry.check_coherence(entry(signup=signup, notes=phrase),
+                                                "w", errors, warnings)
+                    self.assertTrue(any("signup=" in e for e in errors), errors)
+
+    def test_unknown_or_omitted_signup_is_honest(self):
+        for signup in (None, "unknown"):
+            errors, warnings = [], []
+            e = entry(notes="Account requirement unverified.")
+            if signup:
+                e["signup"] = signup
+            check_entry.check_coherence(e, "w", errors, warnings)
+            self.assertEqual(errors, [])
+
+    def test_other_unknowns_do_not_change_registration_claim(self):
+        errors, warnings = [], []
+        for phrase in ("Licence varies; author unknown.",
+                       "Account is unverified; downloads need no account."):
+            check_entry.check_coherence(entry(signup="not-required", notes=phrase),
+                                        "w", errors, warnings)
+        self.assertEqual(errors, [])
+
+
 class UrlTests(unittest.TestCase):
     def test_requires_https_and_no_fragment(self):
         errors = []
@@ -254,6 +291,71 @@ class LicenceRiskTests(unittest.TestCase):
         for score, where, reason in missing:
             self.assertTrue(reason.strip(), where)
             self.assertTrue(0 <= score <= 4, where)
+
+
+class LicenceAuditJsonTests(unittest.TestCase):
+    def run_cli(self, missing=(), stale=(), invalid=()):
+        output = io.StringIO()
+        with mock.patch.object(check_entry, "_license_audit", return_value=(3, 1, list(missing), list(stale), list(invalid))), \
+             mock.patch.object(sys, "argv", ["check_entry.py", "--license-audit", "--json"]), \
+             contextlib.redirect_stdout(output):
+            code = check_entry.main()
+        return code, json.loads(output.getvalue())
+
+    def test_backlog_is_reported_without_failing(self):
+        code, report = self.run_cli(missing=[(4, "fonts.json/Example", "claims CC0")])
+        self.assertEqual(code, 0)
+        self.assertEqual(report["unverified_count"], 1)
+        self.assertEqual(report["unverified"][0],
+                         {"risk": 4, "entry": "fonts.json/Example", "reason": "claims CC0"})
+        self.assertEqual(report["stale_count"], 0)
+
+    def test_stale_dates_still_fail_with_a_valid_json_report(self):
+        code, report = self.run_cli(stale=[("fonts.json/Example", "2020-01-01", "2500 days old")])
+        self.assertEqual(code, 1)
+        self.assertEqual(report["stale_count"], 1)
+        self.assertEqual(report["stale"][0]["checked"], "2020-01-01")
+
+    def test_clean_report_has_empty_queues(self):
+        code, report = self.run_cli()
+        self.assertEqual(code, 0)
+        self.assertEqual(report["unverified"], [])
+        self.assertEqual(report["stale"], [])
+
+    def test_invalid_provenance_fails_separately_from_stale(self):
+        code, report = self.run_cli(invalid=[("fonts.json/Example", "", "missing source")])
+        self.assertEqual(code, 2)
+        self.assertEqual(report["invalid_count"], 1)
+        self.assertEqual(report["stale_count"], 0)
+        self.assertIn("missing source", report["invalid"][0]["reason"])
+
+    def test_real_audit_rejects_unpaired_invalid_and_future_provenance(self):
+        today = datetime.date.today()
+        valid = entry(license_checked=today.isoformat())
+        older = entry(license_checked=(today - datetime.timedelta(days=400)).isoformat())
+        missing = entry()
+        missing.pop("license_checked")
+        missing.pop("license_source")
+        invalid_entries = [
+            dict(valid, license_source=None), dict(valid, license_source="http://example.com/license"),
+            dict(valid, license_checked="2026-02-30"),
+            dict(valid, license_checked=(today + datetime.timedelta(days=1)).isoformat()),
+            dict(valid, license_checked=None),
+        ]
+        with mock.patch.object(check_entry, "load_existing",
+                               return_value=([valid, older, missing] + invalid_entries, {}, set())):
+            report = check_entry.license_audit_report(365)
+        self.assertEqual(report["total"], 8)
+        self.assertEqual(report["checked"], 2)  # includes the genuinely stale historical record
+        self.assertEqual(report["unverified_count"], 1)
+        self.assertEqual(report["stale_count"], 1)
+        self.assertEqual(report["invalid_count"], 5)
+
+    def test_invalid_json_mode_is_rejected(self):
+        with mock.patch.object(sys, "argv", ["check_entry.py", "--all", "--json"]), \
+             contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as exc:
+            check_entry.main()
+        self.assertEqual(exc.exception.code, 2)
 
 
 class DataDirectoryTests(unittest.TestCase):

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "free-for-creators field notes",
-  "description": "Schema for data/experiences/notes.json — first-hand write-ups by creators about using a listed resource. Editor aid; authoritative validation lives in scripts/experiences.py.",
+  "description": "Schema for data/experiences/notes.json — first-hand write-ups by creators about using a listed resource. The structural contract for field notes; scripts/experiences.py enforces it, and tests/test_schema_contract.py locks the two in agreement.",
   "type": "object",
   "required": [
     "version",

@@ -21,7 +21,9 @@
 
 > "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 230 resources in 11 categories.
 
-**At a glance:** 169 entries are 💚 safe for monetized content · 144 need ➖ no attribution · 182 need 🔓 no account · 37 are entirely CC0 / public domain · 14 more mix in CC0 items (filter per asset).
+**At a glance:** 169 entries are 💚 safe for monetized content · 144 need ➖ no attribution · 175 need 🔓 no account · 36 are entirely CC0 / public domain · 15 more mix in CC0 items (filter per asset).
+
+**Licence provenance:** 52 entries have a recorded check date and source; 178 do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.
 
 Every entry answers three questions that decide whether a free asset is actually usable:
 
@@ -90,7 +92,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Chosic](https://www.chosic.com/free-music/all/) | Aggregator of free and CC music with handy license filters. | Various (per track) | ❓ Varies | ❓ Varies | — |
 | [Thematic](https://hellothematic.com/) | Free songs for creators in exchange for a simple credit link. _Each track used needs its credit link in your description._ | Thematic License | ✅ Required | 💚 Allowed | 🔑 Yes |
 | [Soundimage.org](https://soundimage.org/) | Free music tracks and texture images by Eric Matyas; credit required. _Attribution page requires crediting the author in the game/video/podcast description; tracks are free for commercial projects._ | Custom free license (attribution required) | ✅ Required | 💚 Allowed | — |
-| [Ende (formerly Filmmusic.io)](https://ende.app/en) | Royalty-free production music by Sascha Ende under CC BY 4.0, commercial use included. _Renamed from filmmusic.io. CC BY 4.0 with commercial use allowed; download opens a 'License ticket' step, account requirement unverified._ | CC BY 4.0 | ✅ Required | 💚 Allowed | — |
+| [Ende (formerly Filmmusic.io)](https://ende.app/en) | Royalty-free production music by Sascha Ende under CC BY 4.0, commercial use included. _Renamed from filmmusic.io. CC BY 4.0 with commercial use allowed; download opens a 'License ticket' step, account requirement unverified._ | CC BY 4.0 | ✅ Required | 💚 Allowed | ❓ |
 | [Tunetank](https://tunetank.com/) | Royalty-free music and sound effects for video creators; free tier for commercial projects. _License page allows free commercial use; check each track's terms and be aware channels may need whitelisting to avoid copyright claims._ | Tunetank license (free tier) | ❓ Varies | 💚 Allowed | 🔑 Yes |
 | [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 game music tracks in Ogg and editable MIDI, 67 with loop tags, under a perpetual royalty-free licence. _No credit needed; fine for commercial games, video, streams and apps. Don't resell the files as assets or register them with Content ID. Licence: maintainer's public repo (itch.io unreachable)._ | OVERTURE sampler licence (custom royalty-free) | — | 💚 Allowed | — |
 | [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | Royalty-free tracks for finished projects. The free selection downloads with a free account. _Free tracks only: download with a free account and credit the site in your finished project. Track pages may add terms. Commercial and client work are fine; no resale of the raw files or AI training._ | No Kings Music Terms of Service (Free Tracks) | ✅ Required | ⚠️ Conditional | 🔑 Yes |
@@ -221,9 +223,9 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | --- | --- | --- | --- | --- | --- |
 | [unDraw](https://undraw.co/illustrations) | Open-source illustrations with customizable colors for any project. | unDraw License | — | 💚 Allowed | — |
 | [Storyset by Freepik](https://storyset.com/) | Editable, animatable illustrations you can restyle in the browser. _Always credit Storyset when using the free illustrations; a Flaticon Premium license removes that requirement._ | Storyset by Freepik License | ✅ Required | 💚 Allowed | — |
-| [Humaaans](https://www.humaaans.com/) | Mix-and-match illustration library of people, by Pablo Stanley. | CC0 | — | 💚 Allowed | — |
+| [Humaaans](https://www.humaaans.com/) | Mix-and-match illustration library of people, by Pablo Stanley. _The original illustration library is CC0; Blush editor and membership services have separate terms. Download account requirement unverified._ | CC0 | — | 💚 Allowed | ❓ |
 | [Open Peeps](https://www.openpeeps.com/) | Hand-drawn people illustrations you can assemble into scenes. | CC0 | — | 💚 Allowed | — |
-| [Open Doodles](https://www.opendoodles.com/) | Free sketchy doodle illustrations by Pablo Stanley. | CC0 | — | 💚 Allowed | — |
+| [Open Doodles](https://www.opendoodles.com/) | Free sketchy doodle illustrations by Pablo Stanley. _CC0 applies to the original illustrations downloadable from this site, not the separate Blush editor or membership services._ | CC0 | — | 💚 Allowed | — |
 | [DrawKit](https://www.drawkit.com/) | Free and premium illustration packs for products and marketing. | DrawKit Free License (per pack) | — | 💚 Allowed | — |
 | [ManyPixels Illustration Gallery](https://www.manypixels.co/gallery) | 2,000+ royalty-free illustrations with color customization. _Cannot be resold or redistributed as stock._ | ManyPixels License | — | 💚 Allowed | — |
 | [IRA Design](https://iradesign.io/) | Build your own gradient character and background illustrations. | IRA Design License (free) | ❓ Varies | 💚 Allowed | — |
@@ -246,8 +248,8 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Material Symbols](https://fonts.google.com/icons) | Google's variable icon family, successor to Material Icons. | Apache 2.0 | — | 💚 Allowed | — |
 | [Magnific (formerly Freepik)](https://www.magnific.com/) | Catalog of free vectors, PSDs and photos; the free plan needs attribution. _Renamed from Freepik (2026). Free tier needs a visible 'Designed by Freepik' credit link, 10 stock downloads/day; the pricing page also calls the free plan personal-use-only._ | Magnific License (free tier) | ✅ Required | ⚠️ Conditional | 🔑 Yes |
 | [Vecteezy](https://www.vecteezy.com/free-vector) | Free vectors and photos with attribution on the free plan. | Vecteezy Free License | ✅ Required | ⚠️ Conditional | 🔑 Yes |
-| [3dicons](https://3dicons.co/) | Open-source 3D icon library with 5,000+ rendered icons. | CC0 | — | 💚 Allowed | — |
-| [Openclipart](https://openclipart.org/) | Long-running community clipart library, everything CC0. | CC0 | — | 💚 Allowed | — |
+| [3dicons](https://3dicons.co/collection/b68cf8-v1) | The original V1 CC0 collection of Blender-made 3D icons and rendered images. _V1 collection only. Later collections and Pro/editor outputs need separate licence checks. Download account requirement unverified._ | CC0 | — | 💚 Allowed | ❓ |
+| [Openclipart](https://openclipart.org/) | Community clipart library whose uploads are released under CC0. _The site uses CC0 for uploads, but flags doubtful provenance/licensing with pd_issue. Avoid flagged items and check third-party rights for sensitive uses._ | CC0 | — | 💚 Allowed | — |
 | [Simple Icons](https://simpleicons.org/) | SVG icons for well-known brands and services, kept on a consistent 24px grid as an open dataset. | CC0 | — | 💚 Allowed | — |
 | [Octicons](https://primer.style/octicons/) | GitHub's own interface icons, published as SVGs within the Primer design system. | MIT | — | 💚 Allowed | — |
 | [Devicon](https://devicon.dev/) | Icons for programming languages, frameworks and developer tools, in plain and wordmark variants. | MIT | — | 💚 Allowed | — |
@@ -326,31 +328,31 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 
 | Resource | About | License | Attribution | Monetization | Sign-up |
 | --- | --- | --- | --- | --- | --- |
-| [Poly Haven](https://polyhaven.com/) | 100% CC0 HDRIs, PBR textures and 3D models. | CC0 | — | 💚 Allowed | — |
-| [ambientCG](https://ambientcg.com/) | 2,000+ CC0 PBR materials for any engine or renderer. | CC0 | — | 💚 Allowed | — |
+| [Poly Haven](https://polyhaven.com/) | 100% CC0 HDRIs, PBR textures and 3D models. _Public assets are CC0; sponsor-only Vaults offer temporary early access. Logos, example renders and site text are not included in the asset licence._ | CC0 | — | 💚 Allowed | — |
+| [ambientCG](https://ambientcg.com/) | 2,000+ CC0 PBR materials for any engine or renderer. _Public assets are CC0. Patreon offers early access and batch-download conveniences; these paid services are separate from the freely downloadable public assets._ | CC0 | — | 💚 Allowed | — |
 | [FreePBR](https://www.freepbr.com/) | Free PBR textures and 3D models. _Redistribution of the raw files is not allowed._ | FreePBR License | — | 💚 Allowed | — |
 | [Textures.com](https://www.textures.com/) | Material library with a free daily-credit tier. _Free credits cap resolution; some commercial uses need a paid license._ | Free account license | — | ⚠️ Conditional | 🔑 Yes |
 | [Quixel Megascans](https://quixel.com/megascans) | Photorealistic scanned assets; free for Unreal Engine projects. _Free usage is tied to Unreal Engine under current terms; verify before other engines._ | Epic/Quixel License | — | ⚠️ Conditional | 🔑 Yes |
 | [Mixamo](https://www.mixamo.com/) | Auto-rigged characters and ready-made animations from Adobe. | Mixamo License | — | 💚 Allowed | 🔑 Yes |
-| [Kenney](https://kenney.nl/assets) | CC0 2D/3D game assets, UI packs and audio. | CC0 | — | 💚 Allowed | — |
+| [Kenney](https://kenney.nl/assets) | CC0 2D/3D game assets, UI packs and audio. _CC0 applies to game assets on the asset pages, not every tool or product. Free asset packs can be downloaded without donating or creating an account._ | CC0 | — | 💚 Allowed | — |
 | [OpenGameArt](https://opengameart.org/) | Long-running community archive of openly licensed game art. | Various (CC0/CC-BY/GPL...) | ❓ Varies | ❓ Varies | — |
 | [itch.io Free Game Assets](https://itch.io/game-assets/free) | Free section of the itch.io asset marketplace. _No account needed: click Download Now, then "No thanks, just take me to the downloads" to skip the name-your-price step._ | Per-item licenses | ❓ Varies | ❓ Varies | — |
 | [Poly Pizza](https://poly.pizza/) | Free low-poly models, mostly CC0. | CC0 / CC-BY (per model) | ❓ Varies | 💚 Allowed | — |
-| [KayKit](https://kaylousberg.itch.io/) | Themed CC0 asset packs (dungeon, city, nature) for games. | CC0 | — | 💚 Allowed | — |
+| [KayKit](https://kaylousberg.com/game-assets/dungeon-remastered) | KayKit Dungeon Remastered's free tier: low-poly dungeon scenery and props for game engines. _Only this pack's free tier is listed; other packs and paid extras or collections are outside this entry. Download account requirement unverified._ | CC0 | — | 💚 Allowed | ❓ |
 | [Sketchfab Free Models](https://sketchfab.com/features/free-3d-models) | Downloadable free models filterable by CC license. | Per-model licenses | ❓ Varies | ❓ Varies | 🔑 Yes |
 | [NASA 3D Resources](https://nasa3d.arc.nasa.gov/) | Public domain 3D models, textures and images from NASA. | Public Domain (mostly) | — | 💚 Allowed | — |
 | [CGTrader Free Models](https://www.cgtrader.com/free-3d-models) | Free-model section of a major 3D marketplace. _Clicking Free Download opens a login panel — an account is needed even for the free models._ | Per-model licenses | ❓ Varies | ❓ Varies | 🔑 Yes |
 | [TurboSquid Free Models](https://www.turbosquid.com/Search/3D-Models/free) | Free-model section of TurboSquid. | Per-model licenses | ❓ Varies | ❓ Varies | Optional |
 | [SketchUp 3D Warehouse](https://3dwarehouse.sketchup.com/) | Free 3D models contributed by the SketchUp community. | Per-model licenses | ❓ Varies | ❓ Varies | Optional |
 | [Free3D](https://free3d.com/) | Free-model section of a large 3D marketplace. | Per-model licenses | ❓ Varies | ❓ Varies | Optional |
-| [Quaternius](https://quaternius.com/) | Stylish CC0 low-poly packs: animals, dungeons, sci-fi and more. | CC0 | — | 💚 Allowed | — |
+| [Quaternius](https://quaternius.com/) | Low-poly game asset packs under CC0 or the Quaternius Asset License, depending on the pack. _Check each pack: CC0 or QAL. QAL allows commercial projects but forbids standalone asset redistribution. Free Standard tiers differ from paid Source/Pro extras; account requirement unverified._ | CC0 / Quaternius Asset License (per pack) | — | 💚 Allowed | ❓ |
 | [CraftPix Freebies](https://craftpix.net/freebies/) | Free 2D game assets: sprites, tilesets, GUI kits and more. _Free for commercial game projects; no reselling raw assets._ | CraftPix Free License | — | 💚 Allowed | Optional |
-| [3D Textures.me](https://3dtextures.me/) | Seamless PBR material scans for Blender, Unity, Unreal and Godot, all released as CC0. _Textures are downloaded one at a time from each post; a bulk folder is offered to supporters._ | CC0 | — | 💚 Allowed | — |
-| [Open HDRI](https://openhdri.org/) | Real-world captured HDRIs released as CC0, in unclipped linear high-resolution form. _The site states the library is CC0 with no AI-generated content, no login and no ads._ | CC0 | — | 💚 Allowed | — |
+| [3D Textures.me](https://3dtextures.me/) | Seamless PBR material scans for Blender, Unity, Unreal and Godot, all released as CC0. _Free textures download individually; paid supporters get the bulk library and higher-resolution/source files. Download account requirement unverified._ | CC0 | — | 💚 Allowed | ❓ |
+| [Open HDRI](https://openhdri.org/) | Real-world captured HDRIs released as CC0, in unclipped linear high-resolution form. _The licence states CC0 and no required credit, but also asks acknowledgement in portfolios/redistribution and forbids claiming authorship; read both statements for those uses._ | CC0 | — | 💚 Allowed | — |
 | [No Emotion HDRs](https://noemotionhdrs.net/) | Free HDR skies for lighting and sky replacement, shot on location rather than generated. _CC BY-ND: commercial use with credit is fine, but the HDRIs must not be modified or redistributed as derivatives._ | CC BY-ND 4.0 | ✅ Required | 💚 Allowed | — |
 | [Share Textures](https://www.sharetextures.com/) | PBR materials and 3D models under a custom CC0-based licence, up to 4K resolution. _Custom CC0-based terms: no redistribution or hotlinking, and the licence covers only files downloaded from their own site._ | Custom CC0-based license | — | 💚 Allowed | — |
 | [NebulaKit Deep Field 11](https://nebulakit.itch.io/nebula-skyboxes-vol1) <sup>[@omrishragaxyz](https://github.com/omrishragaxyz)</sup> | A free HDR sky for Godot 4.5+: one 2048x1024 half-float EXR with a WorldEnvironment scene and import notes. _It's a free one-sky demo from a paid pack, usable in commercial projects. Don't resell or redistribute it as stock or in asset packs, and no AI training. It's free but not CC0._ | Custom royalty-free (image) / MIT (resource files) | ❓ Varies | 💚 Allowed | — |
-| [cgbookcase](https://www.cgbookcase.com/) | CC0 PBR textures, HDRIs and 3D assets for game engines and 3D rendering. _Homepage states CC0; textures are free for commercial projects._ | CC0 1.0 | — | 💚 Allowed | — |
+| [cgbookcase](https://www.cgbookcase.com/) | CC0 PBR textures for game engines and 3D rendering. _Textures are CC0; individual downloads and Patreon bulk access are separate. Anonymous ZIP fetch was blocked; account requirement unverified._ | CC0 1.0 | — | 💚 Allowed | ❓ |
 | [Sketchfab](https://sketchfab.com/) | 3D model platform with a license filter; CC0 and CC-BY models download free. _Downloads need a free account; always check the per-model license badge before shipping._ | Mixed (CC0 / CC BY per model) | ❓ Varies | ❓ Varies | 🔑 Yes |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender asset-library add-on with a large free tier of models, materials and HDRIs. _Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models._ | Mixed (CC0 and royalty-free, per asset) | ❓ Varies | 💚 Allowed | 🔑 Yes |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) <sup>[@carrabre](https://github.com/carrabre)</sup> | Downloadable CC0 3D models in GLB format from Mint's free collection; no account needed. _CC0 covers this collection's models, not private user creations or Mint's paid generation service; Kenney CC0 Car Kit vehicles are included._ | CC0 1.0 Universal | — | 💚 Allowed | — |
@@ -376,7 +378,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 - [public-apis](https://github.com/public-apis/public-apis) — free APIs for software projects
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) — free SaaS/PaaS/IaaS tiers for developers
 - [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) — classic stock photo/video collection
-- [GameDev-Resources](https://github.com/Kavex/GameDev-Resources) — game development resources
+- [magictools](https://github.com/ellisonleao/magictools) — game development resources; the maintained list GameDev-Resources forked from
 - [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) — design resources for developers
 
 ## Creator field notes

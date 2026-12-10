@@ -42,43 +42,54 @@ SIGNUP = {
 
 def load_categories():
     """Category files, in the curated README order."""
-    cats = []
-    for slug in br.CATEGORY_ORDER:
-        path = Path("data/%s.json" % slug)
-        if path.exists():
-            cats.append(json.loads(path.read_text(encoding="utf-8")))
-    return cats
+    return br.load_categories()
 
 
 def linkcheck_status():
     try:
-        return json.loads(Path("linkcheck-status.json").read_text(encoding="utf-8"))
+        return json.loads((br.ROOT / "linkcheck-status.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return None
 
 
 def entry_line(e):
-    return "- **%s** — %s | license: %s | %s | %s | %s | %s" % (
-        e["name"],
-        e["description"].rstrip("."),
-        e["license"],
+    fields = [
+        "- **%s** — %s" % (e["name"], e["description"].rstrip(".")),
+        "license: " + e["license"],
         ATTRIBUTION.get(e["attribution"], e["attribution"]),
         MONETIZATION.get(e["monetization"], e["monetization"]),
         # A null signup (the field is optional) must read as unknown, not as "None".
         SIGNUP.get(e.get("signup") or "unknown", "sign-up unknown"),
-        e["url"],
-    )
+    ]
+    if e.get("notes"):
+        fields.append("conditions: " + e["notes"])
+    if e.get("notes_zh"):
+        fields.append("conditions (zh): " + e["notes_zh"])
+    if e.get("license_checked") and e.get("license_source"):
+        fields.extend(["licence check recorded: " + e["license_checked"],
+                       "licence source: " + e["license_source"]])
+    else:
+        fields.append("licence check not recorded — verify at source")
+    fields.append(e["url"])
+    return " | ".join(fields)
+
+
+def provenance_counts(cats):
+    entries = [e for c in cats for e in c["entries"]]
+    checked = sum(bool(e.get("license_checked") and e.get("license_source")) for e in entries)
+    return checked, len(entries) - checked
 
 
 def write_short(cats, out):
     s = br.compute_stats(cats)
     total = sum(len(c["entries"]) for c in cats)
     status = linkcheck_status()
+    checked, unverified = provenance_counts(cats)
     base = br.PAGES_URL.rstrip("/")
     lines = [
         "# Free for Creators",
         "",
-        "> A license-verified directory of %d free assets for creators, across %d categories:"
+        "> A license-documented directory of %d free assets for creators, across %d categories:"
         % (total, len(cats)),
         "> music, sound effects, stock footage, photos, fonts, icons and illustrations, colour",
         "> palettes and gradients, LUTs and edit templates, mockups, 3D/game assets, and search",
@@ -90,6 +101,8 @@ def write_short(cats, out):
         "## Facts",
         "",
         "- %d entries in %d categories" % (total, len(cats)),
+        "- %d entries have a recorded licence check date and source; %d do not. "
+        "A link check is not a licence review." % (checked, unverified),
         "- %d safe in monetized content · %d need no attribution · %d need no account · "
         "%d need neither attribution nor an account"
         % (s["monetizable"], s["no_attribution"], s["no_signup"],
@@ -140,12 +153,17 @@ def write_full(cats, out):
     total = sum(len(c["entries"]) for c in cats)
     status = linkcheck_status()
     exempt = sum(1 for c in cats for e in c["entries"] if e.get("skip_linkcheck"))
+    checked, unverified = provenance_counts(cats)
     base = br.PAGES_URL.rstrip("/")
     lines = [
         "# Free for Creators — all %d entries" % total,
         "",
-        "> Generated from data/*.json (CC0). Columns: license | attribution | monetized | sign-up | URL.",
+        "> Generated from data/*.json (CC0). Columns: license | attribution | monetized | sign-up | "
+        "conditions (en/zh, when supplied) | recorded licence check / source | URL.",
         "> Read this when the answer needs the license or attribution rule of a specific resource.",
+        "> %d entries have a recorded licence check date and source; %d do not. "
+        "Link checks do not verify licence terms." % (checked, unverified),
+        "> Do not omit conditions when recommending an asset; confirm the current terms at source.",
     ]
     if status:
         lines.append("> Last link check: %s — %d ok, %d behind bot walls, %d broken."

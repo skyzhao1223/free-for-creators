@@ -21,7 +21,9 @@
 
 > 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、230 个资源。
 
-**一眼看数据**：169 条 💚 可直接用于货币化内容 · 144 条 ➖ 无需署名 · 182 条 🔓 无需注册 · 37 条整站属 CC0 / 公有领域 · 另有 14 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：169 条 💚 可直接用于货币化内容 · 144 条 ➖ 无需署名 · 175 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 15 条含 CC0 素材（需逐项筛选）。
+
+**许可核验记录**：52 条有核验日期与来源，178 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -90,7 +92,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Chosic](https://www.chosic.com/free-music/all/) | 免费与 CC 音乐聚合站，支持按许可证筛选。 | Various (per track) | ❓ 逐项而定 | ❓ 逐项而定 | — |
 | [Thematic](https://hellothematic.com/) | 以署名链接换免费音乐，专为视频/播客创作者设计。 _每首使用的曲目都需按站方要求在简介放置署名链接。_ | Thematic License | ✅ 需署名 | 💚 可商用 | 🔑 需注册 |
 | [Soundimage.org](https://soundimage.org/) | Eric Matyas 提供的免费音乐与贴图素材；使用时需署名。 _署名页要求在使用作品的说明中署名；曲目可免费用于商业项目。_ | Custom free license (attribution required) | ✅ 需署名 | 💚 可商用 | — |
-| [Ende (formerly Filmmusic.io)](https://ende.app/en) | Sascha Ende 的免版税制作音乐，CC BY 4.0 授权，含商业使用。 _由 filmmusic.io 改名而来。CC BY 4.0、允许商用；下载会弹出「License ticket」步骤，是否需要账号未验证。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | — |
+| [Ende (formerly Filmmusic.io)](https://ende.app/en) | Sascha Ende 的免版税制作音乐，CC BY 4.0 授权，含商业使用。 _由 filmmusic.io 改名而来。CC BY 4.0、允许商用；下载会弹出「License ticket」步骤，是否需要账号未验证。_ | CC BY 4.0 | ✅ 需署名 | 💚 可商用 | ❓ |
 | [Tunetank](https://tunetank.com/) | 面向视频创作者的免版税音乐与音效；免费档可用于商业项目。 _许可页允许免费商用；请逐曲确认条款，并注意频道可能需加入白名单以避免版权投诉。_ | Tunetank license (free tier) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
 | [OVERTURE: A Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 68 首游戏音乐（Ogg 与可编辑 MIDI），其中 67 首带循环标记，采用永久免版税授权。 _无需署名，商业游戏、视频、直播和应用都能用；不得把文件当音乐素材转售，也别注册 Content ID。itch.io 打不开，许可文本已在维护者的公开仓库里核对。_ | OVERTURE sampler licence (custom royalty-free) | — | 💚 可商用 | — |
 | [No Kings Music](https://nokingsmusic.com/) <sup>[@thejamboco](https://github.com/thejamboco)</sup> | 免版税音乐，适合成品项目；免费曲目注册后即可下载。 _只有免费曲目可用：注册后下载，在成片里署名；曲目页可能另有条件。可商用、可做客户项目，但不得转售原始文件或用于 AI 训练。_ | No Kings Music Terms of Service (Free Tracks) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
@@ -221,9 +223,9 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | --- | --- | --- | --- | --- | --- |
 | [unDraw](https://undraw.co/illustrations) | 开源插画，颜色可自定义，适用于任何项目。 | unDraw License | — | 💚 可商用 | — |
 | [Storyset by Freepik](https://storyset.com/) | 可在浏览器中编辑并做成动画的插画。 _使用免费插画时必须署名 Storyset；持有 Flaticon Premium 可免署名。_ | Storyset by Freepik License | ✅ 需署名 | 💚 可商用 | — |
-| [Humaaans](https://www.humaaans.com/) | Pablo Stanley 的人物拼装插画库。 | CC0 | — | 💚 可商用 | — |
+| [Humaaans](https://www.humaaans.com/) | Pablo Stanley 的人物拼装插画库。 _原始插画库为 CC0；Blush 编辑器与会员服务另有条款。下载是否需要账号尚未核实。_ | CC0 | — | 💚 可商用 | ❓ |
 | [Open Peeps](https://www.openpeeps.com/) | 手绘人物插画，可自由组合场景。 | CC0 | — | 💚 可商用 | — |
-| [Open Doodles](https://www.opendoodles.com/) | Pablo Stanley 的免费手绘涂鸦插画。 | CC0 | — | 💚 可商用 | — |
+| [Open Doodles](https://www.opendoodles.com/) | Pablo Stanley 的免费手绘涂鸦插画。 _CC0 适用于此站可下载的原始插画，不泛指 Blush 编辑器或会员服务。_ | CC0 | — | 💚 可商用 | — |
 | [DrawKit](https://www.drawkit.com/) | 面向产品与营销的免费/付费插画包。 | DrawKit Free License (per pack) | — | 💚 可商用 | — |
 | [ManyPixels Illustration Gallery](https://www.manypixels.co/gallery) | 2,000+ 免版税插画，支持换色。 _不得转售或作为图库分发。_ | ManyPixels License | — | 💚 可商用 | — |
 | [IRA Design](https://iradesign.io/) | 自定义渐变人物与背景插画生成器。 | IRA Design License (free) | ❓ 逐项而定 | 💚 可商用 | — |
@@ -246,8 +248,8 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Material Symbols](https://fonts.google.com/icons) | Google 可变图标家族（Material Icons 的继任者）。 | Apache 2.0 | — | 💚 可商用 | — |
 | [Magnific (formerly Freepik)](https://www.magnific.com/) | 免费矢量图、PSD 与图片目录；免费方案需要署名。 _2026 年由 Freepik 更名而来。免费版需保留可见的「Designed by Freepik」署名链接、每日 10 次素材下载；定价页却称免费版仅限个人使用，商用前请核对。_ | Magnific License (free tier) | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
 | [Vecteezy](https://www.vecteezy.com/free-vector) | 免费矢量图与照片，免费档需署名。 | Vecteezy Free License | ✅ 需署名 | ⚠️ 有条件 | 🔑 需注册 |
-| [3dicons](https://3dicons.co/) | 开源 3D 图标库，含 5,000+ 渲染图标。 | CC0 | — | 💚 可商用 | — |
-| [Openclipart](https://openclipart.org/) | 老牌社区剪贴画库，全部 CC0。 | CC0 | — | 💚 可商用 | — |
+| [3dicons](https://3dicons.co/collection/b68cf8-v1) | 最初的 V1 CC0 图标合集，含用 Blender 制作的 3D 图标渲染图。 _仅收录 V1 合集；后续合集与 Pro／编辑器输出需另核许可。下载是否需要账号尚未核实。_ | CC0 | — | 💚 可商用 | ❓ |
+| [Openclipart](https://openclipart.org/) | 社区剪贴画库，上传作品按站方政策以 CC0 发布。 _站方按 CC0 发布上传作品，但会用 pd_issue 标记来源／许可存疑的作品；避开这些标记，敏感用途另核第三方权利。_ | CC0 | — | 💚 可商用 | — |
 | [Simple Icons](https://simpleicons.org/) | 知名品牌与服务的 SVG 图标，统一 24px 网格，以开放数据集维护。 | CC0 | — | 💚 可商用 | — |
 | [Octicons](https://primer.style/octicons/) | GitHub 自用的界面图标，以 SVG 形式发布于 Primer 设计系统中。 | MIT | — | 💚 可商用 | — |
 | [Devicon](https://devicon.dev/) | 编程语言、框架与开发工具图标，含纯图形与带字标两种版本。 | MIT | — | 💚 可商用 | — |
@@ -326,31 +328,31 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 
 | 资源 | 简介 | 许可 | 署名 | 商用 | 注册 |
 | --- | --- | --- | --- | --- | --- |
-| [Poly Haven](https://polyhaven.com/) | 100% CC0 的 HDRI、PBR 材质与 3D 模型。 | CC0 | — | 💚 可商用 | — |
-| [ambientCG](https://ambientcg.com/) | 2,000+ CC0 PBR 材质，任何引擎与渲染器可用。 | CC0 | — | 💚 可商用 | — |
+| [Poly Haven](https://polyhaven.com/) | 100% CC0 的 HDRI、PBR 材质与 3D 模型。 _公开素材为 CC0；赞助者 Vaults 提供暂时的提前访问。网站标志、示例渲染图和文字不属于素材许可范围。_ | CC0 | — | 💚 可商用 | — |
+| [ambientCG](https://ambientcg.com/) | 2,000+ CC0 PBR 材质，任何引擎与渲染器可用。 _公开素材为 CC0。Patreon 提供提前访问和批量下载便利服务，与公开素材的免费下载分开。_ | CC0 | — | 💚 可商用 | — |
 | [FreePBR](https://www.freepbr.com/) | 免费 PBR 材质与 3D 模型。 _不得二次分发原始文件。_ | FreePBR License | — | 💚 可商用 | — |
 | [Textures.com](https://www.textures.com/) | 材质库，免费账户每日有下载额度。 _免费额度限制分辨率；部分商业用途需付费许可。_ | Free account license | — | ⚠️ 有条件 | 🔑 需注册 |
 | [Quixel Megascans](https://quixel.com/megascans) | 照片级扫描资产；用于 Unreal Engine 项目免费。 _按现行条款免费使用与 UE 绑定；其他引擎请先确认。_ | Epic/Quixel License | — | ⚠️ 有条件 | 🔑 需注册 |
 | [Mixamo](https://www.mixamo.com/) | Adobe 的自动绑定角色与现成动画库。 | Mixamo License | — | 💚 可商用 | 🔑 需注册 |
-| [Kenney](https://kenney.nl/assets) | CC0 的 2D/3D 游戏素材、UI 包与音频。 | CC0 | — | 💚 可商用 | — |
+| [Kenney](https://kenney.nl/assets) | CC0 的 2D/3D 游戏素材、UI 包与音频。 _CC0 适用于素材页面上的游戏素材，不泛指全部工具或产品。免费素材包可跳过捐赠并免注册下载。_ | CC0 | — | 💚 可商用 | — |
 | [OpenGameArt](https://opengameart.org/) | 老牌社区开放许可游戏美术档案库。 | Various (CC0/CC-BY/GPL...) | ❓ 逐项而定 | ❓ 逐项而定 | — |
 | [itch.io Free Game Assets](https://itch.io/game-assets/free) | itch.io 素材市场的免费专区。 _无需注册：点 Download Now 后选「No thanks, just take me to the downloads」，即可跳过随意付费步骤直接下载。_ | Per-item licenses | ❓ 逐项而定 | ❓ 逐项而定 | — |
 | [Poly Pizza](https://poly.pizza/) | 免费低多边形模型，多为 CC0。 | CC0 / CC-BY (per model) | ❓ 逐项而定 | 💚 可商用 | — |
-| [KayKit](https://kaylousberg.itch.io/) | 游戏用主题 CC0 素材包（地牢、城市、自然）。 | CC0 | — | 💚 可商用 | — |
+| [KayKit](https://kaylousberg.com/game-assets/dungeon-remastered) | KayKit Dungeon Remastered 免费层：面向游戏引擎的低多边形地牢场景与道具。 _仅收录此素材包的免费层；其他素材包、付费扩展或合集不在本条目范围内。下载是否需要账号尚未核实。_ | CC0 | — | 💚 可商用 | ❓ |
 | [Sketchfab Free Models](https://sketchfab.com/features/free-3d-models) | 可按 CC 许可筛选的免费可下载模型。 | Per-model licenses | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [NASA 3D Resources](https://nasa3d.arc.nasa.gov/) | NASA 的公有领域 3D 模型、材质与图像。 | Public Domain (mostly) | — | 💚 可商用 | — |
 | [CGTrader Free Models](https://www.cgtrader.com/free-3d-models) | 大型 3D 市场的免费模型专区。 _点击 Free Download 会弹出登录面板——即便是免费模型也需要注册账号。_ | Per-model licenses | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [TurboSquid Free Models](https://www.turbosquid.com/Search/3D-Models/free) | TurboSquid 的免费模型专区。 | Per-model licenses | ❓ 逐项而定 | ❓ 逐项而定 | 可选 |
 | [SketchUp 3D Warehouse](https://3dwarehouse.sketchup.com/) | SketchUp 社区贡献的免费 3D 模型。 | Per-model licenses | ❓ 逐项而定 | ❓ 逐项而定 | 可选 |
 | [Free3D](https://free3d.com/) | 大型 3D 市场的免费模型专区。 | Per-model licenses | ❓ 逐项而定 | ❓ 逐项而定 | 可选 |
-| [Quaternius](https://quaternius.com/) | 风格化 CC0 低多边形素材包：动物、地牢、科幻等。 | CC0 | — | 💚 可商用 | — |
+| [Quaternius](https://quaternius.com/) | 低多边形游戏素材包，按包采用 CC0 或 Quaternius Asset License。 _逐包核对 CC0 或 QAL；QAL 允许商用项目，但禁止单独再分发资产。免费 Standard 层与付费 Source/Pro 不同；下载账号要求尚未核实。_ | CC0 / Quaternius Asset License (per pack) | — | 💚 可商用 | ❓ |
 | [CraftPix Freebies](https://craftpix.net/freebies/) | 免费 2D 游戏素材：精灵图、tileset、GUI 套件等。 _可免费用于商业游戏项目；不得转售原始素材。_ | CraftPix Free License | — | 💚 可商用 | 可选 |
-| [3D Textures.me](https://3dtextures.me/) | 适用于 Blender、Unity、Unreal 与 Godot 的无缝 PBR 材质扫描，全部以 CC0 发布。 _纹理需在各自页面逐个下载；打包全部纹理的文件夹向赞助者提供。_ | CC0 | — | 💚 可商用 | — |
-| [Open HDRI](https://openhdri.org/) | 实景拍摄的 HDRI，以 CC0 发布，提供未裁切的线性高分辨率文件。 _官网声明整站为 CC0，无 AI 生成内容、无需登录、无广告。_ | CC0 | — | 💚 可商用 | — |
+| [3D Textures.me](https://3dtextures.me/) | 适用于 Blender、Unity、Unreal 与 Godot 的无缝 PBR 材质扫描，全部以 CC0 发布。 _免费贴图逐个下载；付费赞助者可获取整库及高分辨率／源文件。下载是否需要账号尚未核实。_ | CC0 | — | 💚 可商用 | ❓ |
+| [Open HDRI](https://openhdri.org/) | 实景拍摄的 HDRI，以 CC0 发布，提供未裁切的线性高分辨率文件。 _许可页声明 CC0、无需署名，但也要求在作品集／再分发场景承认来源，并禁止冒称原创；涉及这些用途请核对两处表述。_ | CC0 | — | 💚 可商用 | — |
 | [No Emotion HDRs](https://noemotionhdrs.net/) | 用于打光与天空替换的免费 HDRI 天空，实地拍摄而非生成。 _CC BY-ND：署名后可商用，但不得修改或作为演绎作品再分发这些 HDRI。_ | CC BY-ND 4.0 | ✅ 需署名 | 💚 可商用 | — |
 | [Share Textures](https://www.sharetextures.com/) | 采用自定义 CC0 类许可的 PBR 材质与 3D 模型，最高 4K 分辨率。 _自定义 CC0 条款：禁止再分发与热链，且许可只覆盖从其官网直接下载的文件。_ | Custom CC0-based license | — | 💚 可商用 | — |
 | [NebulaKit Deep Field 11](https://nebulakit.itch.io/nebula-skyboxes-vol1) <sup>[@omrishragaxyz](https://github.com/omrishragaxyz)</sup> | Godot 4.5+ 的免费 HDR 天空：一张 2048×1024 半浮点 EXR，附 WorldEnvironment 场景和导入说明。 _这是付费包的免费单天空 Demo，可用于商业成品；不得作为素材或素材包转售、再分发，也不得用于 AI 训练。它是免费授权，但不是 CC0。_ | Custom royalty-free (image) / MIT (resource files) | ❓ 逐项而定 | 💚 可商用 | — |
-| [cgbookcase](https://www.cgbookcase.com/) | CC0 授权的 PBR 贴图、HDRI 与 3D 资源，适用于游戏引擎与渲染。 _首页声明 CC0，贴图可免费商用。_ | CC0 1.0 | — | 💚 可商用 | — |
+| [cgbookcase](https://www.cgbookcase.com/) | CC0 授权的 PBR 贴图，适用于游戏引擎与 3D 渲染。 _贴图为 CC0，单个下载与 Patreon 整库访问分开。匿名 ZIP 请求被拒绝；下载是否需要账号尚未核实。_ | CC0 1.0 | — | 💚 可商用 | ❓ |
 | [Sketchfab](https://sketchfab.com/) | 3D 模型平台，可按许可筛选，CC0 与 CC BY 模型可免费下载。 _下载需注册免费账号；使用前务必查看模型页的许可标签。_ | Mixed (CC0 / CC BY per model) | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender 资产库插件，免费提供大量模型、材质与 HDRI。 _需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。_ | Mixed (CC0 and royalty-free, per asset) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) <sup>[@carrabre](https://github.com/carrabre)</sup> | Mint 免费模型库的 CC0 3D 模型，提供 GLB 下载且无需注册账号。 _CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。_ | CC0 1.0 Universal | — | 💚 可商用 | — |
@@ -376,7 +378,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [public-apis](https://github.com/public-apis/public-apis) — 软件项目可用的免费 API
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) — 面向开发者的免费 SaaS/PaaS/IaaS 额度
 - [awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) — 经典图库/视频素材合集
-- [GameDev-Resources](https://github.com/Kavex/GameDev-Resources) — 游戏开发资源
+- [magictools](https://github.com/ellisonleao/magictools) — 游戏开发资源；GameDev-Resources 的上游，仍在维护
 - [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) — 面向开发者的设计资源
 
 ## 创作者使用经历

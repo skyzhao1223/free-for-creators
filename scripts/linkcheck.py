@@ -32,9 +32,12 @@ Usage:
 When $GITHUB_STEP_SUMMARY is set, a Markdown report is appended to it (CI job summary).
 """
 import argparse
+import http.client
+import ipaddress
 import json
 import os
 import re
+import socket
 import ssl
 import sys
 import time
@@ -42,7 +45,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -163,20 +166,207 @@ class Redirect308(urllib.request.HTTPRedirectHandler):
                                         msg, headers, newurl)
 
 
-def probe(url, method):
-    """Return (status, final_url, body_text). body_text is '' for HEAD."""
+class UnsafeURLError(ValueError):
+    """A destination violates the PR checker's network policy (fatal, not a bot wall)."""
+
+
+def public_address(value):
+    """Accept public unicast only, excluding IPv6 translation/tunnelling shortcuts."""
+    try:
+        address = ipaddress.ip_address(value)
+    except ValueError:
+        raise UnsafeURLError("invalid IP address: %s" % value) from None
+    if (not address.is_global or address.is_multicast or address.is_reserved
+            or address.is_loopback or address.is_link_local or address.is_unspecified):
+        raise UnsafeURLError("non-public destination address: %s" % value)
+    # Keep special-purpose exclusions stable across supported Python versions:
+    # ipaddress's IANA classifications changed in 3.13 (the workflow uses 3.12).
+    special = (("192.0.0.0/24", "192.88.99.0/24") if address.version == 4 else
+               ("2001::/23", "3fff::/20"))
+    if any(address in ipaddress.ip_network(prefix) for prefix in special):
+        raise UnsafeURLError("special-purpose destination address: %s" % value)
+    if isinstance(address, ipaddress.IPv6Address):
+        # Embedded IPv4 and translation schemes must not smuggle a private endpoint
+        # through an apparently global IPv6 address. Fail closed on these uncommon sites.
+        if (address.ipv4_mapped is not None or address.sixtofour is not None
+                or address.teredo is not None
+                or address in ipaddress.ip_network("64:ff9b::/96")
+                or address in ipaddress.ip_network("64:ff9b:1::/48")):
+            raise UnsafeURLError("IPv6 translation/tunnel destination is not allowed: %s" % value)
+    return address
+
+
+def validate_public_url(url):
+    """Validate syntax before urllib can normalise it; DNS is checked at connection time."""
+    if not isinstance(url, str) or re.search(r"[\s\x00-\x1f\x7f\\]", url):
+        raise UnsafeURLError("URL contains whitespace, control characters or backslashes")
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname
+        port = parts.port
+    except ValueError as error:
+        raise UnsafeURLError("malformed URL: %s" % error) from None
+    if parts.scheme != "https" or not host:
+        raise UnsafeURLError("only absolute HTTPS URLs are allowed")
+    if parts.username is not None or parts.password is not None:
+        raise UnsafeURLError("URL userinfo is not allowed")
+    # Require the normal HTTPS port, including an unambiguous spelling if explicit.
+    authority_tail = parts.netloc.rsplit("]", 1)[-1] if "[" in parts.netloc else parts.netloc[len(host):]
+    if port not in (None, 443) or authority_tail not in ("", ":443"):
+        raise UnsafeURLError("only the default HTTPS port (443) is allowed")
+    if "%" in host:
+        raise UnsafeURLError("encoded hosts and IPv6 zone identifiers are not allowed")
+    try:
+        ipaddress.ip_address(host)
+    except ValueError:
+        try:
+            ascii_host = host.encode("idna").decode("ascii").rstrip(".")
+        except UnicodeError:
+            raise UnsafeURLError("invalid hostname") from None
+        if (len(ascii_host) > 253 or not all(
+                re.fullmatch(r"[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?", label)
+                for label in ascii_host.split("."))):
+            raise UnsafeURLError("invalid hostname")
+    else:
+        public_address(host)
+    return parts
+
+
+def normalize_public_url(url):
+    """Validate an IRI, then construct an ASCII wire URL without double-encoding %."""
+    parts = validate_public_url(url)
+    host = parts.hostname
+    if ":" in host:
+        authority = "[%s]" % host
+    else:
+        authority = host.encode("idna").decode("ascii")
+    if parts.port is not None:
+        authority += ":443"
+    # RFC 3986 delimiters retain their meaning; existing percent escapes stay intact.
+    path = quote(parts.path, safe="/%:@!$&'()*+,;=-._~")
+    query = quote(parts.query, safe="/%?:@!$&'()*+,;=-._~")
+    fragment = quote(parts.fragment, safe="/%?:@!$&'()*+,;=-._~")
+    normalized = urlunsplit(("https", authority, path, query, fragment))
+    # IDNA mapping can alter a hostname (e.g. Unicode dots); apply the same policy
+    # to the exact authority that DNS, SNI and Host will consume.
+    validate_public_url(normalized)
+    return normalized
+
+
+def connect_public(address, timeout=socket._GLOBAL_DEFAULT_TIMEOUT, source_address=None):
+    """Resolve once, validate ALL answers, and connect only to these numeric sockaddrs.
+
+    Do not use socket.create_connection(host): it would resolve the name again after
+    validation and permit DNS rebinding. Each redirect/new connection gets a fresh pin.
+    No proxy or CONNECT tunnel may choose an unchecked address on our behalf.
+    """
+    host, port = address
+    if port != 443:
+        raise UnsafeURLError("only HTTPS port 443 is allowed")
+    answers = socket.getaddrinfo(host, port, 0, socket.SOCK_STREAM)
+    if not answers:
+        raise socket.gaierror("DNS returned no addresses")
+    for family, socktype, proto, _, sockaddr in answers:
+        if family not in (socket.AF_INET, socket.AF_INET6) or socktype != socket.SOCK_STREAM:
+            raise UnsafeURLError("unsupported DNS address family or socket type")
+        public_address(sockaddr[0])
+        if sockaddr[1] != 443 or (family == socket.AF_INET6 and sockaddr[3] != 0):
+            raise UnsafeURLError("unsafe DNS port or IPv6 scope")
+    last_error = None
+    for family, socktype, proto, _, sockaddr in answers:
+        sock = socket.socket(family, socktype, proto)
+        try:
+            if timeout is not socket._GLOBAL_DEFAULT_TIMEOUT:
+                sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(sockaddr)  # numeric address: there is no second hostname lookup
+            peer = sock.getpeername()
+            if public_address(peer[0]) != public_address(sockaddr[0]) or peer[1] != port:
+                raise UnsafeURLError("connected peer does not match the pinned public address")
+            return sock
+        except UnsafeURLError:
+            sock.close()
+            raise
+        except OSError as error:
+            sock.close()
+            last_error = error
+    raise last_error
+
+
+class PublicHTTPSConnection(http.client.HTTPSConnection):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._create_connection = connect_public
+
+    def connect(self):
+        if self._tunnel_host:
+            raise UnsafeURLError("proxy tunnels are disabled in strict public mode")
+        # Keep the original hostname for certificate verification, SNI and Host;
+        # only the underlying TCP connection is pinned, never rewrite the URL to an IP.
+        super().connect()
+
+
+class PublicHTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        validate_public_url(req.full_url)
+        return self.do_open(PublicHTTPSConnection, req, context=self._context)
+
+
+class PublicRedirect(Redirect308):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        newurl = normalize_public_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+    def http_error_302(self, req, fp, code, msg, headers):
+        # Validate Location before urllib quotes/normalises it or rejects its scheme.
+        location = headers.get("location") or headers.get("uri")
+        if location is not None:
+            if re.search(r"[\s\x00-\x1f\x7f\\]", location):
+                raise UnsafeURLError("redirect contains whitespace, control characters or backslashes")
+            destination = normalize_public_url(urljoin(req.full_url, location))
+            # Normalize before urllib's redirect quoting (which uses Latin-1).
+            # Keep original response headers untouched; only redirect handling uses this map.
+            headers = {key.lower(): value for key, value in headers.items()}
+            headers["location"] = destination
+        return super().http_error_302(req, fp, code, msg, headers)
+
+    http_error_301 = http_error_303 = http_error_307 = http_error_308 = http_error_302
+
+
+def public_opener(context):
+    # Explicit allow-list, not build_opener's defaults: no HTTP, FTP, file, data or
+    # ProxyHandler (including system proxies on macOS). Unknown schemes fail closed.
+    opener = urllib.request.OpenerDirector()
+    for handler in (urllib.request.UnknownHandler(), urllib.request.HTTPDefaultErrorHandler(),
+                    PublicRedirect(), PublicHTTPSHandler(context=context),
+                    urllib.request.HTTPErrorProcessor()):
+        opener.add_handler(handler)
+    return opener
+
+
+def probe(url, method, strict_public=False):
+    """Return (status, final_url, body_text). body_text is '' for HEAD.
+
+    strict_public is for untrusted PR data only; weekly/local checks retain their
+    existing environment/system-proxy behaviour and ordinary redirect handling.
+    """
+    if strict_public:
+        url = normalize_public_url(url)
     req = urllib.request.Request(url, method=method, headers={
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml,*/*;q=0.8" if method == "GET" else "*/*",
         "Accept-Language": "en-US,en;q=0.9",
     })
     ctx = ssl.create_default_context()
-    handlers = [Redirect308, urllib.request.HTTPSHandler(context=ctx)]
-    if NO_PROXY:
-        # build_opener inherits the environment's proxies otherwise, including the
-        # system-wide one macOS exposes through getproxies() with no env var set.
-        handlers.insert(0, urllib.request.ProxyHandler({}))
-    opener = urllib.request.build_opener(*handlers)
+    if strict_public:
+        opener = public_opener(ctx)
+    else:
+        handlers = [Redirect308, urllib.request.HTTPSHandler(context=ctx)]
+        if NO_PROXY:
+            # build_opener inherits environment/system proxies in ordinary mode only.
+            handlers.insert(0, urllib.request.ProxyHandler({}))
+        opener = urllib.request.build_opener(*handlers)
     with opener.open(req, timeout=TIMEOUT) as r:
         body = r.read(BODY_BYTES).decode("utf-8", "replace") if method == "GET" else ""
         return r.status, r.geturl(), body
@@ -264,7 +454,7 @@ def review_titles(previous, observed, accept=False, threshold=TITLE_CHANGE_THRES
     return changes, updated
 
 
-def check_one(url, expect_js=False, title_sink=None):
+def check_one(url, expect_js=False, title_sink=None, strict_public=False):
     """Return (status, detail). status in {ok, blocked, broken}.
 
     `expect_js` is the entry's `linkcheck_js` flag: the page is a known JavaScript app
@@ -281,7 +471,15 @@ def check_one(url, expect_js=False, title_sink=None):
          not silently reported as ok)
     A redirect within the same domain is reported in the detail string instead.
     """
-    orig = urlsplit(url)
+    comparison_url = url
+    if strict_public:
+        try:
+            comparison_url = normalize_public_url(url)
+        except UnsafeURLError as error:
+            return ("broken", "unsafe URL: %s" % error)
+    # Compare wire identities so Unicode-to-IDNA normalization isn't a fake rebrand
+    # or redirect; the caller's original resource URL remains untouched for reports.
+    orig = urlsplit(comparison_url)
     last = None
     pending = None  # a network-level `broken` waiting for confirmation on the other method
     for method in ("GET", "HEAD"):
@@ -289,7 +487,11 @@ def check_one(url, expect_js=False, title_sink=None):
         network_broken = False
         for attempt in range(RETRIES + 1):
             try:
-                code, final, body = probe(url, method)
+                # Preserve the two-argument probe contract for existing weekly callers/tests.
+                code, final, body = (probe(url, method, strict_public=True) if strict_public
+                                     else probe(url, method))
+            except UnsafeURLError as error:
+                return ("broken", "unsafe URL: %s" % error)
             except urllib.error.HTTPError as e:
                 last = "HTTP %d" % e.code
                 if e.code in BLOCKED_CODES:
@@ -350,7 +552,8 @@ def check_one(url, expect_js=False, title_sink=None):
                     # Reported out of band so this function keeps its (status, detail) shape
                     # for every other caller. See TITLE_STATE_PATH for what uses it.
                     title_sink.append(text)
-            moved = "" if (final or url).rstrip("/") == url.rstrip("/") else " -> %s" % final
+            moved = ("" if (final or comparison_url).rstrip("/") == comparison_url.rstrip("/")
+                     else " -> %s" % final)
             return ("ok", "%d%s" % (code, moved))
         if verdict:
             if network_broken:

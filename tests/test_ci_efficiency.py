@@ -246,6 +246,20 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("if: needs.build.outputs.responsive_needed != 'false'", responsive)
         self.assertIn('python3 scripts/check_responsive.py --chrome "${{ steps.chrome.outputs.path }}"', responsive)
 
+    def test_browser_job_reuses_complete_same_run_build_payload(self):
+        build, responsive = self.workflow.split("\n  responsive:\n", 1)
+        self.assertIn("python scripts/build_site.py --out site/data", build)
+        self.assertIn("python scripts/build_llms.py", build)
+        self.assertIn("actions/upload-artifact@v4", build)
+        self.assertIn("path: site/", build)
+        self.assertIn("if-no-files-found: error", build)
+        self.assertIn("actions/download-artifact@v4", responsive)
+        self.assertIn("path: site/", responsive)
+        self.assertIn("name: responsive-site", build)
+        self.assertIn("name: responsive-site", responsive)
+        self.assertNotIn("scripts/build_site.py", responsive)
+        self.assertNotIn("run-id:", responsive)
+
     def test_pr_cancellation_and_read_only_default_checkout(self):
         self.assertIn("group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}", self.workflow)
         self.assertIn("cancel-in-progress: ${{ github.event_name == 'pull_request' }}", self.workflow)

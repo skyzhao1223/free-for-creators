@@ -52,7 +52,12 @@
       "description_zh_tw": "Pablo Stanley 的混搭插畫庫，涵蓋人物與場景。",
       "description_ja": "Pablo Stanleyによる人物イラストのミックス＆マッチライブラリ。",
       "notes_ja": "",
-      "description_ko": "Pablo Stanley 의 인물 중심 믹스앤매치 일러스트레이션 라이브러리."
+      "description_ko": "Pablo Stanley 의 인물 중심 믹스앤매치 일러스트레이션 라이브러리.",
+"signup": "unknown",
+      "license_source": "https://www.humaaans.com/",
+      "notes": "The original illustration library is CC0; Blush editor and membership services have separate terms. Download account requirement unverified.",
+      "notes_zh": "原始插画库为 CC0；Blush 编辑器与会员服务另有条款。下载是否需要账号尚未核实。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Open Peeps",
@@ -84,7 +89,11 @@
       "description_zh_tw": "Pablo Stanley 的免費隨性塗鴉插畫。",
       "description_ja": "Pablo Stanleyによる無料スケッチ風ドゥードーイラスト。",
       "notes_ja": "",
-      "description_ko": "Pablo Stanley 의 무료 스케치 스타일 도돌 일러스트레이션."
+      "description_ko": "Pablo Stanley 의 무료 스케치 스타일 도돌 일러스트레이션.",
+"license_source": "https://www.opendoodles.com/about",
+      "notes": "CC0 applies to the original illustrations downloadable from this site, not the separate Blush editor or membership services.",
+      "notes_zh": "CC0 适用于此站可下载的原始插画，不泛指 Blush 编辑器或会员服务。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "DrawKit",
@@ -459,9 +468,9 @@
     },
     {
       "name": "3dicons",
-      "url": "https://3dicons.co/",
-      "description": "Open-source 3D icon library with 5,000+ rendered icons.",
-      "description_zh": "开源 3D 图标库，含 5,000+ 渲染图标。",
+      "url": "https://3dicons.co/collection/b68cf8-v1",
+      "description": "The original V1 CC0 collection of Blender-made 3D icons and rendered images.",
+      "description_zh": "最初的 V1 CC0 图标合集，含用 Blender 制作的 3D 图标渲染图。",
       "license": "CC0",
       "license_family": "cc0",
       "attribution": "not-required",
@@ -470,13 +479,18 @@
       "description_zh_tw": "超過 5,000 個渲染完成的開放原始碼 3D 圖示庫。",
       "description_ja": "5,000 以上のレンダリング済みアイコンを含むオープンソース 3D アイコンライブラリ。",
       "notes_ja": "",
-      "description_ko": "5,000 개 이상의 렌더링된 아이콘을 포함한 오픈소스 3D 아이콘 라이브러리입니다."
+      "description_ko": "5,000 개 이상의 렌더링된 아이콘을 포함한 오픈소스 3D 아이콘 라이브러리입니다.",
+"signup": "unknown",
+      "license_source": "https://3dicons.co/about",
+      "notes": "V1 collection only. Later collections and Pro/editor outputs need separate licence checks. Download account requirement unverified.",
+      "notes_zh": "仅收录 V1 合集；后续合集与 Pro／编辑器输出需另核许可。下载是否需要账号尚未核实。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Openclipart",
       "url": "https://openclipart.org/",
-      "description": "Long-running community clipart library, everything CC0.",
-      "description_zh": "老牌社区剪贴画库，全部 CC0。",
+      "description": "Community clipart library whose uploads are released under CC0.",
+      "description_zh": "社区剪贴画库，上传作品按站方政策以 CC0 发布。",
       "license": "CC0",
       "license_family": "cc0",
       "attribution": "not-required",
@@ -485,7 +499,11 @@
       "description_zh_tw": "長期運作的社群剪貼圖庫，全部為 CC0。",
       "description_ja": "長年運営されるコミュニティクリップアートライブラリ。すべて CC0。",
       "notes_ja": "",
-      "description_ko": "오랜 역사를 가진 커뮤니티 클립아트 라이브러리로, 모든 항목이 CC0 입니다."
+      "description_ko": "오랜 역사를 가진 커뮤니티 클립아트 라이브러리로, 모든 항목이 CC0 입니다.",
+"license_source": "https://openclipart.org/share",
+      "notes": "The site uses CC0 for uploads, but flags doubtful provenance/licensing with pd_issue. Avoid flagged items and check third-party rights for sensitive uses.",
+      "notes_zh": "站方按 CC0 发布上传作品，但会用 pd_issue 标记来源／许可存疑的作品；避开这些标记，敏感用途另核第三方权利。",
+      "license_checked": "2026-11-17"
     },
     {
       "name": "Simple Icons",
