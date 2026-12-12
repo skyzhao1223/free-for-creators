@@ -48,12 +48,11 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required",
+      "signup": "unknown",
       "description_zh_tw": "Pablo Stanley 的混搭插畫庫，涵蓋人物與場景。",
       "description_ja": "Pablo Stanleyによる人物イラストのミックス＆マッチライブラリ。",
       "notes_ja": "",
       "description_ko": "Pablo Stanley 의 인물 중심 믹스앤매치 일러스트레이션 라이브러리.",
-"signup": "unknown",
       "license_source": "https://www.humaaans.com/",
       "notes": "The original illustration library is CC0; Blush editor and membership services have separate terms. Download account requirement unverified.",
       "notes_zh": "原始插画库为 CC0；Blush 编辑器与会员服务另有条款。下载是否需要账号尚未核实。",
@@ -90,7 +89,7 @@
       "description_ja": "Pablo Stanleyによる無料スケッチ風ドゥードーイラスト。",
       "notes_ja": "",
       "description_ko": "Pablo Stanley 의 무료 스케치 스타일 도돌 일러스트레이션.",
-"license_source": "https://www.opendoodles.com/about",
+      "license_source": "https://www.opendoodles.com/about",
       "notes": "CC0 applies to the original illustrations downloadable from this site, not the separate Blush editor or membership services.",
       "notes_zh": "CC0 适用于此站可下载的原始插画，不泛指 Blush 编辑器或会员服务。",
       "license_checked": "2026-11-17"
@@ -475,12 +474,11 @@
       "license_family": "cc0",
       "attribution": "not-required",
       "monetization": "allowed",
-      "signup": "not-required",
+      "signup": "unknown",
       "description_zh_tw": "超過 5,000 個渲染完成的開放原始碼 3D 圖示庫。",
       "description_ja": "5,000 以上のレンダリング済みアイコンを含むオープンソース 3D アイコンライブラリ。",
       "notes_ja": "",
       "description_ko": "5,000 개 이상의 렌더링된 아이콘을 포함한 오픈소스 3D 아이콘 라이브러리입니다.",
-"signup": "unknown",
       "license_source": "https://3dicons.co/about",
       "notes": "V1 collection only. Later collections and Pro/editor outputs need separate licence checks. Download account requirement unverified.",
       "notes_zh": "仅收录 V1 合集；后续合集与 Pro／编辑器输出需另核许可。下载是否需要账号尚未核实。",
@@ -500,7 +498,7 @@
       "description_ja": "長年運営されるコミュニティクリップアートライブラリ。すべて CC0。",
       "notes_ja": "",
       "description_ko": "오랜 역사를 가진 커뮤니티 클립아트 라이브러리로, 모든 항목이 CC0 입니다.",
-"license_source": "https://openclipart.org/share",
+      "license_source": "https://openclipart.org/share",
       "notes": "The site uses CC0 for uploads, but flags doubtful provenance/licensing with pd_issue. Avoid flagged items and check third-party rights for sensitive uses.",
       "notes_zh": "站方按 CC0 发布上传作品，但会用 pd_issue 标记来源／许可存疑的作品；避开这些标记，敏感用途另核第三方权利。",
       "license_checked": "2026-11-17"
@@ -900,6 +898,22 @@
       "notes_ja": "クレジットは画像ページに指定がある場合のみ必要。商用の完成デザインは無料。PNG単体の転売・再配布は不可。グッズ、プリントオンデマンド、抽出可能なテンプレート素材には書面許可が必要。",
       "description_ko": "투명 배경 PNG 그래픽. 벵골 서예, 벵골 타이포그래피, 행사용 아트를 제공합니다.",
       "notes_ko": "이미지 페이지에 명시된 경우에만 출처 표기가 필요하며 상업적 완성물은 무료입니다. PNG 단독 재판매·재배포 금지. 굿즈, 주문제작 인쇄, 추출 가능한 템플릿 자산은 서면 허가가 필요합니다."
+    },
+    {
+      "name": "GFXMint",
+      "url": "https://gfxmint.com/",
+      "description": "CC0 1.0 transparent PNG game icons, 9-slice UI kits, and seamless VFX masks for indie game developers.",
+      "description_zh": "CC0 1.0 透明 PNG 游戏图标、9-Slice UI 套件与无缝 VFX 遮罩库，面向独立游戏开发者。",
+      "license": "CC0",
+      "license_family": "cc0",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Prebuilt library (10,000+ icons, UI kits, and VFX masks) is CC0 with 2 free daily downloads; custom AI icon generation uses one-time credit packs.",
+      "notes_zh": "预制素材库（10,000+ 图标、UI 套件与 VFX 遮罩）为 CC0，每日可免费下载 2 次；自定义 AI 图标生成另计一次性积分包。",
+      "submitted_by": "linsimon42-art",
+      "license_checked": "2026-12-12",
+      "license_source": "https://gfxmint.com/"
     }
   ]
 }
