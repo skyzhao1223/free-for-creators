@@ -105,6 +105,22 @@
       "description_zh_tw": "漸層預設庫，每個預設提供可複製的 CSS 與 SVG 程式碼。",
       "description_ja": "グラデーションライブラリ。各プリセットでコピー可能なCSSとSVGを提供。",
       "description_ko": "각 프리셋에 대해 복사 가능한 CSS 및 SVG를 제공하는 그라데이션 라이브러리."
+    },
+    {
+      "name": "Color by Number Palette",
+      "url": "https://github.com/soler-yang/color-by-number-palette",
+      "description": "OKLab perceptual color palette quantizer and numbered region toolkit for printable art.",
+      "description_zh": "基于 OKLab 感知色彩空间的配色量化与可打印编号填色分区工具集。",
+      "license": "MIT",
+      "license_family": "permissive",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "license_checked": "2026-12-14",
+      "license_source": "https://raw.githubusercontent.com/soler-yang/color-by-number-palette/main/LICENSE",
+      "description_zh_tw": "基於 OKLab 感知色彩空間的配色量化與可列印編號填色分區工具集。",
+      "description_ja": "OKLab知覚色空間によるカラーパレット量子化・印刷向け塗り絵配色ツールキット。",
+      "description_ko": "OKLab 지각 색공간 기반 컬러 팔레트 양자화 및 인쇄용 색칠 팔레트 툴킷."
     }
   ]
 }
