@@ -12,18 +12,18 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-231-blue" alt="231 resources">
+  <img src="https://img.shields.io/badge/resources-232-blue" alt="232 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *链接最近校验于 2026-12-15：183 正常 · 46 需人工确认 · 0 死链。*
 
-> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、231 个资源。
+> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、232 个资源。
 
-**一眼看数据**：170 条 💚 可直接用于货币化内容 · 145 条 ➖ 无需署名 · 176 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 15 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：171 条 💚 可直接用于货币化内容 · 146 条 ➖ 无需署名 · 177 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 15 条含 CC0 素材（需逐项筛选）。
 
-**许可核验记录**：53 条有核验日期与来源，178 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。
+**许可核验记录**：54 条有核验日期与来源，178 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -51,7 +51,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 ## 目录
 
 - [音乐](#音乐) — 24 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
-- [音效](#音效) — 17 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
+- [音效](#音效) — 18 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
 - [视频素材](#视频素材) — 19 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
 - [图片素材](#图片素材) — 33 个资源 · 免费摄影图片，从现代图库到博物馆级公有领域档案。
 - [字体](#字体) — 21 个资源 · 可免费商用的字体，含中日韩字体家族。
@@ -120,6 +120,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [DailySounds](https://dailysounds.org/) <sup>[@jaydenhertz](https://github.com/jaydenhertz)</sup> | 免费音效库，涵盖 UI、打击、爆炸、科幻、脚步、氛围与梗类片段；可在线试听并下载 MP3/WAV/OGG，可商用、免署名。 _注册要求未能确认：未在干净浏览器里验证下载流程。片名、品牌或名人相关的音效属于粉丝/梗类内容，商用前请看清。禁止转售、再分发及注册 Content ID。_ | DailySounds Sound License | — | 💚 可商用 | ❓ |
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 个温馨音效（WAV 与 OGG），适用于种田、烹饪与宠物游戏，含 5 个循环音；免费样包，可用于商业项目。 _可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。_ | Hearthlight sampler licence (custom royalty-free) | — | 💚 可商用 | — |
 | [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。 _itch.io 页面声明免费、可商用且免署名，购买页提供免账号下载入口；音效不得作为音效转售、注册 Content ID 或铸成 NFT，完整条款见 LICENSE.txt。_ | Reelhouse 00 custom royalty-free licence | — | 💚 可商用 | — |
+| [Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler](https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 48 个攀爬、移动与跑酷音效（WAV/OGG，含 9 个循环），覆盖绳索、梯子、钩爪、滑索与翻越；可免费商用。 _商业项目可免费使用且无需署名；音效不得转售、再分发或作为可提取的松散音频提供，不得注册 Content ID 或铸成 NFT。许可已在维护者公开仓库核验。_ | Clamber 00 sound effects licence (custom royalty-free) | — | 💚 可商用 | — |
 
 ## 视频素材
 

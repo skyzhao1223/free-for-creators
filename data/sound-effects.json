@@ -322,6 +322,28 @@
       "notes_ja": "Itch.ioは「無料・ロイヤリティフリー・商用利用・クレジット不要・アカウント不要のダウンロードリンク」と明記。転売・Content ID登録・NFT化不可。詳細はLICENSE.txt参照。",
       "description_ko": "슬롯, 룰렛, 주사위, 칩을 위한 46 개 카지노 사운드 효과 (WAV/OGG, 6 개 루프) 로열티 프리 상업 이용 가능 크레딧 불필요",
       "notes_ko": "크레딧 없이 상업 이용 가능; 사운드 재판매/Content-ID 주장/NFT 발행 불가. 전체 약관 LICENSE.txt 참조 (다운로드 링크 별도)"
+    },
+    {
+      "name": "Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler",
+      "url": "https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler",
+      "description": "48 climbing, traversal and parkour SFX (WAV/OGG, 9 loops) for rope, ladders, grappling, ziplines and vaults; free for commercial use.",
+      "description_zh": "48 个攀爬、移动与跑酷音效（WAV/OGG，含 9 个循环），覆盖绳索、梯子、钩爪、滑索与翻越；可免费商用。",
+      "license": "Clamber 00 sound effects licence (custom royalty-free)",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Commercial projects allowed without credit; no resale or redistribution of the sounds, no loose extractable folders, no Content ID claims or NFTs. Licence verified in the maintainer's public repo.",
+      "notes_zh": "商业项目可免费使用且无需署名；音效不得转售、再分发或作为可提取的松散音频提供，不得注册 Content ID 或铸成 NFT。许可已在维护者公开仓库核验。",
+      "submitted_by": "onefreeman1337",
+      "license_checked": "2026-12-15",
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler/LICENSE.txt",
+      "description_zh_tw": "48 個攀爬、移動與跑酷音效（WAV/OGG，含 9 個循環），涵蓋繩索、梯子、钩爪、滑索與翻越；可免費商用。",
+      "notes_zh_tw": "商業專案可免費使用且無需署名；音效不得轉售、再分發或作為可擷取的鬆散音訊提供，不得註冊 Content ID 或鑄成 NFT。授權已在維護者公開倉庫核驗。",
+      "description_ja": "登高・移動・パルクールSFX 48個（WAV/OGG、9ループ）。ロープ、はしご、グラップル、ジップライン、壁走り向け。商用利用可。",
+      "notes_ja": "商用プロジェクトはクレジット不要。音声の転売・再配布、抽出可能な単体ファイルの配布、Content ID登録、NFT化は不可。ライセンスは維持者の公開リポジトリで確認。",
+      "description_ko": "등반, 이동, 파쿠르 SFX 48개(WAV/OGG, 9개 루프). 로프, 사다리, 그래플, 집라인, 볼트용. 상업적 이용 가능.",
+      "notes_ko": "상업 프로젝트는 크레딧 없이 사용 가능. 사운드 재판매·재배포, 추출 가능한 단독 파일 제공, Content ID 등록, NFT 제작 불가. 라이선스는 유지자 공개 저장소에서 확인."
     }
   ]
 }
