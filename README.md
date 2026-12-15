@@ -12,18 +12,18 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-230-blue" alt="230 resources">
+  <img src="https://img.shields.io/badge/resources-231-blue" alt="231 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *Links last verified 2026-12-15: 183 ok · 46 need a browser · 0 broken.*
 
-> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 230 resources in 11 categories.
+> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 231 resources in 11 categories.
 
-**At a glance:** 169 entries are 💚 safe for monetized content · 144 need ➖ no attribution · 175 need 🔓 no account · 36 are entirely CC0 / public domain · 15 more mix in CC0 items (filter per asset).
+**At a glance:** 170 entries are 💚 safe for monetized content · 145 need ➖ no attribution · 176 need 🔓 no account · 36 are entirely CC0 / public domain · 15 more mix in CC0 items (filter per asset).
 
-**Licence provenance:** 52 entries have a recorded check date and source; 178 do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.
+**Licence provenance:** 53 entries have a recorded check date and source; 178 do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.
 
 Every entry answers three questions that decide whether a free asset is actually usable:
 
@@ -56,7 +56,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 - [Stock Photos](#stock-photos) — 33 resources · Free photography, from modern stock to museum-grade public domain archives.
 - [Fonts](#fonts) — 21 resources · Typefaces free for commercial use, including CJK families.
 - [Graphics & Icons](#graphics--icons) — 51 resources · Illustrations, icons, vectors and clipart for thumbnails, sites, slides and branding.
-- [Colors & Gradients](#colors--gradients) — 6 resources · Palettes and gradients you can copy into a design, each with a stated license.
+- [Colors & Gradients](#colors--gradients) — 7 resources · Palettes and gradients you can copy into a design, each with a stated license.
 - [Video Production](#video-production) — 10 resources · LUTs, color grading assets, transitions and editor templates.
 - [Mockups & Design Templates](#mockups--design-templates) — 12 resources · PSD/device mockups, thumbnail and social media templates.
 - [3D & Game Assets](#3d--game-assets) — 28 resources · Models, HDRIs, PBR textures, characters and game-ready asset packs.
@@ -285,6 +285,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Radix Colors](https://www.radix-ui.com/colors) | 12-step colour scales with dark and alpha variants, for interfaces and charts. | MIT | — | 💚 Allowed | — |
 | [WebGradients](https://webgradients.com/) | 180 linear gradients as CSS, with Sketch and PSD downloads. _The site states free commercial use; the repository carries an MIT licence._ | MIT (site states free commercial use) | — | 💚 Allowed | — |
 | [uiGradients](https://uigradients.com/) | Gradient library with copyable CSS and SVG for each preset. | MIT | — | 💚 Allowed | — |
+| [Color by Number Palette](https://github.com/soler-yang/color-by-number-palette) | OKLab perceptual color palette quantizer and numbered region toolkit for printable art. | MIT | — | 💚 Allowed | — |
 
 ## Video Production
 
