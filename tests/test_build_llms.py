@@ -5,6 +5,7 @@ of each enum — so the failure mode is not a crash but a model quoting a number
 contradicts. The enum tables are checked against the schema for exactly that reason.
 License: CC0.
 """
+import os
 import sys
 import tempfile
 import unittest
