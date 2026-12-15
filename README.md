@@ -285,7 +285,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Radix Colors](https://www.radix-ui.com/colors) | 12-step colour scales with dark and alpha variants, for interfaces and charts. | MIT | — | 💚 Allowed | — |
 | [WebGradients](https://webgradients.com/) | 180 linear gradients as CSS, with Sketch and PSD downloads. _The site states free commercial use; the repository carries an MIT licence._ | MIT (site states free commercial use) | — | 💚 Allowed | — |
 | [uiGradients](https://uigradients.com/) | Gradient library with copyable CSS and SVG for each preset. | MIT | — | 💚 Allowed | — |
-| [Color by Number Palette](https://github.com/soler-yang/color-by-number-palette) | OKLab perceptual color palette quantizer and numbered region toolkit for printable art. | MIT | — | 💚 Allowed | — |
+| [Color by Number Palette](https://github.com/soler-yang/color-by-number-palette) <sup>[@soler-yang](https://github.com/soler-yang)</sup> | OKLab perceptual color palette quantizer and numbered region toolkit for printable art. | MIT | — | 💚 Allowed | — |
 
 ## Video Production
 
@@ -400,6 +400,7 @@ Thanks to everyone whose suggestion or pull request landed here:
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
+- [@soler-yang](https://github.com/soler-yang)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
 

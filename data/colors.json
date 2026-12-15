@@ -120,7 +120,8 @@
       "license_source": "https://raw.githubusercontent.com/soler-yang/color-by-number-palette/main/LICENSE",
       "description_zh_tw": "基於 OKLab 感知色彩空間的配色量化與可列印編號填色分區工具集。",
       "description_ja": "OKLab知覚色空間によるカラーパレット量子化・印刷向け塗り絵配色ツールキット。",
-      "description_ko": "OKLab 지각 색공간 기반 컬러 팔레트 양자화 및 인쇄용 색칠 팔레트 툴킷."
+      "description_ko": "OKLab 지각 색공간 기반 컬러 팔레트 양자화 및 인쇄용 색칠 팔레트 툴킷.",
+      "submitted_by": "soler-yang"
     }
   ]
 }

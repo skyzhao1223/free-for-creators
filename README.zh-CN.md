@@ -285,7 +285,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Radix Colors](https://www.radix-ui.com/colors) | 12 级色阶，含深色与透明变体，适用于界面与图表。 | MIT | — | 💚 可商用 | — |
 | [WebGradients](https://webgradients.com/) | 180 个线性渐变，提供 CSS 以及 Sketch、PSD 下载。 _站点声明可免费商用；代码仓库采用 MIT 许可。_ | MIT (site states free commercial use) | — | 💚 可商用 | — |
 | [uiGradients](https://uigradients.com/) | 渐变库，每个预设都提供可复制的 CSS 与 SVG。 | MIT | — | 💚 可商用 | — |
-| [Color by Number Palette](https://github.com/soler-yang/color-by-number-palette) | 基于 OKLab 感知色彩空间的配色量化与可打印编号填色分区工具集。 | MIT | — | 💚 可商用 | — |
+| [Color by Number Palette](https://github.com/soler-yang/color-by-number-palette) <sup>[@soler-yang](https://github.com/soler-yang)</sup> | 基于 OKLab 感知色彩空间的配色量化与可打印编号填色分区工具集。 | MIT | — | 💚 可商用 | — |
 
 ## 视频制作
 
@@ -400,6 +400,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
+- [@soler-yang](https://github.com/soler-yang)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
 
