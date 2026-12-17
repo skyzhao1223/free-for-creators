@@ -898,6 +898,27 @@
       "notes_ja": "クレジットは画像ページに指定がある場合のみ必要。商用の完成デザインは無料。PNG単体の転売・再配布は不可。グッズ、プリントオンデマンド、抽出可能なテンプレート素材には書面許可が必要。",
       "description_ko": "투명 배경 PNG 그래픽. 벵골 서예, 벵골 타이포그래피, 행사용 아트를 제공합니다.",
       "notes_ko": "이미지 페이지에 명시된 경우에만 출처 표기가 필요하며 상업적 완성물은 무료입니다. PNG 단독 재판매·재배포 금지. 굿즈, 주문제작 인쇄, 추출 가능한 템플릿 자산은 서면 허가가 필요합니다."
+    },
+    {
+      "name": "DesignSttock",
+      "url": "https://designsttock.com/",
+      "description": "Free wallpapers, stock images, backgrounds and vector icon sets for commercial use.",
+      "description_zh": "免费壁纸、图库图片、背景与矢量图标集，可用于商业用途。",
+      "license": "DesignSttock Licence",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "optional",
+      "notes": "Three guest downloads; free account for unlimited. Use inside a larger creation; no standalone resale, redistribution or logo use. Designs are AI-assisted.",
+      "notes_zh": "访客可下载 3 次，免费账号不限量。须用于更大作品之中；不得单独转售、再分发或用作标志。素材由 AI 辅助生成。",
+      "description_zh_tw": "免費桌布、圖庫圖片、背景與向量圖示集，可用於商業用途。",
+      "notes_zh_tw": "訪客可下載 3 次，免費帳號不限量。須用於更大作品之中；不得單獨轉售、再分發或用作標誌。素材由 AI 輔助生成。",
+      "description_ja": "商用利用可能な無料の壁紙、ストック画像、背景、ベクターアイコンセット。",
+      "notes_ja": "ゲストは3回までダウンロード可能。無料アカウントで無制限。より大きな作品の一部として使用し、単体での転売・再配布やロゴ使用は不可。素材はAI支援で生成。",
+      "description_ko": "상업적 사용이 가능한 무료 배경화면, 스톡 이미지, 배경 및 벡터 아이콘 세트.",
+      "notes_ko": "게스트 다운로드는 3회까지, 무료 계정은 무제한. 더 큰 창작물의 일부로 사용해야 하며 단독 재판매·재배포나 로고 사용은 불가. 소재는 AI 보조로 생성.",
+      "license_checked": "2026-12-17",
+      "license_source": "https://designsttock.com/licence"
     }
   ]
 }
