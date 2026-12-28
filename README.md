@@ -273,7 +273,7 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [UXWing](https://uxwing.com/) | Icon library with SVG and PNG downloads in several styles, plus an SVG editor. _Reselling the icons is not permitted; brand logos and icon names follow a separate section of the licence._ | Site licence (commercial use, no attribution) | — | 💚 Allowed | — |
 | [Oreo Doodle Icons](https://doodle.oreoui.com/) <sup>[@nicoletangnan](https://github.com/nicoletangnan)</sup> | Hand-drawn SVG icons that draw themselves and wiggle, as plain SVG files or React components. _The free icons are MIT on GitHub and npm (@oreo-design/doodle-icons); the separate paid Pro set is not part of this entry._ | MIT | — | 💚 Allowed | — |
 | [FREPNG](https://frepng.com/) <sup>[@Moly230](https://github.com/Moly230)</sup> | Free transparent PNG graphics, including Bengali calligraphy, Bangla typography and cultural-event artwork. _Credit if image page says so; commercial finished designs free. No resale or standalone redistribution; merchandise, print-on-demand and extractable template assets need written permission._ | FREPNG Standard Image License | ❓ Varies | ⚠️ Conditional | — |
-| [DesignSttock](https://designsttock.com/) | Free wallpapers, stock images, backgrounds and vector icon sets for commercial use. _Three guest downloads; free account for unlimited. Use inside a larger creation; no standalone resale, redistribution or logo use. Designs are AI-assisted._ | DesignSttock Licence | — | 💚 Allowed | Optional |
+| [DesignSttock](https://designsttock.com/) <sup>[@BNWworks](https://github.com/BNWworks)</sup> | Free wallpapers, stock images, backgrounds and vector icon sets for commercial use. _Three guest downloads; free account for unlimited. Use inside a larger creation; no standalone resale, redistribution or logo use. Designs are AI-assisted._ | DesignSttock Licence | — | 💚 Allowed | Optional |
 
 ## Colors & Gradients
 
@@ -402,6 +402,7 @@ Thanks to everyone whose suggestion or pull request landed here:
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
+- [@BNWworks](https://github.com/BNWworks)
 - [@soler-yang](https://github.com/soler-yang)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)

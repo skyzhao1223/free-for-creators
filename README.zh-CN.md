@@ -273,7 +273,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [UXWing](https://uxwing.com/) | 提供多种风格 SVG/PNG 下载的图标库，内置 SVG 编辑器。 _不允许转售图标；品牌 logo 与图标名称适用许可中的单独条款。_ | Site licence (commercial use, no attribution) | — | 💚 可商用 | — |
 | [Oreo Doodle Icons](https://doodle.oreoui.com/) <sup>[@nicoletangnan](https://github.com/nicoletangnan)</sup> | 手绘 SVG 图标，会自己画出来并持续轻微抖动，提供 SVG 文件与 React 组件。 _免费图标在 GitHub 与 npm（@oreo-design/doodle-icons）上以 MIT 发布；另售的 Pro 图标不在这个条目里。_ | MIT | — | 💚 可商用 | — |
 | [FREPNG](https://frepng.com/) <sup>[@Moly230](https://github.com/Moly230)</sup> | 免费透明背景 PNG 图形，含孟加拉书法、孟加拉文排版与节庆主题素材。 _仅当图片页面注明时才需署名；商业成品设计可免费使用。不得转售或单独再分发 PNG；周边商品、按需印刷及可提取的模板素材需书面许可。_ | FREPNG Standard Image License | ❓ 逐项而定 | ⚠️ 有条件 | — |
-| [DesignSttock](https://designsttock.com/) | 免费壁纸、图库图片、背景与矢量图标集，可用于商业用途。 _访客可下载 3 次，免费账号不限量。须用于更大作品之中；不得单独转售、再分发或用作标志。素材由 AI 辅助生成。_ | DesignSttock Licence | — | 💚 可商用 | 可选 |
+| [DesignSttock](https://designsttock.com/) <sup>[@BNWworks](https://github.com/BNWworks)</sup> | 免费壁纸、图库图片、背景与矢量图标集，可用于商业用途。 _访客可下载 3 次，免费账号不限量。须用于更大作品之中；不得单独转售、再分发或用作标志。素材由 AI 辅助生成。_ | DesignSttock Licence | — | 💚 可商用 | 可选 |
 
 ## 配色与渐变
 
@@ -402,6 +402,7 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
+- [@BNWworks](https://github.com/BNWworks)
 - [@soler-yang](https://github.com/soler-yang)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
