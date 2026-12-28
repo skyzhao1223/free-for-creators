@@ -12,18 +12,18 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-233-blue" alt="233 resources">
+  <img src="https://img.shields.io/badge/resources-242-blue" alt="242 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *链接最近校验于 2026-12-21：187 正常 · 44 需人工确认 · 0 死链。*
 
-> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、233 个资源。
+> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。11 个分类、242 个资源。
 
-**一眼看数据**：172 条 💚 可直接用于货币化内容 · 147 条 ➖ 无需署名 · 177 条 🔓 无需注册 · 36 条整站属 CC0 / 公有领域 · 另有 15 条含 CC0 素材（需逐项筛选）。
+**一眼看数据**：180 条 💚 可直接用于货币化内容 · 155 条 ➖ 无需署名 · 185 条 🔓 无需注册 · 37 条整站属 CC0 / 公有领域 · 另有 15 条含 CC0 素材（需逐项筛选）。
 
-**许可核验记录**：55 条有核验日期与来源，178 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。
+**许可核验记录**：64 条有核验日期与来源，178 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。
 
 每条资源都回答了决定「免费」素材能否放心用的三个问题：
 
@@ -51,15 +51,15 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 ## 目录
 
 - [音乐](#音乐) — 24 个资源 · 适合视频、直播、播客与游戏的免版税、无版权风险音乐。
-- [音效](#音效) — 18 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
+- [音效](#音效) — 20 个资源 · 面向视频、游戏、播客与直播的免费音效库、音效包与氛围音。
 - [视频素材](#视频素材) — 19 个资源 · 免费视频片段与 B-roll，含 4K、历史档案与公有领域素材。
 - [图片素材](#图片素材) — 33 个资源 · 免费摄影图片，从现代图库到博物馆级公有领域档案。
 - [字体](#字体) — 21 个资源 · 可免费商用的字体，含中日韩字体家族。
 - [图形与图标](#图形与图标) — 52 个资源 · 用于封面、网站、幻灯片与品牌的插画、图标、矢量图与剪贴画。
 - [配色与渐变](#配色与渐变) — 7 个资源 · 可复制到设计中的配色与渐变，每项都注明许可证。
-- [视频制作](#视频制作) — 10 个资源 · LUT、调色资产、转场与剪辑软件模板。
+- [视频制作](#视频制作) — 12 个资源 · LUT、调色资产、转场与剪辑软件模板。
 - [样机与设计模板](#样机与设计模板) — 12 个资源 · PSD/设备样机、封面图与社交媒体模板。
-- [3D 与游戏素材](#3d-与游戏素材) — 28 个资源 · 模型、HDRI、PBR 材质、角色与游戏即用素材包。
+- [3D 与游戏素材](#3d-与游戏素材) — 33 个资源 · 模型、HDRI、PBR 材质、角色与游戏即用素材包。
 - [聚合搜索](#聚合搜索) — 9 个资源 · 跨开放许可图片、音频与媒体的聚合搜索。
 - [创作者使用经历](#创作者使用经历)
 - [相关清单](#相关清单)
@@ -121,6 +121,8 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 个温馨音效（WAV 与 OGG），适用于种田、烹饪与宠物游戏，含 5 个循环音；免费样包，可用于商业项目。 _可用于商业游戏、视频、直播与客户项目，无需署名；音频文件不得转售。因 itch.io 无法访问，许可证已在其维护者的公开仓库核验。_ | Hearthlight sampler licence (custom royalty-free) | — | 💚 可商用 | — |
 | [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 个赌场音效（WAV/OGG，含 6 个循环），覆盖老虎机、轮盘、骰子与筹码；可商用且免署名。 _itch.io 页面声明免费、可商用且免署名，购买页提供免账号下载入口；音效不得作为音效转售、注册 Content ID 或铸成 NFT，完整条款见 LICENSE.txt。_ | Reelhouse 00 custom royalty-free licence | — | 💚 可商用 | — |
 | [Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler](https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 48 个攀爬、移动与跑酷音效（WAV/OGG，含 9 个循环），覆盖绳索、梯子、钩爪、滑索与翻越；可免费商用。 _商业项目可免费使用且无需署名；音效不得转售、再分发或作为可提取的松散音频提供，不得注册 Content ID 或铸成 NFT。许可已在维护者公开仓库核验。_ | Clamber 00 sound effects licence (custom royalty-free) | — | 💚 可商用 | — |
+| [SFXORIA](https://sfxoria.com/) <sup>[@catloveshorty](https://github.com/catloveshorty)</sup> | 免费音效库，提供 WAV 与 MP3 下载，适用于视频、游戏、播客与客户项目。 _下载需注册并验证邮箱的免费账号；每滚动 24 小时限 100 次下载。禁止单独转售、再分发、打包成素材库或注册 Content ID。_ | SFXORIA Sound Effects License | — | 💚 可商用 | 🔑 需注册 |
+| [SoundTin](https://soundtin.com/) <sup>[@zxy0607333](https://github.com/zxy0607333)</sup> | 实录、合成与 AI 生成的音效，提供 MP3 与 WAV，适用于游戏、视频与播客。 _请以每个音效页面的条款为准；Standard License V2 允许免署名商用。禁止单独再分发与模型训练；使用 AI 生成语音须向听众披露。_ | SoundTin Standard License V2 | ❓ 逐项而定 | ❓ 逐项而定 | — |
 
 ## 视频素材
 
@@ -305,6 +307,8 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [MotionElements](https://www.motionelements.com/free/stock-footage) | 素材市场，每周轮换免费专区：模板、音效、视频。 _免费条目每周轮换，逐项核对许可。_ | MotionElements Free License | — | ❓ 逐项而定 | 🔑 需注册 |
 | [Envato Free Files](https://elements.envato.com/free-files) | Envato Elements 每月轮换免费素材：模板、视频、音频、字体。 _每月免费文件采用 Envato 标准许可；以下载页为准。_ | Envato free-file license | — | 💚 可商用 | 🔑 需注册 |
 | [LUTify.me Free LUTs](https://lutify.me/free-luts/) | 商业 LUT 厂商提供的免费场景参照 LUT，采用 CC BY-SA 4.0 发布。 _CC BY-SA：需署名，且演绎作品须沿用同一许可。下载需注册免费的 fylm.ai Lite 账号。_ | CC BY-SA 4.0 (free downloads) | ✅ 需署名 | 💚 可商用 | 🔑 需注册 |
+| [Steamer Surprise](https://github.com/a88132100/RowReceipt/tree/main/media/night-market) <sup>[@a88132100](https://github.com/a88132100)</sup> | 2 秒竹蒸笼开盖露出小笼包的动画（含音效），提供透明 ProRes MOV 与绿幕 MP4。 _单人可不限次用于自己或客户的商业成品，免署名；禁止源文件再分发、转售、转授权或可提取模板，仅第 02 款免费。_ | RowReceipt Single-User Sample License | — | 💚 可商用 | — |
+| [Lookbase Free LUTs](https://lookbase.app/free-luts/) <sup>[@baver001](https://github.com/baver001)</sup> | 免费 .cube LUT 与预设，适用于 Premiere Pro、DaVinci Resolve、Final Cut Pro 与 CapCut 桌面版。 _免费预设可用于个人与商业作品（客户拍摄、广告、变现视频），无需署名；文件不得出售、分享或重新上传，付费包另计。_ | Lookbase Free Looks Licence | — | 💚 可商用 | — |
 
 ## 样机与设计模板
 
@@ -359,6 +363,11 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 | [Sketchfab](https://sketchfab.com/) | 3D 模型平台，可按许可筛选，CC0 与 CC BY 模型可免费下载。 _下载需注册免费账号；使用前务必查看模型页的许可标签。_ | Mixed (CC0 / CC BY per model) | ❓ 逐项而定 | ❓ 逐项而定 | 🔑 需注册 |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender 资产库插件，免费提供大量模型、材质与 HDRI。 _需安装 Blendkit 插件并注册免费账号；每个资产页会标注其许可。Royalty-free 资产不得作为模型转售。_ | Mixed (CC0 and royalty-free, per asset) | ❓ 逐项而定 | 💚 可商用 | 🔑 需注册 |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) <sup>[@carrabre](https://github.com/carrabre)</sup> | Mint 免费模型库的 CC0 3D 模型，提供 GLB 下载且无需注册账号。 _CC0 仅覆盖该合集中的模型，不覆盖用户私有作品或 Mint 的付费生成服务；其中包含 Kenney CC0 Car Kit 车辆。_ | CC0 1.0 Universal | — | 💚 可商用 | — |
+| [Hardcoal Games](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/ICONSET.md) <sup>[@DLAte-1201](https://github.com/DLAte-1201)</sup> | 适用于 RPG Maker MV/MZ 与 Godot 的 100 枚像素图标，提供 32×32 图集、CSV 索引与合并工具。 _可用于任意数量免费或商业游戏、应用与视频，可修改并随成品发布；禁止转售或把原档作为素材单独再分发，修改后同样受限。_ | Hardcoal Games Free Sample License | — | 💚 可商用 | — |
+| [PSX Characters Sampler](https://csaf.itch.io/psx-characters-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 40 个 PS1 风格低模 3D 角色，共用同一套骨骼，附带动画片段与配色皮肤。 _可用于任意数量商业与非商业项目，免署名、免版税，允许修改；不得作为模型包、角色库、模板或数据集转售、再分发。_ | CSAF Royalty-Free Sampler Licence | — | 💚 可商用 | — |
+| [OpenVFX](https://openvfx.ai/) <sup>[@open-era](https://github.com/open-era)</sup> | 免费 2D/3D 游戏视觉特效，提供 TypeScript 特效代码与透明背景 PNG 序列图集。 _zlib 许可：可免费商用，署名可选；源码分发须保留声明、修改版需标明且不得谎报来源。特效由 AI 代理编写。_ | zlib | — | 💚 可商用 | — |
+| [Free PS1 Style Starter Kit for Godot 4](https://csaf.itch.io/free-ps1-style-starter-kit-for-godot-4) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 可直接运行的 Godot 4.7 PS1 风格 3D 入门项目，含逐行注释 GDScript、角色、着色器、音效与音乐。 _代码为 MIT；角色、音效与音乐沿用各自免费样本授权：可在游戏中免费商用、免署名，但不得将素材文件单独转售或再分发。_ | MIT (code); CSAF sampler licences (assets) | — | 💚 可商用 | — |
+| [Horrd](https://horrd.com/models/) <sup>[@naurunnahansa](https://github.com/naurunnahansa)</sup> | 可查看尺寸与面数的 CC0 3D 模型目录，提供 GLB 与可编辑 Blender 源文件 ZIP 下载。 _CC0 仅覆盖 Horrd 自有模型合集，不含更宽泛搜索工具中的第三方库。每个公网 IP 每天有 100 次文件传输的合理使用额度。_ | CC0 1.0 | — | 💚 可商用 | — |
 
 ## 聚合搜索
 
@@ -398,14 +407,21 @@ GitHub Action 每周检查全部链接，发现死链自动开 issue。所有条
 - [@flreey](https://github.com/flreey)
 - [@vfseanm](https://github.com/vfseanm)
 - [@jaydenhertz](https://github.com/jaydenhertz)
+- [@catloveshorty](https://github.com/catloveshorty)
+- [@zxy0607333](https://github.com/zxy0607333)
 - [@AmxnCode](https://github.com/AmxnCode)
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
 - [@BNWworks](https://github.com/BNWworks)
 - [@soler-yang](https://github.com/soler-yang)
+- [@a88132100](https://github.com/a88132100)
+- [@baver001](https://github.com/baver001)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
+- [@DLAte-1201](https://github.com/DLAte-1201)
+- [@open-era](https://github.com/open-era)
+- [@naurunnahansa](https://github.com/naurunnahansa)
 
 投稿者的名字会出现在对应条目旁；合并过 PR 的人会自动记录在 [`contributors.json`](contributors.json) 里，并署在它新增的条目旁；纠正与死链修复则以对应 issue / PR 为凭。想加入这份名单，请看 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

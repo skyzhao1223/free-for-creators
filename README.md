@@ -12,18 +12,18 @@
   <a href="https://skyzhao1223.github.io/free-for-creators/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml"><img src="https://github.com/skyzhao1223/free-for-creators/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>
-  <img src="https://img.shields.io/badge/resources-233-blue" alt="233 resources">
+  <img src="https://img.shields.io/badge/resources-242-blue" alt="242 resources">
   <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
 </p>
 
 *Links last verified 2026-12-21: 187 ok · 44 need a browser · 0 broken.*
 
-> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 233 resources in 11 categories.
+> "Free" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. 242 resources in 11 categories.
 
-**At a glance:** 172 entries are 💚 safe for monetized content · 147 need ➖ no attribution · 177 need 🔓 no account · 36 are entirely CC0 / public domain · 15 more mix in CC0 items (filter per asset).
+**At a glance:** 180 entries are 💚 safe for monetized content · 155 need ➖ no attribution · 185 need 🔓 no account · 37 are entirely CC0 / public domain · 15 more mix in CC0 items (filter per asset).
 
-**Licence provenance:** 55 entries have a recorded check date and source; 178 do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.
+**Licence provenance:** 64 entries have a recorded check date and source; 178 do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.
 
 Every entry answers three questions that decide whether a free asset is actually usable:
 
@@ -51,15 +51,15 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 ## Table of Contents
 
 - [Music](#music) — 24 resources · Royalty-free and copyright-safe music for videos, streams, podcasts and games.
-- [Sound Effects](#sound-effects) — 18 resources · Free SFX libraries, packs and ambience for video, games, podcasts and streams.
+- [Sound Effects](#sound-effects) — 20 resources · Free SFX libraries, packs and ambience for video, games, podcasts and streams.
 - [Stock Footage](#stock-footage) — 19 resources · Free video clips and B-roll, including 4K, archival and public domain footage.
 - [Stock Photos](#stock-photos) — 33 resources · Free photography, from modern stock to museum-grade public domain archives.
 - [Fonts](#fonts) — 21 resources · Typefaces free for commercial use, including CJK families.
 - [Graphics & Icons](#graphics--icons) — 52 resources · Illustrations, icons, vectors and clipart for thumbnails, sites, slides and branding.
 - [Colors & Gradients](#colors--gradients) — 7 resources · Palettes and gradients you can copy into a design, each with a stated license.
-- [Video Production](#video-production) — 10 resources · LUTs, color grading assets, transitions and editor templates.
+- [Video Production](#video-production) — 12 resources · LUTs, color grading assets, transitions and editor templates.
 - [Mockups & Design Templates](#mockups--design-templates) — 12 resources · PSD/device mockups, thumbnail and social media templates.
-- [3D & Game Assets](#3d--game-assets) — 28 resources · Models, HDRIs, PBR textures, characters and game-ready asset packs.
+- [3D & Game Assets](#3d--game-assets) — 33 resources · Models, HDRIs, PBR textures, characters and game-ready asset packs.
 - [Search Engines](#search-engines) — 9 resources · Meta-search across openly licensed images, audio and media.
 - [Creator field notes](#creator-field-notes)
 - [Related Lists](#related-lists)
@@ -121,6 +121,8 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Hearthlight 00: Free Cozy Sound Effects Sampler](https://csaf.itch.io/hearthlight-00-free-cozy-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 27 cozy sound effects (WAV and OGG) for farming, cooking and pet games, including 5 loops; a free sampler with a commercial-use licence. _Commercial games, video, streams and client work allowed without credit; audio files may not be resold as sounds. Licence verified in the maintainer's public repo (itch.io unreachable here)._ | Hearthlight sampler licence (custom royalty-free) | — | 💚 Allowed | — |
 | [Reelhouse 00: Free Casino Sound Effects Sampler](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 46 casino SFX (WAV/OGG, 6 loops) for slots, roulette, dice and chips; free for commercial use without credit. _Itch.io states free, royalty-free commercial use with no credit and a no-account download link. Sounds may not be resold as sounds, Content-ID claimed or NFT-minted; full terms in LICENSE.txt._ | Reelhouse 00 custom royalty-free licence | — | 💚 Allowed | — |
 | [Clamber 00: Free Climbing, Traversal and Parkour Sound Effects Sampler](https://csaf.itch.io/clamber-00-free-climbing-traversal-and-parkour-sound-effects-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 48 climbing, traversal and parkour SFX (WAV/OGG, 9 loops) for rope, ladders, grappling, ziplines and vaults; free for commercial use. _Commercial projects allowed without credit; no resale or redistribution of the sounds, no loose extractable folders, no Content ID claims or NFTs. Licence verified in the maintainer's public repo._ | Clamber 00 sound effects licence (custom royalty-free) | — | 💚 Allowed | — |
+| [SFXORIA](https://sfxoria.com/) <sup>[@catloveshorty](https://github.com/catloveshorty)</sup> | Free sound effects library in WAV and MP3 for videos, games, podcasts and client work. _Free account with verified email required to download; fair-use cap of 100 downloads per rolling 24 hours. No standalone resale, redistribution, repackaging or Content ID claims._ | SFXORIA Sound Effects License | — | 💚 Allowed | 🔑 Yes |
+| [SoundTin](https://soundtin.com/) <sup>[@zxy0607333](https://github.com/zxy0607333)</sup> | Recorded, synthesized and AI-generated sound effects for games, videos and podcasts, in MP3 and WAV. _Check each sound's page for its terms; Standard License V2 allows commercial use without credit. No standalone redistribution or model training; disclose AI-generated speech._ | SoundTin Standard License V2 | ❓ Varies | ❓ Varies | — |
 
 ## Stock Footage
 
@@ -305,6 +307,8 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [MotionElements](https://www.motionelements.com/free/stock-footage) | Marketplace with a rotating free section: templates, SFX, video. _Free items rotate weekly; check the license per item._ | MotionElements Free License | — | ❓ Varies | 🔑 Yes |
 | [Envato Free Files](https://elements.envato.com/free-files) | Rotating monthly free assets from Envato Elements: templates, video, audio, fonts. _Each month's free files carry the standard Envato license; check the download page._ | Envato free-file license | — | 💚 Allowed | 🔑 Yes |
 | [LUTify.me Free LUTs](https://lutify.me/free-luts/) | Free scene-referred LUTs from a commercial LUT maker, released under CC BY-SA 4.0. _CC BY-SA: credit is required and derivatives must carry the same licence. Downloads go through a free fylm.ai Lite account._ | CC BY-SA 4.0 (free downloads) | ✅ Required | 💚 Allowed | 🔑 Yes |
+| [Steamer Surprise](https://github.com/a88132100/RowReceipt/tree/main/media/night-market) <sup>[@a88132100](https://github.com/a88132100)</sup> | Two-second animated bamboo steamer opening to reveal a dumpling, with sound, as transparent ProRes MOV or green-screen MP4. _One person may use this sample in unlimited finished commercial and client projects. No source redistribution, resale, sublicensing or extractable templates; only item 02 is free._ | RowReceipt Single-User Sample License | — | 💚 Allowed | — |
+| [Lookbase Free LUTs](https://lookbase.app/free-luts/) <sup>[@baver001](https://github.com/baver001)</sup> | Free .cube LUTs and presets for Premiere Pro, DaVinci Resolve, Final Cut Pro and CapCut desktop. _Free looks usable in personal and commercial work (client shoots, ads, monetised videos) with no credit; files may not be sold, shared or re-uploaded. Paid packs are separate._ | Lookbase Free Looks Licence | — | 💚 Allowed | — |
 
 ## Mockups & Design Templates
 
@@ -359,6 +363,11 @@ A weekly GitHub Action link-checks every URL and files an issue on a dead one. T
 | [Sketchfab](https://sketchfab.com/) | 3D model platform with a license filter; CC0 and CC-BY models download free. _Downloads need a free account; always check the per-model license badge before shipping._ | Mixed (CC0 / CC BY per model) | ❓ Varies | ❓ Varies | 🔑 Yes |
 | [Blendkit (formerly BlenderKit)](https://www.blendkit.com/) | Blender asset-library add-on with a large free tier of models, materials and HDRIs. _Needs the Blendkit add-on and a free account; each asset page states its license. Royalty-free items may not be resold as models._ | Mixed (CC0 and royalty-free, per asset) | ❓ Varies | 💚 Allowed | 🔑 Yes |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) <sup>[@carrabre](https://github.com/carrabre)</sup> | Downloadable CC0 3D models in GLB format from Mint's free collection; no account needed. _CC0 covers this collection's models, not private user creations or Mint's paid generation service; Kenney CC0 Car Kit vehicles are included._ | CC0 1.0 Universal | — | 💚 Allowed | — |
+| [Hardcoal Games](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/ICONSET.md) <sup>[@DLAte-1201](https://github.com/DLAte-1201)</sup> | 100 free pixel icons in one 32x32 sheet for RPG Maker MV/MZ and Godot, with a CSV index and merge tool. _Free for any number of commercial and non-commercial games, apps and videos; modify and ship inside finished work. No resale or standalone redistribution of the files as assets, even after editing._ | Hardcoal Games Free Sample License | — | 💚 Allowed | — |
+| [PSX Characters Sampler](https://csaf.itch.io/psx-characters-sampler) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | 40 free low-poly PS1-style 3D characters on one shared skeleton, with animation clips and palette skins. _Free commercial and non-commercial use in any number of projects, no credit or royalty; modification allowed. No resale or redistribution as a model pack, character library, template or dataset._ | CSAF Royalty-Free Sampler Licence | — | 💚 Allowed | — |
+| [OpenVFX](https://openvfx.ai/) <sup>[@open-era](https://github.com/open-era)</sup> | Free 2D and 3D game visual effects as TypeScript effect code and transparent PNG sprite sheets. _zlib licence: commercial use free, credit optional; retain the notice in source distributions, mark altered source versions and do not misrepresent origin. Effects are AI-agent written._ | zlib | — | 💚 Allowed | — |
+| [Free PS1 Style Starter Kit for Godot 4](https://csaf.itch.io/free-ps1-style-starter-kit-for-godot-4) <sup>[@onefreeman1337](https://github.com/onefreeman1337)</sup> | Playable Godot 4.7 PS1-style 3D starter project with commented GDScript, characters, shader, sounds and music. _Code is MIT; characters, sounds and music keep their free samplers' terms: commercial use in games without credit, no resale or redistribution of the asset files themselves._ | MIT (code); CSAF sampler licences (assets) | — | 💚 Allowed | — |
+| [Horrd](https://horrd.com/models/) <sup>[@naurunnahansa](https://github.com/naurunnahansa)</sup> | Browse CC0 3D models with dimensions and triangle counts, downloadable as GLB or editable Blender source ZIP. _CC0 applies to Horrd's own model collection, not third-party libraries in the broader search tool. Fair-use allowance of 100 file transfers per public IP per day._ | CC0 1.0 | — | 💚 Allowed | — |
 
 ## Search Engines
 
@@ -398,14 +407,21 @@ Thanks to everyone whose suggestion or pull request landed here:
 - [@flreey](https://github.com/flreey)
 - [@vfseanm](https://github.com/vfseanm)
 - [@jaydenhertz](https://github.com/jaydenhertz)
+- [@catloveshorty](https://github.com/catloveshorty)
+- [@zxy0607333](https://github.com/zxy0607333)
 - [@AmxnCode](https://github.com/AmxnCode)
 - [@zacharagones](https://github.com/zacharagones)
 - [@nicoletangnan](https://github.com/nicoletangnan)
 - [@Moly230](https://github.com/Moly230)
 - [@BNWworks](https://github.com/BNWworks)
 - [@soler-yang](https://github.com/soler-yang)
+- [@a88132100](https://github.com/a88132100)
+- [@baver001](https://github.com/baver001)
 - [@omrishragaxyz](https://github.com/omrishragaxyz)
 - [@carrabre](https://github.com/carrabre)
+- [@DLAte-1201](https://github.com/DLAte-1201)
+- [@open-era](https://github.com/open-era)
+- [@naurunnahansa](https://github.com/naurunnahansa)
 
 A suggestion is credited next to the entry it added. The author of a merged pull request is credited automatically — from [`contributors.json`](contributors.json) and beside the entry the pull request added — and corrections are credited in the issue or PR that landed them. See [CONTRIBUTING.md](CONTRIBUTING.md) to join the list.
 
