@@ -1,13 +1,13 @@
 {
-  "fingerprint": "a5cfbe0ceb27aed34967e791cce66c19175e2e75b96bfe7772cf7c485ae0544a",
+  "fingerprint": "ea57870f798b74cfeb5b96b8307c627f3762ec7b0967882035983164f3f2d381",
   "images": {
-    "assets/banner.png": "94d907bee2d4ad89a58dc2cb2096504364f891b5a6f754896dc6f10c1aa64a1b",
-    "assets/banner.webp": "221e0ae16c610fb52e34c76ef8b214b77184ead72f5c9e49c3d71f19c3de0125",
-    "assets/social-preview.png": "20ea3f5ecec73e5a2031ee1a5fa287e510d766b5059a55b3fe3560a8ac79d601"
+    "assets/banner.png": "335e762281e4a250db08a8c3518164c0efb4e89f3fcb9f9f911dc5ab97224495",
+    "assets/banner.webp": "239c473c50a560669f296f5f882d1883a3a0ba22fb06224246187a83a31c6860",
+    "assets/social-preview.png": "f8064d116add4ff28776a7f4348a21a629bf1fa80b189688bd7a67febeb959a8"
   },
   "inputs": {
     ".github/workflows/pages.yml": "110a2cf00313e81fb8b55253f6d4b6f62be4963f76b4803746e73518560a7ca5",
-    "assets/social-preview.html": "92b5577e7534c35f986ddc2b0582d0d61aa4096aaed4bfc28103a9916dfe6949",
+    "assets/social-preview.html": "12be1ebb5b5967f0a2325b8115a9c6cc03f19a42ada641e52d1dabcf068e777e",
     "scripts/check_banner.py": "6669e1245ab6d489798217b4fa1b783a36e608c841bb506acbe21b7bdb48f35c",
     "scripts/render_banner.py": "d5f9ddbe444e4c77607f85a1b9e9b5d1fb4fc990a24bac09594ab9dc67f84235"
   },
