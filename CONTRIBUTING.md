@@ -14,11 +14,11 @@ You can either open an issue with the [Suggest a resource](../../issues/new/choo
 3. Regenerate every derived file:
 
    ```bash
-   python3 scripts/build_readme.py   # README.md, README.zh-CN.md, banner counts
+   python3 scripts/build_readme.py   # README.md, README.zh-CN.md
    python3 scripts/build_site.py     # site/all.html, site/all.zh-CN.html, site/sitemap.xml, site/data/
    ```
 
-4. Commit the JSON, the two generated READMEs and any changed banner-count HTML, then open a PR. The generated `site/` payload is gitignored and rebuilt by CI/publication — do not force-add it. CI validates the data against `schema/entry.schema.json`, checks the READMEs / banner counts are in sync, builds the website, and a bot link-checks the URLs your PR adds and comments the results on the PR (❌ broken links block the merge; ⚠️ *blocked* means the site refused our bot or needs a human in a browser — verify those once).
+4. Commit the JSON and the two generated READMEs, then open a PR. The generated `site/` payload is gitignored and rebuilt by CI/publication — do not force-add it. CI validates the data against `schema/entry.schema.json`, checks the READMEs are in sync, builds the website, and a bot link-checks the URLs your PR adds and comments the results on the PR (❌ broken links block the merge; ⚠️ *blocked* means the site refused our bot or needs a human in a browser — verify those once).
 
 ### What CI checks on your PR
 
@@ -422,7 +422,7 @@ If a note should have been collected but was not, the PR body says why under "Le
 There are seven workflows: CI, publication, PR contract, PR new-link check, weekly link check, licence audit and field-note proposals. Credits and banner rendering are publication steps, not independent push workflows.
 
 - CI cancels superseded runs of the same pull request. The build gate includes all unit tests and data checks; its change classifier decides whether Chrome is also needed, without starting a separate classification runner. Data, page, schema and rendering-generator changes still receive the full browser check.
-- Publication runs for website inputs, not ordinary documentation or test-only edits. It checks out **latest main**, collects all merged PR authors, regenerates and validates the data/READMEs, renders the banner only when its input/output hashes require it, commits owned generated files, and only then builds and deploys the site. Repository-description synchronization shares that runner instead of using another CI job. It still needs the optional `REPO_ADMIN_PAT` secret; absence or a rejected metadata update warns rather than blocks website deployment.
+- Publication runs for website inputs, not ordinary documentation or test-only edits. It checks out **latest main**, collects all merged PR authors, regenerates and validates the data/READMEs, renders the banner only when its input/output hashes require it, commits owned generated files, and only then builds and deploys the site.
 - The weekly link check explicitly dispatches publication after successfully recording its result, even when broken links were found. This keeps the public check status fresh despite the `GITHUB_TOKEN` recursion rule. It requires `actions: write` in addition to its existing write permissions.
 - Generated files are **not rebased** onto a newer main. `scripts/commit_generated.py` fetches main and refuses stale output; a normal fast-forward push also protects a race after the fetch. Publication detects a real main race and explicitly queues a latest-main retry, even if the competing push only changed documentation and would not itself trigger publication. Retries are capped at three; permission/network failures do not auto-retry. After the cap, dispatch `pages.yml` on main to retry. Link-check recording also refuses a stale checkout rather than overwrite current data; if it races, rerun that check. No force push is used.
 - Publication is serialized rather than cancelled mid-write/deploy. Actions billing locks still prevent hosted execution; local checks cannot turn a failed hosted run green.
@@ -431,7 +431,7 @@ There are seven workflows: CI, publication, PR contract, PR new-link check, week
 
 The hero image (`assets/banner.png`, used in both READMEs) and the GitHub social preview (`assets/social-preview.png`, 1280×640) are rendered from [`assets/social-preview.html`](assets/social-preview.html).
 
-**You normally do not render them yourself.** [Publication](.github/workflows/pages.yml) first collects credits and stamps the counts with `python3 scripts/build_readme.py`. It renders all three images only when the HTML, renderer, checker, render configuration or recorded image hashes change. A licence correction that leaves the banner unchanged no longer installs fonts or starts Chrome. Missing images or the initial absence of `assets/banner-inputs.json` trigger a render; the manifest is written only after pixel and geometry checks succeed.
+**You normally do not render them yourself.** [Publication](.github/workflows/pages.yml) first collects credits and regenerates the READMEs with `python3 scripts/build_readme.py`. The artwork deliberately carries no resource count, so adding or correcting an entry does not change the banner. It renders all three images only when the HTML, renderer, checker, render configuration or recorded image hashes change — in practice when a category is added or the artwork is redesigned. A licence or data correction no longer installs fonts or starts Chrome. Missing images or the initial absence of `assets/banner-inputs.json` trigger a render; the manifest is written only after pixel and geometry checks succeed.
 
 Credits and rendered images are committed once, then the site is built from that same checkout and deployed. A `GITHUB_TOKEN` commit does not start another workflow, so publication must not rely on its own push to deploy. To force a re-render after a runner/font change, dispatch `pages.yml` on `main` with `force_banner: true`. The recipe below is a fallback for working without Actions; do not stamp the Linux input manifest after a manual macOS render.
 
@@ -439,7 +439,7 @@ Credits and rendered images are committed once, then the site is built from that
 <summary>Manual render (fallback only)</summary>
 
 ```bash
-python3 scripts/build_readme.py   # stamps the counts into assets/social-preview.html
+python3 scripts/build_readme.py   # regenerates README.md and README.zh-CN.md
 cd assets
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
   --hide-scrollbars --force-device-scale-factor=2 --window-size=1280,640 \

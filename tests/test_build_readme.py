@@ -89,20 +89,14 @@ class StatsAndDescriptionTests(unittest.TestCase):
             self.assertIn("1", text)
             self.assertIn("2", text)
 
-    def test_description_does_not_claim_blanket_verification_or_zero_broken(self):
-        desc = build_readme.repo_description(221)
+    def test_repo_description_avoids_stale_counts_and_overclaims(self):
+        desc = build_readme.REPO_DESCRIPTION
         self.assertNotIn("License-verified", desc)
         self.assertNotIn("0 dead links", desc)
-
-    def test_repo_description_carries_the_count_and_fits_github(self):
-        desc = build_readme.repo_description(205)
-        self.assertIn("205", desc)
+        # A count in repository metadata goes stale on every data/ change; the
+        # description is static so it never needs a bot token to sync.
+        self.assertNotRegex(desc, r"\b\d+\b")
         self.assertLessEqual(len(desc), 350)
-
-    def test_repo_description_refuses_to_exceed_the_limit(self):
-        with mock.patch.object(build_readme, "REPO_DESCRIPTION", "x" * 400):
-            with self.assertRaises(SystemExit):
-                build_readme.repo_description(1)
 
 
 class ValidationTests(unittest.TestCase):

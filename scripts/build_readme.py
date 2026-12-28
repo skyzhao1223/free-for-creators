@@ -6,7 +6,6 @@ Usage:
     python3 scripts/build_readme.py                # regenerate both READMEs
     python3 scripts/build_readme.py --check        # CI mode: fail if any README is out of sync
     python3 scripts/build_readme.py --validate-only
-    python3 scripts/build_readme.py --description  # print the repo description for the current data/
 
 Data lives in data/<slug>.json; the READMEs are generated, so edit the JSON, not the Markdown.
 Chinese rendering uses the optional *_zh fields and falls back to English when absent.
@@ -34,34 +33,22 @@ OUTPUTS = {
     "zh": ROOT / "README.zh-CN.md",
 }
 
-# The hero banner / social preview are rendered from this HTML by headless Chrome
-# (see CONTRIBUTING.md). Its two counts are derived facts, so they are stamped here
-# and checked by CI — the banner used to advertise 148 assets while the data had 158.
-ASSET_HTML = ROOT / "assets" / "social-preview.html"
-ASSET_SAMPLE_ROWS = 4  # rows drawn in the mock table card; the footer says "+ N more"
-
 # Used for CI badges and the Star History embed.
 # NOTE: update this (and .github/ISSUE_TEMPLATE/config.yml) if the repo lives elsewhere.
 REPO = "skyzhao1223/free-for-creators"
 PAGES_URL = "https://skyzhao1223.github.io/free-for-creators/"
 
-# GitHub shows the repo description in search results, topic pages and link previews,
-# and it carries the entry count — so it goes stale on every data/ change (it once
-# advertised 158 while the READMEs said 172). Generated from the same source of truth;
-# the sync-description job in ci.yml PATCHes it back on push to main. Limit: 350 chars.
+# GitHub shows the repo description in search results, topic pages and link previews.
+# It deliberately avoids a resource count: derived numbers stamped into multiple places
+# (banner, badges, repository metadata) go stale on every data/ change, and metadata
+# synced by a bot token silently failed to update when REPO_ADMIN_PAT was absent.
+# Limit: 350 chars.
 REPO_DESCRIPTION = (
-    "🎁 License-documented free assets for creators — {total} resources for music, SFX, "
-    "footage, photos, fonts, icons, palettes, LUTs, mockups & 3D, each tagged with attribution and "
+    "🎁 License-documented free assets for creators — music, SFX, footage, photos, "
+    "fonts, icons, palettes, LUTs, mockups & 3D, each tagged with attribution and "
     "monetization rules. Weekly CI link-check. "
     "许可透明的创作者免费素材清单（中英双语）。"
 )
-
-
-def repo_description(total):
-    desc = REPO_DESCRIPTION.format(total=total)
-    if len(desc) > 350:
-        raise SystemExit("repo description is %d chars — GitHub's limit is 350" % len(desc))
-    return desc
 
 # Order in which categories appear in the README.
 CATEGORY_ORDER = [
@@ -160,7 +147,7 @@ T = {
     "en": {
         "lang_switch": "<strong>English</strong> | <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a>",
         "title": "# \U0001f381 Free for Creators",
-        "tagline": "> \"Free\" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry. {total} resources in {ncat} categories.",
+        "tagline": "> \"Free\" on an asset site rarely says whether it is free for a monetized video, a client project or a shipped game. This directory records that, for every entry across {ncat} categories.",
         "glance": "**At a glance:** {monetizable} entries are 💚 safe for monetized content · {no_attribution} need ➖ no attribution · {no_signup} need 🔓 no account · {open} are entirely CC0 / public domain · {open_mixed} more mix in CC0 items (filter per asset).",
         "provenance": "**Licence provenance:** {license_recorded} entries have a recorded check date and source; {license_unrecorded} do not. Weekly link checks confirm reachability, not licence terms. The website shows each entry's record or marks it as unrecorded.",
         "questions_intro": "Every entry answers three questions that decide whether a free asset is actually usable:",
@@ -213,7 +200,7 @@ T = {
     "zh": {
         "lang_switch": "<a href=\"README.md\">English</a> | <strong>\u7b80\u4f53\u4e2d\u6587</strong>",
         "title": "# \U0001f381 Free for Creators \u00b7 \u521b\u4f5c\u8005\u514d\u8d39\u7d20\u6750\u6e05\u5355",
-        "tagline": "> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录把这件事逐条记录了下来。{ncat} 个分类、{total} 个资源。",
+        "tagline": "> 素材站上的「免费」很少说清：能否用在有广告收益的视频、客户项目或已发行的游戏里。这份目录在 {ncat} 个分类里把这件事逐条记录了下来。",
         "glance": "**一眼看数据**：{monetizable} 条 💚 可直接用于货币化内容 · {no_attribution} 条 ➖ 无需署名 · {no_signup} 条 🔓 无需注册 · {open} 条整站属 CC0 / 公有领域 · 另有 {open_mixed} 条含 CC0 素材（需逐项筛选）。",
         "provenance": "**许可核验记录**：{license_recorded} 条有核验日期与来源，{license_unrecorded} 条尚未记录。每周链接检查仅确认可访问性，不核实许可条款；网站逐条展示核验记录或标为未记录。",
         "questions_intro": "\u6bcf\u6761\u8d44\u6e90\u90fd\u56de\u7b54\u4e86\u51b3\u5b9a\u300c\u514d\u8d39\u300d\u7d20\u6750\u80fd\u5426\u653e\u5fc3\u7528\u7684\u4e09\u4e2a\u95ee\u9898\uff1a",
@@ -545,7 +532,6 @@ def render(categories, lang):
     a('  <a href="' + PAGES_URL + '"><img src="https://img.shields.io/badge/%F0%9F%8C%90_website-browse-success" alt="Website"></a>')
     a('  <a href="https://github.com/%s/actions/workflows/ci.yml"><img src="https://github.com/%s/actions/workflows/ci.yml/badge.svg" alt="CI"></a>' % (REPO, REPO))
     a('  <a href="https://github.com/%s/actions/workflows/linkcheck.yml"><img src="https://github.com/%s/actions/workflows/linkcheck.yml/badge.svg" alt="Link check"></a>' % (REPO, REPO))
-    a('  <img src="https://img.shields.io/badge/resources-%d-blue" alt="%d resources">' % (total, total))
     a('  <img src="https://img.shields.io/badge/license-CC0-lightgrey" alt="License: CC0">')
     a('  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">')
     a("</p>")
@@ -661,35 +647,19 @@ def render(categories, lang):
     return "\n".join(lines)
 
 
-def stamp_asset_counts(html, total):
-    """Stamp the entry counts into assets/social-preview.html. Idempotent."""
-    html = re.sub(r"<b>\d+ license-verified free assets</b>",
-                  "<b>%d license-verified free assets</b>" % total, html)
-    return re.sub(r"\+ <b>\d+ more</b>",
-                  "+ <b>%d more</b>" % (total - ASSET_SAMPLE_ROWS), html)
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true", help="fail if any README is not in sync with data/")
     ap.add_argument("--validate-only", action="store_true", help="only validate data files")
-    ap.add_argument("--description", action="store_true",
-                    help="print the repo description for the current data/ (CI syncs it to GitHub)")
     args = ap.parse_args()
 
     categories = load_categories()
     total = sum(len(c["entries"]) for c in categories)
-    if args.description:
-        # stdout must stay pure — ci.yml captures it verbatim into the PATCH payload.
-        print(repo_description(total))
-        return
     print("Validated %d categories, %d entries." % (len(categories), total))
     if args.validate_only:
         return
 
     rendered = {lang: render(categories, lang) for lang in OUTPUTS}
-    asset_current = ASSET_HTML.read_text(encoding="utf-8") if ASSET_HTML.exists() else None
-    asset_wanted = stamp_asset_counts(asset_current, total) if asset_current is not None else None
     if args.check:
         bad = False
         for lang, path in OUTPUTS.items():
@@ -699,23 +669,14 @@ def main():
                 print("ERROR: %s is out of sync with data/. Run: python3 scripts/build_readme.py" % path.name, file=sys.stderr)
                 if current is None:
                     print("(%s does not exist)" % path.name, file=sys.stderr)
-        if asset_wanted is not None and asset_wanted != asset_current:
-            bad = True
-            print("ERROR: %s advertises a stale resource count (%d entries in data/). "
-                  "Run: python3 scripts/build_readme.py, then re-render the images (see CONTRIBUTING.md)."
-                  % (ASSET_HTML.name, total), file=sys.stderr)
         if bad:
             sys.exit(1)
-        print("All READMEs and the banner counts are in sync.")
+        print("All READMEs are in sync.")
         return
 
     for lang, path in OUTPUTS.items():
         path.write_text(rendered[lang], encoding="utf-8")
         print("Wrote %s" % path)
-    if asset_wanted is not None and asset_wanted != asset_current:
-        ASSET_HTML.write_text(asset_wanted, encoding="utf-8")
-        print("Stamped %d entries into %s" % (total, ASSET_HTML))
-        print("  -> now re-render the images (see CONTRIBUTING.md 'Social preview & banner')")
 
 
 if __name__ == "__main__":

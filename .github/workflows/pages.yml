@@ -125,25 +125,6 @@ jobs:
       - name: Stop rather than deploy stale or uncommitted outputs
         if: steps.generated.outcome == 'failure'
         run: exit 1
-      - name: Sync repository description
-        # Optional metadata must not prevent an otherwise valid site deployment.
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.REPO_ADMIN_PAT || github.token }}
-          HAS_PAT: ${{ secrets.REPO_ADMIN_PAT && 'yes' || '' }}
-        run: |
-          set -euo pipefail
-          want="$(python3 scripts/build_readme.py --description)"
-          have="$(gh repo view "$GITHUB_REPOSITORY" --json description --jq .description)"
-          if [ "$want" = "$have" ]; then exit 0; fi
-          if [ -z "$HAS_PAT" ]; then
-            echo "::warning::Repository description is stale; REPO_ADMIN_PAT is not configured."
-          else
-            if ! gh api -X PATCH "repos/$GITHUB_REPOSITORY" -f description="$want" >/dev/null; then
-              echo "::warning::Repository metadata update failed; check REPO_ADMIN_PAT. Site publication will continue."
-              exit 1
-            fi
-          fi
       - name: Assemble the site AFTER credits and banner updates
         run: |
           set -euo pipefail
