@@ -21,7 +21,10 @@
       "license_source": "https://polyhaven.com/license",
       "notes": "Public assets are CC0; sponsor-only Vaults offer temporary early access. Logos, example renders and site text are not included in the asset licence.",
       "notes_zh": "公开素材为 CC0；赞助者 Vaults 提供暂时的提前访问。网站标志、示例渲染图和文字不属于素材许可范围。",
-      "license_checked": "2026-11-17"
+      "license_checked": "2026-11-17",
+      "notes_zh_tw": "公開素材為 CC0；贊助者 Vaults 僅提供暫時提前存取。網站標誌、範例渲染圖與文字不在素材授權範圍內。",
+      "notes_ja": "公開素材はCC0。スポンサー向けVaultsは一時的な先行アクセス。ロゴ、作例レンダー、サイト本文は素材ライセンスの対象外。",
+      "notes_ko": "공개 자산은 CC0이며 후원자 Vaults는 한시적 조기 접근을 제공합니다. 로고, 예시 렌더, 사이트 문구는 자산 라이선스 대상이 아님."
     },
     {
       "name": "ambientCG",
@@ -39,7 +42,10 @@
       "license_source": "https://docs.ambientcg.com/license/",
       "notes": "Public assets are CC0. Patreon offers early access and batch-download conveniences; these paid services are separate from the freely downloadable public assets.",
       "notes_zh": "公开素材为 CC0。Patreon 提供提前访问和批量下载便利服务，与公开素材的免费下载分开。",
-      "license_checked": "2026-11-17"
+      "license_checked": "2026-11-17",
+      "notes_zh_tw": "公開素材為 CC0。Patreon 提供提前存取與批次下載便利服務，與公開素材的免費下載分開。",
+      "notes_ja": "公開素材はCC0。Patreonの先行アクセスや一括ダウンロードは有料の便宜サービスで、無料の公開素材とは別。",
+      "notes_ko": "공개 자산은 CC0. Patreon의 조기 접근 및 일괄 다운로드는 별도 유료 편의 서비스이며 무료 공개 자산과 구분됨."
     },
     {
       "name": "FreePBR",
@@ -128,7 +134,10 @@
       "license_source": "https://kenney.nl/support",
       "notes": "CC0 applies to game assets on the asset pages, not every tool or product. Free asset packs can be downloaded without donating or creating an account.",
       "notes_zh": "CC0 适用于素材页面上的游戏素材，不泛指全部工具或产品。免费素材包可跳过捐赠并免注册下载。",
-      "license_checked": "2026-11-17"
+      "license_checked": "2026-11-17",
+      "notes_zh_tw": "CC0 僅適用於素材頁面的遊戲素材，不涵蓋所有工具或產品。免費素材包可略過贊助且免註冊下載。",
+      "notes_ja": "CC0はアセットページのゲーム素材に適用され、すべてのツールや製品が対象ではない。無料パックは寄付・アカウントなしで取得可能。",
+      "notes_ko": "CC0는 자산 페이지의 게임 자산에만 적용되며 모든 도구·제품에 해당하지 않음. 무료 팩은 후원이나 계정 없이 다운로드 가능."
     },
     {
       "name": "OpenGameArt",
@@ -195,7 +204,10 @@
       "license_source": "https://kaylousberg.com/game-assets/dungeon-remastered",
       "notes": "Only this pack's free tier is listed; other packs and paid extras or collections are outside this entry. Download account requirement unverified.",
       "notes_zh": "仅收录此素材包的免费层；其他素材包、付费扩展或合集不在本条目范围内。下载是否需要账号尚未核实。",
-      "license_checked": "2026-11-17"
+      "license_checked": "2026-11-17",
+      "notes_zh_tw": "僅收錄此素材包的免費層；其他素材包、付費擴充或合集不在本條目範圍內。下載是否需要帳號尚未核實。",
+      "notes_ja": "このパックの無料枠のみ掲載。他のパックや有料追加・コレクションは対象外。ダウンロード時のアカウント要否は未確認。",
+      "notes_ko": "이 팩의 무료 티어만 수록. 다른 팩과 유료 추가·컬렉션은 제외. 다운로드 계정 필요 여부는 미확인."
     },
     {
       "name": "Sketchfab Free Models",
@@ -304,7 +316,10 @@
       "contains_cc0": true,
       "notes": "Check each pack: CC0 or QAL. QAL allows commercial projects but forbids standalone asset redistribution. Free Standard tiers differ from paid Source/Pro extras; account requirement unverified.",
       "notes_zh": "逐包核对 CC0 或 QAL；QAL 允许商用项目，但禁止单独再分发资产。免费 Standard 层与付费 Source/Pro 不同；下载账号要求尚未核实。",
-      "license_checked": "2026-11-17"
+      "license_checked": "2026-11-17",
+      "notes_zh_tw": "逐包核對 CC0 或 QAL；QAL 允許商用專案，但禁止單獨再分發素材。免費 Standard 層與付費 Source/Pro 不同；下載帳號要求尚未核實。",
+      "notes_ja": "各パックでCC0かQALを確認。QALは商用利用可だが素材単体の再配布は不可。無料Standardと有料Source/Proは別。アカウント要否は未確認。",
+      "notes_ko": "팩마다 CC0 또는 QAL 여부를 확인. QAL은 상업 이용을 허용하나 자산 단독 재배포 금지. 무료 Standard와 유료 Source/Pro는 별도. 계정 요구 여부 미확인."
     },
     {
       "name": "CraftPix Freebies",
@@ -505,6 +520,116 @@
       "notes_ja": "CC0は同コレクションのみ。ユーザー作成や有料生成サービスは対象外。Kenney CC0 Car Kitも含まれる。",
       "description_ko": "Mint 무료 컬렉션의 GLB 형식 CC0 3D 모델, 계정 불필요.",
       "notes_ko": "CC0는 컬렉션 모델만 적용되며, 사용자 생성물이나 유료 생성 서비스 제외; Kenney CC0 Car Kit 포함."
+    },
+    {
+      "name": "Hardcoal Games",
+      "url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/ICONSET.md",
+      "description": "100 free pixel icons in one 32x32 sheet for RPG Maker MV/MZ and Godot, with a CSV index and merge tool.",
+      "description_zh": "适用于 RPG Maker MV/MZ 与 Godot 的 100 枚像素图标，提供 32×32 图集、CSV 索引与合并工具。",
+      "description_zh_tw": "適用於 RPG Maker MV/MZ 與 Godot 的 100 枚點陣圖示，附 32×32 圖集、CSV 索引與合併工具。",
+      "description_ja": "RPG Maker MV/MZ と Godot 向けの無料ピクセルアイコン100個。32×32のスプライトシート、CSV索引、結合ツール付き。",
+      "description_ko": "RPG Maker MV/MZ 및 Godot용 무료 픽셀 아이콘 100개. 32×32 시트, CSV 색인, 병합 도구 포함.",
+      "license": "Hardcoal Games Free Sample License",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Free for any number of commercial and non-commercial games, apps and videos; modify and ship inside finished work. No resale or standalone redistribution of the files as assets, even after editing.",
+      "notes_zh": "可用于任意数量免费或商业游戏、应用与视频，可修改并随成品发布；禁止转售或把原档作为素材单独再分发，修改后同样受限。",
+      "notes_zh_tw": "可用於任意數量免費或商業遊戲、應用程式與影片，可修改並隨成品發布；禁止轉售或將原檔當作素材單獨再分發，修改後亦同。",
+      "notes_ja": "商用・非商用のゲーム、アプリ、動画に数量制限なく使用でき、改変して完成物に同梱可能。編集後もファイル単体の転売・再配布は不可。",
+      "notes_ko": "무료·상업적 게임, 앱, 영상에 제한 없이 사용하고 수정해 완성물에 포함할 수 있음. 수정 후에도 파일 단독 재판매·재배포 금지.",
+      "submitted_by": "DLAte-1201",
+      "license_checked": "2026-12-28",
+      "license_source": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker/blob/main/samples/age-of-sail-pixel-ui/LICENSE-SAMPLE.txt"
+    },
+    {
+      "name": "PSX Characters Sampler",
+      "url": "https://csaf.itch.io/psx-characters-sampler",
+      "description": "40 free low-poly PS1-style 3D characters on one shared skeleton, with animation clips and palette skins.",
+      "description_zh": "40 个 PS1 风格低模 3D 角色，共用同一套骨骼，附带动画片段与配色皮肤。",
+      "description_zh_tw": "40 個 PS1 風格低面數 3D 角色，共用同一套骨架，附動畫片段與配色外觀。",
+      "description_ja": "PS1風ローポリ3Dキャラクター40体。共通スケルトン、アニメーションクリップ、パレットスキン付き。",
+      "description_ko": "PS1 스타일 로우폴리 3D 캐릭터 40개. 공통 스켈레톤, 애니메이션 클립, 팔레트 스킨 포함.",
+      "license": "CSAF Royalty-Free Sampler Licence",
+      "license_family": "site-free",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Free commercial and non-commercial use in any number of projects, no credit or royalty; modification allowed. No resale or redistribution as a model pack, character library, template or dataset.",
+      "notes_zh": "可用于任意数量商业与非商业项目，免署名、免版税，允许修改；不得作为模型包、角色库、模板或数据集转售、再分发。",
+      "notes_zh_tw": "可用於任意數量商業與非商業專案，免署名、免權利金，允許修改；不得作為模型包、角色庫、範本或資料集轉售、再分發。",
+      "notes_ja": "商用・非商用問わず複数プロジェクトで無償利用可能、クレジット不要、改変可。モデルパックやキャラクターライブラリ、テンプレート、データセットとしての転売・再配布は不可。",
+      "notes_ko": "상업·비상업 프로젝트에 수량 제한 없이 무료 사용, 출처 표기 불필요, 수정 가능. 모델 팩, 캐릭터 라이브러리, 템플릿, 데이터셋으로 재판매·재배포 금지.",
+      "submitted_by": "onefreeman1337",
+      "license_checked": "2026-12-28",
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/samplers/psx-characters-sampler/LICENSE.txt"
+    },
+    {
+      "name": "OpenVFX",
+      "url": "https://openvfx.ai/",
+      "description": "Free 2D and 3D game visual effects as TypeScript effect code and transparent PNG sprite sheets.",
+      "description_zh": "免费 2D/3D 游戏视觉特效，提供 TypeScript 特效代码与透明背景 PNG 序列图集。",
+      "description_zh_tw": "免費 2D/3D 遊戲視覺特效，提供 TypeScript 特效程式碼與透明背景 PNG 精靈圖集。",
+      "description_ja": "無料の2D/3Dゲーム向けビジュアルエフェクト。TypeScriptのエフェクトコードと透過PNGスプライトシートを提供。",
+      "description_ko": "무료 2D/3D 게임 비주얼 이펙트. TypeScript 이펙트 코드와 투명 PNG 스프라이트 시트 제공.",
+      "license": "zlib",
+      "license_family": "permissive",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "zlib licence: commercial use free, credit optional; retain the notice in source distributions, mark altered source versions and do not misrepresent origin. Effects are AI-agent written.",
+      "notes_zh": "zlib 许可：可免费商用，署名可选；源码分发须保留声明、修改版需标明且不得谎报来源。特效由 AI 代理编写。",
+      "notes_zh_tw": "zlib 授權：可免費商用，署名可選；原始碼分發須保留聲明、修改版需標明且不得謊報來源。特效由 AI 代理撰寫。",
+      "notes_ja": "zlibライセンス：商用利用可、クレジット任意。ソース配布時は宣言を保持し、改変版は明記して原典を偽らないこと。エフェクトはAIエージェントが作成。",
+      "notes_ko": "zlib 라이선스: 상업적 이용 가능, 출처 표기 선택. 소스 배포 시 고지문 유지, 수정본 명시, 출처 허위 표기 금지. 이펙트는 AI 에이전트가 작성.",
+      "submitted_by": "open-era",
+      "license_checked": "2026-12-28",
+      "license_source": "https://github.com/open-era/OpenVFX/blob/main/LICENSE"
+    },
+    {
+      "name": "Free PS1 Style Starter Kit for Godot 4",
+      "url": "https://csaf.itch.io/free-ps1-style-starter-kit-for-godot-4",
+      "description": "Playable Godot 4.7 PS1-style 3D starter project with commented GDScript, characters, shader, sounds and music.",
+      "description_zh": "可直接运行的 Godot 4.7 PS1 风格 3D 入门项目，含逐行注释 GDScript、角色、着色器、音效与音乐。",
+      "description_zh_tw": "可直接執行的 Godot 4.7 PS1 風格 3D 入門專案，含逐行註解 GDScript、角色、著色器、音效與音樂。",
+      "description_ja": "そのまま起動できるGodot 4.7向けPS1風3Dスターター。コメント付きGDScript、キャラクター、シェーダー、効果音、音楽を含む。",
+      "description_ko": "바로 실행 가능한 Godot 4.7 PS1 스타일 3D 시작 프로젝트. 주석 GDScript, 캐릭터, 셰이더, 효과음, 음악 포함.",
+      "license": "MIT (code); CSAF sampler licences (assets)",
+      "license_family": "mixed",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "Code is MIT; characters, sounds and music keep their free samplers' terms: commercial use in games without credit, no resale or redistribution of the asset files themselves.",
+      "notes_zh": "代码为 MIT；角色、音效与音乐沿用各自免费样本授权：可在游戏中免费商用、免署名，但不得将素材文件单独转售或再分发。",
+      "notes_zh_tw": "程式碼為 MIT；角色、音效與音樂沿用各自免費樣本授權：可在遊戲中免費商用、免署名，但不得將素材檔單獨轉售或再分發。",
+      "notes_ja": "コードはMIT。キャラクター・効果音・音楽は各無料サンプルのライセンスに従い、クレジットなしでゲームに商用利用可能だが、素材ファイル単体の転売・再配布は不可。",
+      "notes_ko": "코드는 MIT이며 캐릭터·효과음·음악은 각 무료 샘플 라이선스를 따릅니다. 게임에서 출처 표기 없이 상업 이용 가능, 소스 파일 단독 재판매·재배포 불가.",
+      "submitted_by": "onefreeman1337",
+      "license_checked": "2026-12-28",
+      "license_source": "https://raw.githubusercontent.com/onefreeman1337/csaf-releases/main/docs/gd-free-ps1-style-starter-kit-for-godot-4/README.md"
+    },
+    {
+      "name": "Horrd",
+      "url": "https://horrd.com/models/",
+      "description": "Browse CC0 3D models with dimensions and triangle counts, downloadable as GLB or editable Blender source ZIP.",
+      "description_zh": "可查看尺寸与面数的 CC0 3D 模型目录，提供 GLB 与可编辑 Blender 源文件 ZIP 下载。",
+      "description_zh_tw": "可查看尺寸與面數的 CC0 3D 模型目錄，提供 GLB 與可編輯 Blender 原始檔 ZIP 下載。",
+      "description_ja": "寸法やポリゴン数を確認できるCC0 3Dモデル。GLBと編集可能なBlenderソースZIPでダウンロード可能。",
+      "description_ko": "크기와 삼각형 수를 확인할 수 있는 CC0 3D 모델. GLB 및 편집 가능한 Blender 소스 ZIP 제공.",
+      "license": "CC0 1.0",
+      "license_family": "cc0",
+      "attribution": "not-required",
+      "monetization": "allowed",
+      "signup": "not-required",
+      "notes": "CC0 applies to Horrd's own model collection, not third-party libraries in the broader search tool. Fair-use allowance of 100 file transfers per public IP per day.",
+      "notes_zh": "CC0 仅覆盖 Horrd 自有模型合集，不含更宽泛搜索工具中的第三方库。每个公网 IP 每天有 100 次文件传输的合理使用额度。",
+      "notes_zh_tw": "CC0 僅涵蓋 Horrd 自有模型合集，不含更廣泛搜尋工具中的第三方庫。每個公開 IP 每天有 100 次檔案傳輸的合理使用額度。",
+      "notes_ja": "CC0はHorrd自前のモデル群のみ対象で、検索ツール内のサードパーティ製ライブラリは含まない。1公開IPあたり1日100回のファイル転送制限あり。",
+      "notes_ko": "CC0는 Horrd 자체 모델 컬렉션에만 적용되며 검색 도구의 타사 라이브러리는 제외. 공개 IP당 일일 100회 파일 전송 제한.",
+      "submitted_by": "naurunnahansa",
+      "license_checked": "2026-12-28",
+      "license_source": "https://horrd.com/models/models.json"
     }
   ]
 }
