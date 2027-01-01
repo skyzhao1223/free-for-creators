@@ -127,7 +127,7 @@ jobs:
       # Missing payloads must fail, not render an empty directory that cannot overflow.
       # Download only this run's artifact; never select one from another commit/run.
       - name: Reuse the site payload from the build gate
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: responsive-site
           path: site/
